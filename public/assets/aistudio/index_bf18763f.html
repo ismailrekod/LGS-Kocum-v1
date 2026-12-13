@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#4f46e5" id="meta-theme" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <title>LGS Koçum | Tam Hazırlık</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --input-bg: #ffffff;
+      --input-border: #cbd5e1;
+      --text: #1e293b;
+      --muted: #64748b;
+      --primary: #4f46e5;
+      --primary-dark: #3730a3;
+      --accent: #10b981;
+      --accent-dark: #047857;
+      --warn: #f59e0b;
+      --warn-dark: #b45309;
+      --danger: #ef4444;
+      --danger-dark: #b91c1c;
+      --neutral: #e2e8f0;
+      --neutral-dark: #cbd5e1;
+      --pill-bg: #eef2ff;
+      --pill-text: #4f46e5;
+      --sub-header-bg: linear-gradient(135deg, #3730a3, #4f46e5);
+      --radius: 16px;
+    }
+
+    body.dark {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --surface: #273449;
+      --border: #334155;
+      --input-bg: #0f172a;
+      --input-border: #475569;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --neutral: #334155;
+      --neutral-dark: #0f172a;
+      --pill-bg: #312e81;
+      --pill-text: #c7d2fe;
+      --sub-header-bg: linear-gradient(135deg, #1e1b4b, #312e81);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      background: var(--bg); color: var(--text); min-height: 100vh;
+      padding: 14px; display: flex; justify-content: center;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .app-container { width: 100%; max-width: 1060px; display: flex; flex-direction: column; gap: 14px; }
+
+    /* Header */
+    header {
+      background: var(--card); padding: 14px 18px; border-radius: var(--radius);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .header-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .brand h1 { font-size: 1.35rem; color: var(--primary); font-weight: 800; }
+    body.dark .brand h1 { color: #818cf8; }
+    .brand p { font-size: 0.8rem; color: var(--muted); }
+    .nav-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    /* Alt Header */
+    .sub-header {
+      width: 100%; background: var(--sub-header-bg); color: #fff;
+      border-radius: var(--radius); padding: 12px 18px 10px;
+      box-shadow: 0 8px 20px rgba(49, 46, 129, 0.22);
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .sub-header-main { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .sub-header-title { font-size: 0.98rem; font-weight: 800; }
+    .sub-header-meta { font-size: 0.78rem; opacity: 0.88; }
+    .sub-header-timer { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .sh-chip {
+      background: rgba(255, 255, 255, 0.16); border-bottom: 3px solid rgba(0, 0, 0, 0.28);
+      border-radius: 11px; padding: 6px 11px; min-width: 58px; text-align: center;
+    }
+    .sh-chip .num { display: block; font-size: 1.15rem; font-weight: 900; line-height: 1.1; }
+    .sh-chip .lbl { display: block; font-size: 0.65rem; text-transform: uppercase; opacity: 0.85; font-weight: 700; }
+    .sh-progress-row { display: flex; align-items: center; gap: 10px; font-size: 0.73rem; opacity: 0.92; }
+    .sh-bar-bg { flex: 1; height: 7px; background: rgba(255, 255, 255, 0.2); border-radius: 99px; overflow: hidden; }
+    .sh-bar-fill { height: 100%; width: 0%; background: #10b981; transition: width 0.5s ease; }
+
+    /* 3D Butonlar */
+    .btn-3d {
+      border: none; outline: none; cursor: pointer; font-weight: 700;
+      border-radius: 12px; padding: 9px 14px; font-size: 0.88rem;
+      transition: transform 0.08s ease, box-shadow 0.08s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px; user-select: none;
+    }
+    .btn-3d:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-primary { background: var(--primary); color: #fff; box-shadow: 0 5px 0 var(--primary-dark), 0 8px 15px rgba(79,70,229,0.22); }
+    .btn-primary:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 var(--primary-dark); }
+    .btn-accent { background: var(--accent); color: #fff; box-shadow: 0 5px 0 var(--accent-dark), 0 8px 15px rgba(16,185,129,0.22); }
+    .btn-accent:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 var(--accent-dark); }
+    .btn-warn { background: var(--warn); color: #fff; box-shadow: 0 5px 0 var(--warn-dark); }
+    .btn-warn:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 var(--warn-dark); }
+    .btn-danger { background: var(--danger); color: #fff; box-shadow: 0 5px 0 var(--danger-dark); }
+    .btn-danger:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 var(--danger-dark); }
+    .btn-neutral { background: var(--neutral); color: var(--text); box-shadow: 0 4px 0 var(--neutral-dark); }
+    .btn-neutral:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 var(--neutral-dark); }
+    .btn-mini { padding: 6px 10px; border-radius: 9px; font-size: 0.82rem; min-width: 32px; }
+
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    .main-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 16px; align-items: start; }
+    @media (max-width: 820px) { .main-grid { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--card); border-radius: var(--radius); padding: 18px;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    .section-title {
+      font-size: 1.02rem; font-weight: 800; margin: 14px 0 10px;
+      padding-bottom: 6px; border-bottom: 2px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+    }
+    .section-title:first-child { margin-top: 0; }
+    .badge { font-size: 0.75rem; background: var(--pill-bg); color: var(--pill-text); padding: 3px 9px; border-radius: 20px; font-weight: 700; }
+
+    /* Ortak Form Elemanları */
+    .input-group { display: flex; flex-direction: column; gap: 4px; }
+    .input-group label { font-size: 0.72rem; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .stepper { display: flex; align-items: center; gap: 4px; }
+    .stepper input, .form-input, .form-select {
+      width: 100%; min-width: 42px; text-align: center; padding: 8px 6px;
+      border: 2px solid var(--input-border); border-radius: 10px;
+      font-weight: 700; font-size: 0.92rem; background: var(--input-bg); color: var(--text);
+    }
+    .form-input, .form-select { text-align: left; font-weight: 600; padding: 9px 12px; }
+    .stepper input:focus, .form-input:focus, .form-select:focus { border-color: var(--primary); outline: none; }
+
+    /* Puan Modülü */
+    .subject-row {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 12px; margin-bottom: 10px;
+      display: grid; grid-template-columns: 1.3fr 1fr 1fr 0.7fr; gap: 10px; align-items: center;
+    }
+    @media (max-width: 560px) {
+      .subject-row { grid-template-columns: 1fr 1fr; gap: 8px; }
+      .subject-info { grid-column: span 2; display: flex; justify-content: space-between; align-items: center; }
+    }
+    .subject-name { font-weight: 700; font-size: 0.95rem; }
+    .subject-meta { font-size: 0.75rem; color: var(--muted); }
+    .net-pill { text-align: center; background: var(--pill-bg); color: var(--pill-text); font-weight: 800; padding: 8px 6px; border-radius: 10px; font-size: 0.86rem; }
+
+    .result-card { position: sticky; top: 14px; text-align: center; }
+    .score-box {
+      background: linear-gradient(135deg, #4f46e5, #6366f1); color: #fff;
+      padding: 22px 16px; border-radius: 16px; margin-bottom: 14px;
+      box-shadow: 0 10px 25px rgba(79, 70, 229, 0.3);
+    }
+    .score-label { font-size: 0.82rem; opacity: 0.9; text-transform: uppercase; }
+    .score-value { font-size: 2.9rem; font-weight: 900; line-height: 1.1; margin: 6px 0; }
+    .score-sub { font-size: 0.85rem; opacity: 0.95; }
+    .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+    .stat-item { background: var(--surface); border: 1px solid var(--border); padding: 10px; border-radius: 12px; }
+    .stat-item span { display: block; font-size: 0.75rem; color: var(--muted); }
+    .stat-item strong { font-size: 1.05rem; color: var(--text); }
+    .action-buttons { display: grid; grid-template-columns: 1.4fr 1fr; gap: 10px; margin-bottom: 12px; }
+    .save-box {
+      background: var(--surface); border: 1px dashed var(--input-border); padding: 12px;
+      border-radius: 12px; display: flex; flex-direction: column; gap: 8px; text-align: left;
+    }
+    .save-box-row { display: grid; grid-template-columns: 1.4fr 1fr; gap: 8px; }
+    @media (max-width: 480px) { .save-box-row { grid-template-columns: 1fr; } }
+
+    /* Sayaç Modülü */
+    .timer-container { max-width: 640px; margin: 0 auto; text-align: center; }
+    .timer-presets { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-bottom: 16px; }
+    .custom-timer-box {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px; margin-bottom: 20px; display: grid; grid-template-columns: 1.4fr 0.8fr auto; gap: 10px; align-items: end; text-align: left;
+    }
+    @media (max-width: 580px) {
+      .custom-timer-box { grid-template-columns: 1fr 1fr; }
+      .custom-timer-box button { grid-column: span 2; }
+    }
+    .timer-ring-wrap { position: relative; width: 230px; height: 230px; margin: 0 auto 20px; }
+    .timer-svg { transform: rotate(-90deg); width: 230px; height: 230px; }
+    .timer-bg-circle { fill: none; stroke: var(--border); stroke-width: 12; }
+    .timer-fg-circle { fill: none; stroke: var(--primary); stroke-width: 12; stroke-linecap: round; transition: stroke-dashoffset 0.4s linear, stroke 0.3s; }
+    .timer-time-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 14px; }
+    .timer-clock { font-size: 2.85rem; font-weight: 900; letter-spacing: 1px; }
+    .timer-mode-label { font-size: 0.85rem; color: var(--muted); font-weight: 700; margin-top: 4px; max-width: 170px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .timer-controls { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px; }
+    .timer-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+    /* DENEME YAP MODÜLÜ */
+    .quiz-setup-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .pool-status-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; margin-bottom: 16px; }
+    .pool-chip { background: var(--surface); border: 1px solid var(--border); padding: 10px; border-radius: 12px; text-align: center; }
+    .pool-chip span { display: block; font-size: 0.76rem; color: var(--muted); }
+    .pool-chip strong { font-size: 1rem; color: var(--primary); }
+    body.dark .pool-chip strong { color: #818cf8; }
+
+    .quiz-topbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+      background: var(--surface); border: 1px solid var(--border); padding: 12px 14px; border-radius: 12px; margin-bottom: 16px;
+    }
+    .quiz-q-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; margin-bottom: 16px;
+    }
+    .quiz-q-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+    .quiz-q-text { font-size: 1.03rem; line-height: 1.6; font-weight: 600; white-space: pre-line; margin-bottom: 16px; }
+
+    .options-grid { display: flex; flex-direction: column; gap: 10px; }
+    .opt-btn {
+      width: 100%; text-align: left; justify-content: flex-start; padding: 12px 16px; font-weight: 600; font-size: 0.95rem;
+      background: var(--card); color: var(--text); border: 2px solid var(--border);
+      box-shadow: 0 4px 0 var(--border);
+    }
+    .opt-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--border); }
+    .opt-btn.selected {
+      background: var(--primary); color: #fff; border-color: var(--primary-dark);
+      box-shadow: 0 4px 0 var(--primary-dark);
+    }
+    .opt-letter {
+      width: 28px; height: 28px; border-radius: 8px; background: var(--pill-bg); color: var(--pill-text);
+      display: inline-flex; align-items: center; justify-content: center; font-weight: 800; flex-shrink: 0;
+    }
+    .opt-btn.selected .opt-letter { background: rgba(255,255,255,0.22); color: #fff; }
+
+    .quiz-nav-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+    .q-dots { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+    .q-dot {
+      width: 32px; height: 32px; border-radius: 9px; font-size: 0.8rem; font-weight: 700;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer;
+    }
+    .q-dot.answered { background: var(--accent); color: #fff; border-color: var(--accent-dark); }
+    .q-dot.current { outline: 3px solid var(--primary); }
+
+    .analysis-summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-bottom: 16px; }
+    .weak-topics-box {
+      background: #fffbeb; border: 1px solid #fde68a; color: #78350f;
+      border-radius: 12px; padding: 14px; margin-bottom: 16px;
+    }
+    body.dark .weak-topics-box { background: #451a03; border-color: #92400e; color: #fde68a; }
+    .weak-topic-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+
+    .review-item {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 10px;
+      border-left: 5px solid var(--muted);
+    }
+    .review-item.is-correct { border-left-color: var(--accent); }
+    .review-item.is-wrong { border-left-color: var(--danger); }
+    .review-exp { margin-top: 8px; padding: 10px; border-radius: 9px; background: var(--card); font-size: 0.85rem; line-height: 1.5; border: 1px solid var(--border); }
+
+    /* Kayıtlı Denemeler Tablosu & Grafik */
+    .deneme-top-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-bottom: 16px; }
+    .chart-wrapper { width: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px; margin-bottom: 18px; }
+    .table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+    table.exam-table { width: 100%; border-collapse: collapse; min-width: 780px; font-size: 0.85rem; }
+    table.exam-table th, table.exam-table td { padding: 11px 10px; text-align: center; border-bottom: 1px solid var(--border); }
+    table.exam-table th { background: var(--pill-bg); color: var(--pill-text); font-weight: 800; font-size: 0.76rem; text-transform: uppercase; white-space: nowrap; }
+    table.exam-table td:first-child, table.exam-table th:first-child { text-align: left; padding-left: 14px; }
+    table.exam-table tr:last-child td { border-bottom: none; }
+    .exam-score-badge { background: var(--primary); color: #fff; font-weight: 800; padding: 5px 10px; border-radius: 9px; display: inline-block; }
+    .source-tag { font-size: 0.7rem; padding: 2px 7px; border-radius: 12px; font-weight: 700; display: inline-block; margin-top: 3px; }
+    .tag-quiz { background: #d1fae5; color: #065f46; }
+    .tag-calc { background: #e0e7ff; color: #3730a3; }
+
+    /* Konu Takip */
+    .topic-summary { margin-bottom: 16px; }
+    .topic-bar-bg { background: var(--border); height: 14px; border-radius: 99px; overflow: hidden; margin-top: 8px; }
+    .topic-bar-fill { background: var(--accent); height: 100%; width: 0%; transition: width 0.35s ease; }
+    .filter-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .topic-list { display: flex; flex-direction: column; gap: 8px; }
+    .topic-item {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 11px 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+    }
+    .topic-item.done { border-left: 5px solid var(--accent); }
+    .topic-item.review { border-left: 5px solid var(--warn); }
+    .topic-left { display: flex; align-items: center; gap: 10px; flex: 1; cursor: pointer; min-width: 210px; }
+    .topic-left input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent); cursor: pointer; flex-shrink: 0; }
+    .topic-title { font-weight: 600; font-size: 0.93rem; }
+    .topic-item.done .topic-title { text-decoration: line-through; opacity: 0.7; }
+    .topic-subtag { font-size: 0.72rem; color: var(--muted); display: block; }
+    .topic-actions { display: flex; gap: 6px; align-items: center; }
+
+    .toast {
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+      background: #0f172a; color: #fff; padding: 10px 20px; border-radius: 30px;
+      font-weight: 600; font-size: 0.88rem; z-index: 999; opacity: 0; pointer-events: none; transition: opacity 0.25s;
+      border: 1px solid #334155;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- ANA HEADER -->
+    <header>
+      <div class="header-top">
+        <div class="brand">
+          <h1>🎯 LGS Koçum</h1>
+          <p>2027 Sınav Hazırlık Asistanı (Offline)</p>
+        </div>
+        <button id="theme-toggle" class="btn-3d btn-neutral" onclick="toggleTheme()">🌙 Karanlık</button>
+      </div>
+      <nav class="nav-tabs">
+        <button id="nav-puan" class="btn-3d btn-primary" onclick="switchTab('puan')">🧮 Puan</button>
+        <button id="nav-sayac" class="btn-3d btn-neutral" onclick="switchTab('sayac')">⏱️ Sayaç</button>
+        <button id="nav-deneme-yap" class="btn-3d btn-neutral" onclick="switchTab('deneme-yap')">📝 Deneme Yap</button>
+        <button id="nav-deneme" class="btn-3d btn-neutral" onclick="switchTab('deneme')">📈 Kayıtlı Denemeler</button>
+        <button id="nav-konular" class="btn-3d btn-neutral" onclick="switchTab('konular')">📚 Konular</button>
+      </nav>
+    </header>
+
+    <!-- ALT HEADER: HER SAYFADA SABİT 2027 LGS GERİ SAYIM -->
+    <section class="sub-header" aria-label="2027 LGS Geri Sayım">
+      <div class="sub-header-main">
+        <div>
+          <div class="sub-header-title">⏳ 2027 LGS'ye Kalan Süre</div>
+          <div class="sub-header-meta">13 Haziran 2027 Pazar • 09:30 (<span id="cd-weeks">--</span>)</div>
+        </div>
+        <div class="sub-header-timer">
+          <div class="sh-chip"><span class="num" id="cd-days">--</span><span class="lbl">Gün</span></div>
+          <div class="sh-chip"><span class="num" id="cd-hours">--</span><span class="lbl">Saat</span></div>
+          <div class="sh-chip"><span class="num" id="cd-mins">--</span><span class="lbl">Dakika</span></div>
+          <div class="sh-chip"><span class="num" id="cd-secs">--</span><span class="lbl">Saniye</span></div>
+        </div>
+      </div>
+      <div class="sh-progress-row">
+        <span>2026-2027 Eğitim Yılı:</span>
+        <div class="sh-bar-bg"><div class="sh-bar-fill" id="year-progress-bar"></div></div>
+        <span id="year-progress-text">%0</span>
+      </div>
+    </section>
+
+    <!-- 1. SEKME: PUAN HESAPLAMA -->
+    <section id="tab-puan" class="tab-panel active">
+      <div class="main-grid">
+        <div class="card">
+          <div class="section-title"><span>1. Oturum (Sözel)</span><span class="badge">50 Soru • 75 Dk</span></div>
+          <div id="sozel-list"></div>
+          <div class="section-title"><span>2. Oturum (Sayısal)</span><span class="badge">40 Soru • 80 Dk</span></div>
+          <div id="sayisal-list"></div>
+        </div>
+
+        <aside class="card result-card">
+          <div class="score-box">
+            <div class="score-label">Tahmini LGS Puanın</div>
+            <div class="score-value" id="final-score">185.00</div>
+            <div class="score-sub" id="percent-estimate">Doğru ve yanlış sayılarını gir</div>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-item"><span>Toplam Net</span><strong id="total-net">0.00 / 90</strong></div>
+            <div class="stat-item"><span>Sözel / Sayısal</span><strong id="split-net">0.0 / 0.0</strong></div>
+          </div>
+          <div class="action-buttons">
+            <button class="btn-3d btn-accent" onclick="calculateLGS(true)">🚀 Hesapla</button>
+            <button class="btn-3d btn-danger" onclick="resetAll()">🔄 Sıfırla</button>
+          </div>
+          <div class="save-box">
+            <span style="font-size:0.78rem; font-weight:700; color:var(--muted);">Kayıtlı Denemelere İşle</span>
+            <div class="save-box-row">
+              <input type="text" id="quick-exam-name" class="form-input" placeholder="Deneme adı (ör: Özdebir 3)" />
+              <input type="date" id="quick-exam-date" class="form-input" />
+            </div>
+            <button class="btn-3d btn-warn" onclick="saveCalculatedExam()" style="width:100%;">💾 Denemeye Kaydet</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. SEKME: SAYAÇ -->
+    <section id="tab-sayac" class="tab-panel">
+      <div class="card timer-container">
+        <div class="section-title" style="justify-content:center;"><span>⏱️ Çalışma & Sınav Sayacı</span></div>
+        <div class="timer-presets">
+          <button id="tm-focus" class="btn-3d btn-primary" onclick="setTimerPreset('focus', 25, 'Ders Çalışma (25 Dk)')">📖 25 Dk Çalışma</button>
+          <button id="tm-etut" class="btn-3d btn-neutral" onclick="setTimerPreset('etut', 40, 'Etüt (40 Dk)')">⚡ 40 Dk Etüt</button>
+          <button id="tm-sozel" class="btn-3d btn-neutral" onclick="setTimerPreset('sozel', 75, 'Sözel Oturum (75 Dk)')">📝 75 Dk Sözel</button>
+          <button id="tm-sayisal" class="btn-3d btn-neutral" onclick="setTimerPreset('sayisal', 80, 'Sayısal Oturum (80 Dk)')">📐 80 Dk Sayısal</button>
+          <button id="tm-short" class="btn-3d btn-neutral" onclick="setTimerPreset('short', 5, 'Kısa Mola (5 Dk)')">☕ 5 Dk Mola</button>
+        </div>
+
+        <div class="custom-timer-box">
+          <div class="input-group">
+            <label>Amaç (Sınav / Ders)</label>
+            <input type="text" id="custom-label" class="form-input" placeholder="Ör: Matematik Denemesi" />
+          </div>
+          <div class="input-group">
+            <label>Süre (Dakika)</label>
+            <input type="number" id="custom-mins" class="form-input" min="1" max="300" value="30" />
+          </div>
+          <button class="btn-3d btn-primary" onclick="applyCustomTimer()">⚙️ Süreyi Ayarla</button>
+        </div>
+
+        <div class="timer-ring-wrap">
+          <svg class="timer-svg" viewBox="0 0 230 230">
+            <circle class="timer-bg-circle" cx="115" cy="115" r="102"></circle>
+            <circle id="timer-circle" class="timer-fg-circle" cx="115" cy="115" r="102"></circle>
+          </svg>
+          <div class="timer-time-overlay">
+            <div class="timer-clock" id="timer-display">25:00</div>
+            <div class="timer-mode-label" id="timer-label">Ders Çalışma (25 Dk)</div>
+          </div>
+        </div>
+
+        <div class="timer-controls">
+          <button id="timer-start-btn" class="btn-3d btn-accent" onclick="toggleTimer()">▶️ Başlat</button>
+          <button class="btn-3d btn-danger" onclick="stopAndResetTimer()">⏹️ Durdur</button>
+        </div>
+
+        <div class="timer-stats">
+          <div class="stat-item"><span>Bugün Tamamlanan</span><strong id="timer-today-count">0 Oturum</strong></div>
+          <div class="stat-item"><span>Bugünkü Toplam Süre</span><strong id="timer-today-mins">0 Dakika</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SEKME: DENEME YAP (YENİ MODÜL) -->
+    <section id="tab-deneme-yap" class="tab-panel">
+      <div class="card">
+        <!-- Kurulum Ekranı -->
+        <div id="quiz-setup-view">
+          <div class="section-title">
+            <span>📝 LGS Çıkmış Sorular ile Deneme Yap</span>
+            <span class="badge" id="pool-total-badge">0 Soru Hazır</span>
+          </div>
+
+          <div class="pool-status-grid" id="pool-status-grid"></div>
+
+          <div class="quiz-setup-grid">
+            <div class="input-group">
+              <label>Ders Seçimi</label>
+              <select id="quiz-subject-select" class="form-select" onchange="updateTopicDropdown()">
+                <option value="ALL">Tüm Dersler (Karma LGS)</option>
+                <option value="Türkçe">Türkçe</option>
+                <option value="Matematik">Matematik</option>
+                <option value="Fen Bilimleri">Fen Bilimleri</option>
+                <option value="İnkılap Tarihi">T.C. İnkılap Tarihi</option>
+                <option value="Din Kültürü">Din Kültürü</option>
+                <option value="İngilizce">İngilizce</option>
+              </select>
+            </div>
+            <div class="input-group">
+              <label>Konu Filtresi</label>
+              <select id="quiz-topic-select" class="form-select">
+                <option value="ALL">Tüm Konular</option>
+              </select>
+            </div>
+            <div class="input-group">
+              <label>Sınav Yılı</label>
+              <select id="quiz-year-select" class="form-select">
+                <option value="ALL">Tüm Yıllar</option>
+              </select>
+            </div>
+            <div class="input-group">
+              <label>Soru Sayısı</label>
+              <select id="quiz-count-select" class="form-select">
+                <option value="5">5 Soru (Hızlı Pratik)</option>
+                <option value="10" selected>10 Soru (Mini Deneme)</option>
+                <option value="20">20 Soru (Tam Ders)</option>
+                <option value="999">Havuzdaki Tümü</option>
+              </select>
+            </div>
+            <div class="input-group">
+              <label>Süre Modu</label>
+              <select id="quiz-time-select" class="form-select">
+                <option value="0">Süresiz (Rahat Çözüm)</option>
+                <option value="1.5">Zamanlı (Soru başı 1.5 dk)</option>
+                <option value="2">Zamanlı (Soru başı 2 dk)</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+            <button id="start-quiz-btn" class="btn-3d btn-accent" onclick="startQuizFromSetup()">🚀 Denemeyi Başlat</button>
+            <span id="quiz-avail-hint" style="font-size:0.84rem; color:var(--muted);"></span>
+          </div>
+        </div>
+
+        <!-- Aktif Sınav Ekranı -->
+        <div id="quiz-active-view" style="display:none;">
+          <div class="quiz-topbar">
+            <div>
+              <strong id="quiz-progress-text">Soru 1 / 10</strong>
+              <div style="font-size:0.78rem; color:var(--muted);" id="quiz-title-text">Deneme</div>
+            </div>
+            <div style="display:flex; align-items:center; gap:10px;">
+              <span class="badge" id="quiz-timer-badge">⏱️ Süresiz</span>
+              <button class="btn-3d btn-danger btn-mini" onclick="finishQuiz(true)">🏁 Bitir</button>
+            </div>
+          </div>
+
+          <div class="quiz-q-card">
+            <div class="quiz-q-meta" id="quiz-q-meta"></div>
+            <div class="quiz-q-text" id="quiz-q-text">Soru metni...</div>
+            <div class="options-grid" id="quiz-options"></div>
+          </div>
+
+          <div class="quiz-nav-row">
+            <button class="btn-3d btn-neutral" onclick="moveQuestion(-1)">⬅️ Önceki</button>
+            <button class="btn-3d btn-warn" onclick="clearCurrentAnswer()">⭕ Boş Bırak</button>
+            <button class="btn-3d btn-primary" onclick="moveQuestion(1)">Sonraki ➡️</button>
+          </div>
+
+          <div class="q-dots" id="quiz-dots"></div>
+        </div>
+
+        <!-- Sınav Sonuç & Analiz Ekranı -->
+        <div id="quiz-result-view" style="display:none;">
+          <div class="section-title">
+            <span>📊 Sınav Sonucu & Doğru/Yanlış Analizi</span>
+            <span class="badge">Kayıtlı Denemelere İşlendi ✅</span>
+          </div>
+
+          <div class="analysis-summary-grid" id="quiz-summary-cards"></div>
+          <div id="quiz-weak-topics"></div>
+
+          <div class="section-title"><span>🔍 Soru Çözüm & Cevap Anahtarı Analizi</span></div>
+          <div id="quiz-review-list"></div>
+
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:14px;">
+            <button class="btn-3d btn-primary" onclick="resetQuizToSetup()">🔄 Yeni Deneme Yap</button>
+            <button class="btn-3d btn-accent" onclick="switchTab('deneme')">📈 Kayıtlı Denemelere Git</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SEKME: KAYITLI DENEMELER -->
+    <section id="tab-deneme" class="tab-panel">
+      <div class="card">
+        <div class="section-title">
+          <span>📈 Kayıtlı Denemeler & Gelişim Grafiği</span>
+          <span class="badge" id="exam-count-badge">0 Deneme</span>
+        </div>
+
+        <div class="deneme-top-stats">
+          <div class="stat-item"><span>En Yüksek Puan</span><strong id="stat-max">-</strong></div>
+          <div class="stat-item"><span>Ortalama Puan</span><strong id="stat-avg">-</strong></div>
+          <div class="stat-item"><span>Ortalama Net</span><strong id="stat-avg-net">-</strong></div>
+          <div class="stat-item"><span>Son Değişim</span><strong id="stat-diff">-</strong></div>
+        </div>
+
+        <div class="chart-wrapper"><canvas id="examChart"></canvas></div>
+
+        <div class="section-title">
+          <span>📋 Deneme Sonuç Tablosu</span>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn-3d btn-accent btn-mini" onclick="switchTab('deneme-yap')">📝 Deneme Yap</button>
+            <button class="btn-3d btn-primary btn-mini" onclick="switchTab('puan')">🧮 Puan Modülü</button>
+          </div>
+        </div>
+
+        <div id="exam-table-container"></div>
+      </div>
+    </section>
+
+    <!-- 5. SEKME: KONULAR -->
+    <section id="tab-konular" class="tab-panel">
+      <div class="card">
+        <div class="section-title">
+          <span>📚 2027 LGS Konu Takip Çizelgesi</span>
+          <span class="badge" id="topic-overall-badge">0 / 0 Konu</span>
+        </div>
+
+        <div class="topic-summary">
+          <div style="display:flex; justify-content:space-between; font-size:0.85rem; font-weight:700;">
+            <span>Genel Müfredat İlerlemen</span>
+            <span id="topic-pct-text">%0</span>
+          </div>
+          <div class="topic-bar-bg"><div class="topic-bar-fill" id="topic-bar-fill"></div></div>
+        </div>
+
+        <div class="filter-pills" id="topic-filters"></div>
+        <div class="topic-list" id="topic-list"></div>
+      </div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast">Bildirim</div>
+
+  <!-- Doğrulanmış Soru Havuzu -->
+  <script src="./questions.js"></script>
+
+  <script>
+    // --- PWA SERVICE WORKER ---
+    if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+
+    function haptic(pattern = 12) { if (navigator.vibrate) navigator.vibrate(pattern); }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2500);
+    }
+
+    // --- KARANLIK MOD ---
+    function applyTheme(isDark) {
+      document.body.classList.toggle('dark', isDark);
+      document.getElementById('theme-toggle').textContent = isDark ? '☀️ Aydınlık' : '🌙 Karanlık';
+      document.getElementById('meta-theme').setAttribute('content', isDark ? '#0f172a' : '#4f46e5');
+      localStorage.setItem('lgs_kocum_theme', isDark ? 'dark' : 'light');
+      if (document.getElementById('tab-deneme').classList.contains('active')) drawChart();
+    }
+    function toggleTheme() { haptic(); applyTheme(!document.body.classList.contains('dark')); }
+    applyTheme(localStorage.getItem('lgs_kocum_theme') === 'dark');
+
+    // --- SEKME GEÇİŞİ ---
+    function switchTab(tab) {
+      haptic();
+      ['puan', 'sayac', 'deneme-yap', 'deneme', 'konular'].forEach(id => {
+        document.getElementById(`tab-${id}`).classList.toggle('active', id === tab);
+        const nav = document.getElementById(`nav-${id}`);
+        nav.classList.toggle('btn-primary', id === tab);
+        nav.classList.toggle('btn-neutral', id !== tab);
+      });
+      if (tab === 'deneme') setTimeout(drawChart, 30);
+    }
+
+    // --- ALT HEADER: 2027 LGS GERİ SAYIM ---
+    const LGS_DATE = new Date('2027-06-13T09:30:00+03:00').getTime();
+    const YEAR_START = new Date('2026-09-14T08:30:00+03:00').getTime();
+
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = Math.max(0, LGS_DATE - now);
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cd-days').textContent = days;
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+      document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+      document.getElementById('cd-weeks').textContent = `${Math.floor(days / 7)} Hafta ${days % 7} Gün`;
+
+      const pct = Math.min(100, Math.max(0, ((now - YEAR_START) / (LGS_DATE - YEAR_START)) * 100));
+      document.getElementById('year-progress-bar').style.width = `${pct.toFixed(1)}%`;
+      document.getElementById('year-progress-text').textContent = `%${pct.toFixed(1)}`;
+    }
+
+    // --- 1. PUAN HESAPLAMA MODÜLÜ ---
+    const SUBJECTS = [
+      { id: 'tr',  name: 'Türkçe',         session: 'sozel',   max: 20, coeff: 4.55, weight: '4x' },
+      { id: 'ink', name: 'İnkılap Tarihi', session: 'sozel',   max: 10, coeff: 1.65, weight: '1x' },
+      { id: 'din', name: 'Din Kültürü',    session: 'sozel',   max: 10, coeff: 1.65, weight: '1x' },
+      { id: 'ing', name: 'Yabancı Dil',    session: 'sozel',   max: 10, coeff: 1.50, weight: '1x' },
+      { id: 'mat', name: 'Matematik',      session: 'sayisal', max: 20, coeff: 4.65, weight: '4x' },
+      { id: 'fen', name: 'Fen Bilimleri',  session: 'sayisal', max: 20, coeff: 4.15, weight: '4x' }
+    ];
+
+    const state = {};
+    SUBJECTS.forEach(s => state[s.id] = { d: 0, y: 0 });
+    let lastCalculated = { score: 185, totalNet: 0, sozelNet: 0, sayisalNet: 0, hasInput: false, subjects: {} };
+
+    function renderSubjects() {
+      const sozelEl = document.getElementById('sozel-list');
+      const sayisalEl = document.getElementById('sayisal-list');
+      sozelEl.innerHTML = ''; sayisalEl.innerHTML = '';
+      SUBJECTS.forEach(sub => {
+        const row = document.createElement('div');
+        row.className = 'subject-row';
+        row.innerHTML = `
+          <div class="subject-info">
+            <div class="subject-name">${sub.name}</div>
+            <div class="subject-meta">${sub.max} Soru • Katsayı ${sub.weight}</div>
+          </div>
+          <div class="input-group">
+            <label>Doğru</label>
+            <div class="stepper">
+              <button class="btn-3d btn-neutral btn-mini" onclick="step('${sub.id}','d',-1)">-</button>
+              <input type="number" min="0" max="${sub.max}" id="${sub.id}-d" value="0" onchange="manualInput('${sub.id}','d',this.value)">
+              <button class="btn-3d btn-neutral btn-mini" onclick="step('${sub.id}','d',1)">+</button>
+            </div>
+          </div>
+          <div class="input-group">
+            <label>Yanlış</label>
+            <div class="stepper">
+              <button class="btn-3d btn-neutral btn-mini" onclick="step('${sub.id}','y',-1)">-</button>
+              <input type="number" min="0" max="${sub.max}" id="${sub.id}-y" value="0" onchange="manualInput('${sub.id}','y',this.value)">
+              <button class="btn-3d btn-neutral btn-mini" onclick="step('${sub.id}','y',1)">+</button>
+            </div>
+          </div>
+          <div class="net-pill" id="${sub.id}-net">0.00 Net</div>
+        `;
+        (sub.session === 'sozel' ? sozelEl : sayisalEl).appendChild(row);
+      });
+    }
+
+    function step(id, type, delta) {
+      haptic();
+      const sub = SUBJECTS.find(s => s.id === id);
+      const other = type === 'd' ? 'y' : 'd';
+      let nextVal = state[id][type] + delta;
+      if (nextVal < 0) nextVal = 0;
+      if (nextVal + state[id][other] > sub.max) nextVal = sub.max - state[id][other];
+      state[id][type] = nextVal;
+      document.getElementById(`${id}-${type}`).value = nextVal;
+      calculateLGS(false);
+    }
+
+    function manualInput(id, type, rawVal) {
+      const sub = SUBJECTS.find(s => s.id === id);
+      const other = type === 'd' ? 'y' : 'd';
+      let val = parseInt(rawVal, 10) || 0;
+      if (val < 0) val = 0;
+      if (val + state[id][other] > sub.max) val = sub.max - state[id][other];
+      state[id][type] = val;
+      document.getElementById(`${id}-${type}`).value = val;
+      calculateLGS(false);
+    }
+
+    function calculateLGS(withVibrate) {
+      if (withVibrate) haptic();
+      let score = 185.0, sozelNet = 0, sayisalNet = 0, hasInput = false;
+      const subBreakdown = {};
+      SUBJECTS.forEach(sub => {
+        const { d, y } = state[sub.id];
+        if (d > 0 || y > 0) hasInput = true;
+        const net = d - (y / 3);
+        subBreakdown[sub.id] = { d, y, net: Number(net.toFixed(2)) };
+        document.getElementById(`${sub.id}-net`).textContent = `${net.toFixed(2)} Net`;
+        if (sub.session === 'sozel') sozelNet += net; else sayisalNet += net;
+        score += net * sub.coeff;
+      });
+      score = Math.min(500, Math.max(100, score));
+      const totalNet = sozelNet + sayisalNet;
+      lastCalculated = {
+        score: Number(score.toFixed(2)),
+        totalNet: Number(totalNet.toFixed(2)),
+        sozelNet: Number(sozelNet.toFixed(2)),
+        sayisalNet: Number(sayisalNet.toFixed(2)),
+        hasInput,
+        subjects: subBreakdown
+      };
+      document.getElementById('final-score').textContent = score.toFixed(2);
+      document.getElementById('total-net').textContent = `${totalNet.toFixed(2)} / 90`;
+      document.getElementById('split-net').textContent = `${sozelNet.toFixed(1)} / ${sayisalNet.toFixed(1)}`;
+      const estEl = document.getElementById('percent-estimate');
+      if (!hasInput) estEl.textContent = 'Doğru ve yanlış sayılarını gir';
+      else if (score >= 470) estEl.textContent = '🏆 Zirve Hedef (~%0.1 - %1 Dilim)';
+      else if (score >= 430) estEl.textContent = '🔥 Çok İyi (~%1 - %5 Dilim)';
+      else if (score >= 370) estEl.textContent = '👍 İyi Seviye (~%5 - %20 Dilim)';
+      else estEl.textContent = '📚 Gelişime Açık (Çalışmaya Devam!)';
+    }
+
+    function resetAll() {
+      haptic();
+      SUBJECTS.forEach(sub => {
+        state[sub.id] = { d: 0, y: 0 };
+        document.getElementById(`${sub.id}-d`).value = 0;
+        document.getElementById(`${sub.id}-y`).value = 0;
+      });
+      calculateLGS(false);
+    }
+
+    // --- 2. SAYAÇ MODÜLÜ ---
+    const CIRCUMFERENCE = 2 * Math.PI * 102;
+    const timerCircle = document.getElementById('timer-circle');
+    timerCircle.style.strokeDasharray = CIRCUMFERENCE;
+    let timerMode = 'focus', timerTotalSecs = 25 * 60, timerRemaining = 25 * 60;
+    let timerRunning = false, timerEndTime = null, timerInterval = null;
+
+    function getTodayKey() { return new Date().toISOString().split('T')[0]; }
+    function loadTimerStats() {
+      const saved = JSON.parse(localStorage.getItem('lgs_timer_stats') || '{}');
+      return saved.date === getTodayKey() ? saved : { date: getTodayKey(), count: 0, mins: 0 };
+    }
+    function renderTimerStats() {
+      const st = loadTimerStats();
+      document.getElementById('timer-today-count').textContent = `${st.count} Oturum`;
+      document.getElementById('timer-today-mins').textContent = `${st.mins} Dakika`;
+    }
+    function playChime() {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        const ctx = new AudioCtx();
+        [523.25, 659.25, 783.99].forEach((freq, i) => {
+          const osc = ctx.createOscillator(), gain = ctx.createGain();
+          osc.type = 'sine'; osc.frequency.value = freq;
+          gain.gain.setValueAtTime(0.18, ctx.currentTime + i * 0.18);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.18 + 0.5);
+          osc.connect(gain); gain.connect(ctx.destination);
+          osc.start(ctx.currentTime + i * 0.18);
+          osc.stop(ctx.currentTime + i * 0.18 + 0.52);
+        });
+      } catch (e) {}
+    }
+    function clearPresetButtons() {
+      ['focus', 'etut', 'sozel', 'sayisal', 'short'].forEach(m => {
+        const btn = document.getElementById(`tm-${m}`);
+        btn.classList.remove('btn-primary'); btn.classList.add('btn-neutral');
+      });
+    }
+    function setTimerPreset(mode, mins, labelText) {
+      haptic(); pauseTimerInternal();
+      timerMode = mode; timerTotalSecs = mins * 60; timerRemaining = timerTotalSecs;
+      clearPresetButtons();
+      const b = document.getElementById(`tm-${mode}`);
+      if (b) { b.classList.add('btn-primary'); b.classList.remove('btn-neutral'); }
+      document.getElementById('timer-label').textContent = labelText;
+      timerCircle.style.stroke = (mode === 'short') ? 'var(--accent)' : 'var(--primary)';
+      updateTimerUI();
+    }
+    function applyCustomTimer() {
+      haptic();
+      const mins = parseInt(document.getElementById('custom-mins').value, 10);
+      if (isNaN(mins) || mins < 1 || mins > 300) return showToast('Lütfen 1-300 arası dakika gir!');
+      const label = document.getElementById('custom-label').value.trim() || `Özel Süre (${mins} Dk)`;
+      pauseTimerInternal();
+      timerMode = 'custom'; timerTotalSecs = mins * 60; timerRemaining = timerTotalSecs;
+      clearPresetButtons();
+      document.getElementById('timer-label').textContent = label;
+      timerCircle.style.stroke = 'var(--warn)';
+      updateTimerUI();
+      showToast(`"${label}" (${mins} dk) ayarlandı.`);
+    }
+    function updateTimerUI() {
+      const m = Math.floor(timerRemaining / 60), s = timerRemaining % 60;
+      document.getElementById('timer-display').textContent = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+      timerCircle.style.strokeDashoffset = CIRCUMFERENCE * (timerTotalSecs > 0 ? (timerTotalSecs - timerRemaining) / timerTotalSecs : 0);
+    }
+    function pauseTimerInternal() {
+      timerRunning = false; clearInterval(timerInterval);
+      const startBtn = document.getElementById('timer-start-btn');
+      startBtn.textContent = '▶️ Başlat';
+      startBtn.classList.add('btn-accent'); startBtn.classList.remove('btn-warn');
+    }
+    function toggleTimer() {
+      haptic();
+      if (timerRunning) {
+        timerRemaining = Math.max(0, Math.ceil((timerEndTime - Date.now()) / 1000));
+        pauseTimerInternal();
+      } else {
+        if (timerRemaining <= 0) timerRemaining = timerTotalSecs;
+        timerRunning = true; timerEndTime = Date.now() + timerRemaining * 1000;
+        const startBtn = document.getElementById('timer-start-btn');
+        startBtn.textContent = '⏸️ Duraklat';
+        startBtn.classList.remove('btn-accent'); startBtn.classList.add('btn-warn');
+        timerInterval = setInterval(() => {
+          timerRemaining = Math.max(0, Math.ceil((timerEndTime - Date.now()) / 1000));
+          updateTimerUI();
+          if (timerRemaining <= 0) {
+            pauseTimerInternal(); playChime(); haptic([200, 100, 200]);
+            if (timerMode !== 'short') {
+              const st = loadTimerStats();
+              st.count += 1; st.mins += Math.round(timerTotalSecs / 60);
+              localStorage.setItem('lgs_timer_stats', JSON.stringify(st));
+              renderTimerStats();
+              showToast('🎉 Süre tamamlandı!');
+            } else showToast('⏰ Mola bitti!');
+          }
+        }, 500);
+      }
+    }
+    function stopAndResetTimer() {
+      haptic(); pauseTimerInternal(); timerRemaining = timerTotalSecs; updateTimerUI();
+      showToast('Sayaç durduruldu.');
+    }
+
+    // --- KONU LİSTESİ VERİSİ (Paylaşımlı) ---
+    const TOPICS_DATA = [
+      { id: 'tr1', sub: 'Türkçe', title: 'Sözcükte Anlam' },
+      { id: 'tr2', sub: 'Türkçe', title: 'Cümlede Anlam' },
+      { id: 'tr3', sub: 'Türkçe', title: 'Paragrafta Anlam ve Metin Analizi' },
+      { id: 'tr4', sub: 'Türkçe', title: 'Fiilimsiler (İsim-Fiil, Sıfat-Fiil, Zarf-Fiil)' },
+      { id: 'tr5', sub: 'Türkçe', title: 'Cümlenin Ögeleri' },
+      { id: 'tr6', sub: 'Türkçe', title: 'Cümle Türleri & Fiilde Çatı' },
+      { id: 'tr7', sub: 'Türkçe', title: 'Yazım Kuralları & Noktalama İşaretleri' },
+      { id: 'tr8', sub: 'Türkçe', title: 'Sözel Mantık, Görsel Okuma & Söz Sanatları' },
+      { id: 'mat1', sub: 'Matematik', title: 'Çarpanlar ve Katlar (EBOB - EKOK)' },
+      { id: 'mat2', sub: 'Matematik', title: 'Üslü İfadeler ve Bilimsel Gösterim' },
+      { id: 'mat3', sub: 'Matematik', title: 'Kareköklü İfadeler' },
+      { id: 'mat4', sub: 'Matematik', title: 'Veri Analizi (Grafikler)' },
+      { id: 'mat5', sub: 'Matematik', title: 'Basit Olayların Olma Olasılığı' },
+      { id: 'mat6', sub: 'Matematik', title: 'Cebirsel İfadeler ve Özdeşlikler' },
+      { id: 'mat7', sub: 'Matematik', title: 'Doğrusal Denklemler & Eğim' },
+      { id: 'mat8', sub: 'Matematik', title: 'Eşitsizlikler' },
+      { id: 'mat9', sub: 'Matematik', title: 'Üçgenler & Eşlik ve Benzerlik' },
+      { id: 'mat10', sub: 'Matematik', title: 'Dönüşüm Geometrisi & Geometrik Cisimler' },
+      { id: 'fen1', sub: 'Fen Bilimleri', title: '1. Ünite: Mevsimler ve İklim' },
+      { id: 'fen2', sub: 'Fen Bilimleri', title: '2. Ünite: DNA ve Genetik Kod' },
+      { id: 'fen3', sub: 'Fen Bilimleri', title: '3. Ünite: Basınç (Katı, Sıvı, Gaz)' },
+      { id: 'fen4', sub: 'Fen Bilimleri', title: '4. Ünite: Madde ve Endüstri' },
+      { id: 'fen5', sub: 'Fen Bilimleri', title: '5. Ünite: Basit Makineler' },
+      { id: 'fen6', sub: 'Fen Bilimleri', title: '6. Ünite: Enerji Dönüşümleri ve Çevre Bilimi' },
+      { id: 'fen7', sub: 'Fen Bilimleri', title: '7. Ünite: Elektrik Yükleri ve Elektrik Enerjisi' },
+      { id: 'ink1', sub: 'İnkılap Tarihi', title: '1. Bir Kahraman Doğuyor' },
+      { id: 'ink2', sub: 'İnkılap Tarihi', title: '2. Millî Uyanış: Bağımsızlık Yolunda Adımlar' },
+      { id: 'ink3', sub: 'İnkılap Tarihi', title: '3. Millî Bir Destan: Ya İstiklal Ya Ölüm!' },
+      { id: 'ink4', sub: 'İnkılap Tarihi', title: '4. Atatürkçülük ve Çağdaşlaşan Türkiye' },
+      { id: 'ink5', sub: 'İnkılap Tarihi', title: '5. Demokratikleşme Çabaları' },
+      { id: 'ink6', sub: 'İnkılap Tarihi', title: '6. Atatürk Dönemi Türk Dış Politikası' },
+      { id: 'ink7', sub: 'İnkılap Tarihi', title: '7. Atatürk’ün Ölümü ve Sonrası' },
+      { id: 'din1', sub: 'Din Kültürü', title: '1. Kader İnancı' },
+      { id: 'din2', sub: 'Din Kültürü', title: '2. Zekât ve Sadaka' },
+      { id: 'din3', sub: 'Din Kültürü', title: '3. Din ve Hayat' },
+      { id: 'din4', sub: 'Din Kültürü', title: '4. Hz. Muhammed’in Örnekliği' },
+      { id: 'din5', sub: 'Din Kültürü', title: '5. Kur’an-ı Kerim ve Özellikleri' },
+      { id: 'ing1', sub: 'İngilizce', title: 'Unit 1: Friendship & Unit 2: Teen Life' },
+      { id: 'ing2', sub: 'İngilizce', title: 'Unit 3: In the Kitchen & Unit 4: On the Phone' },
+      { id: 'ing3', sub: 'İngilizce', title: 'Unit 5: The Internet & Unit 6: Adventures' },
+      { id: 'ing4', sub: 'İngilizce', title: 'Unit 7: Tourism & Unit 8: Chores' },
+      { id: 'ing5', sub: 'İngilizce', title: 'Unit 9: Science & Unit 10: Natural Forces' }
+    ];
+
+    const SUB_TO_ID = {
+      'Türkçe': 'tr', 'İnkılap Tarihi': 'ink', 'Din Kültürü': 'din',
+      'İngilizce': 'ing', 'Matematik': 'mat', 'Fen Bilimleri': 'fen'
+    };
+
+    // --- 3. DENEME YAP MODÜLÜ ---
+    const QUESTION_BANK = Array.isArray(window.LGS_QUESTIONS) ? window.LGS_QUESTIONS : [];
+    let quizState = {
+      questions: [],
+      answers: {},
+      currentIndex: 0,
+      title: '',
+      timerInterval: null,
+      remainingSecs: 0
+    };
+
+    function initQuizSetup() {
+      document.getElementById('pool-total-badge').textContent = `${QUESTION_BANK.length} Soru Hazır`;
+      const grid = document.getElementById('pool-status-grid');
+      const subjects = ['Türkçe', 'Matematik', 'Fen Bilimleri', 'İnkılap Tarihi', 'Din Kültürü', 'İngilizce'];
+      grid.innerHTML = subjects.map(s => {
+        const count = QUESTION_BANK.filter(q => q.sub === s).length;
+        return `<div class="pool-chip"><span>${s}</span><strong>${count} Soru</strong></div>`;
+      }).join('');
+
+      const yearSel = document.getElementById('quiz-year-select');
+      const years = [...new Set(QUESTION_BANK.map(q => q.year))].sort((a, b) => b - a);
+      yearSel.innerHTML = '<option value="ALL">Tüm Yıllar</option>' + years.map(y => `<option value="${y}">${y} LGS</option>`).join('');
+
+      updateTopicDropdown();
+    }
+
+    function updateTopicDropdown() {
+      const sub = document.getElementById('quiz-subject-select').value;
+      const topicSel = document.getElementById('quiz-topic-select');
+      const topics = sub === 'ALL' ? TOPICS_DATA : TOPICS_DATA.filter(t => t.sub === sub);
+      topicSel.innerHTML = '<option value="ALL">Tüm Konular</option>' + topics.map(t => {
+        const cnt = QUESTION_BANK.filter(q => q.topicId === t.id).length;
+        return `<option value="${t.id}">${t.title} (${cnt})</option>`;
+      }).join('');
+      updateQuizAvailHint();
+    }
+
+    function getFilteredPool() {
+      const sub = document.getElementById('quiz-subject-select').value;
+      const topicId = document.getElementById('quiz-topic-select').value;
+      const year = document.getElementById('quiz-year-select').value;
+      return QUESTION_BANK.filter(q => {
+        if (sub !== 'ALL' && q.sub !== sub) return false;
+        if (topicId !== 'ALL' && q.topicId !== topicId) return false;
+        if (year !== 'ALL' && String(q.year) !== year) return false;
+        return true;
+      });
+    }
+
+    function updateQuizAvailHint() {
+      const pool = getFilteredPool();
+      const btn = document.getElementById('start-quiz-btn');
+      const hint = document.getElementById('quiz-avail-hint');
+      if (pool.length === 0) {
+        btn.disabled = true;
+        hint.textContent = QUESTION_BANK.length === 0
+          ? 'Soru havuzu henüz boş. Sıradaki adımda MEB çıkmış soruları yüklenecek.'
+          : 'Bu filtrede henüz soru yok.';
+      } else {
+        btn.disabled = false;
+        hint.textContent = `Seçili kriterde ${pool.length} doğrulanmış soru mevcut.`;
+      }
+    }
+
+    ['quiz-topic-select', 'quiz-year-select'].forEach(id => {
+      document.getElementById(id).addEventListener('change', updateQuizAvailHint);
+    });
+
+    function shuffleArr(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function startQuizFromSetup() {
+      const pool = getFilteredPool();
+      if (pool.length === 0) return showToast('Seçili kriterde soru yok!');
+      const countVal = parseInt(document.getElementById('quiz-count-select').value, 10);
+      const selected = shuffleArr(pool).slice(0, Math.min(countVal, pool.length));
+      const sub = document.getElementById('quiz-subject-select').value;
+      const topicId = document.getElementById('quiz-topic-select').value;
+      const timePerQ = parseFloat(document.getElementById('quiz-time-select').value);
+
+      let title = sub === 'ALL' ? 'Karma LGS Denemesi' : `${sub} Denemesi`;
+      if (topicId !== 'ALL') {
+        const t = TOPICS_DATA.find(x => x.id === topicId);
+        if (t) title = `${t.sub}: ${t.title}`;
+      }
+      launchQuiz(selected, title, timePerQ > 0 ? Math.round(selected.length * timePerQ * 60) : 0);
+    }
+
+    function startTopicQuiz(topicId) {
+      const pool = QUESTION_BANK.filter(q => q.topicId === topicId);
+      if (pool.length === 0) return showToast('Bu konu için henüz soru eklenmedi.');
+      const t = TOPICS_DATA.find(x => x.id === topicId);
+      switchTab('deneme-yap');
+      launchQuiz(shuffleArr(pool), `${t.sub}: ${t.title}`, 0);
+    }
+
+    function launchQuiz(questions, title, totalSecs) {
+      haptic();
+      clearInterval(quizState.timerInterval);
+      quizState = { questions, answers: {}, currentIndex: 0, title, timerInterval: null, remainingSecs: totalSecs };
+
+      document.getElementById('quiz-setup-view').style.display = 'none';
+      document.getElementById('quiz-result-view').style.display = 'none';
+      document.getElementById('quiz-active-view').style.display = 'block';
+      document.getElementById('quiz-title-text').textContent = title;
+
+      const tBadge = document.getElementById('quiz-timer-badge');
+      if (totalSecs > 0) {
+        updateQuizTimerBadge();
+        quizState.timerInterval = setInterval(() => {
+          quizState.remainingSecs -= 1;
+          updateQuizTimerBadge();
+          if (quizState.remainingSecs <= 0) {
+            clearInterval(quizState.timerInterval);
+            showToast('⏰ Süre doldu! Sınav otomatik tamamlandı.');
+            finishQuiz(false);
+          }
+        }, 1000);
+      } else {
+        tBadge.textContent = '⏱️ Süresiz';
+      }
+      renderQuizQuestion();
+    }
+
+    function updateQuizTimerBadge() {
+      const m = Math.floor(quizState.remainingSecs / 60), s = quizState.remainingSecs % 60;
+      document.getElementById('quiz-timer-badge').textContent = `⏱️ ${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function renderQuizQuestion() {
+      const q = quizState.questions[quizState.currentIndex];
+      const total = quizState.questions.length;
+      const topicObj = TOPICS_DATA.find(t => t.id === q.topicId);
+      document.getElementById('quiz-progress-text').textContent = `Soru ${quizState.currentIndex + 1} / ${total}`;
+
+      document.getElementById('quiz-q-meta').innerHTML = `
+        <span class="badge">${q.sub}</span>
+        ${topicObj ? `<span class="badge">${topicObj.title}</span>` : ''}
+        <span class="badge">${q.source}</span>
+      `;
+      document.getElementById('quiz-q-text').textContent = q.q;
+
+      const userAns = quizState.answers[q.id];
+      const optEl = document.getElementById('quiz-options');
+      optEl.innerHTML = ['A', 'B', 'C', 'D'].map(letter => `
+        <button class="btn-3d opt-btn ${userAns === letter ? 'selected' : ''}" onclick="selectOption('${q.id}', '${letter}')">
+          <span class="opt-letter">${letter}</span>
+          <span>${q.options[letter]}</span>
+        </button>
+      `).join('');
+
+      document.getElementById('quiz-dots').innerHTML = quizState.questions.map((item, idx) => `
+        <button class="q-dot ${quizState.answers[item.id] ? 'answered' : ''} ${idx === quizState.currentIndex ? 'current' : ''}"
+          onclick="jumpToQuestion(${idx})">${idx + 1}</button>
+      `).join('');
+    }
+
+    function selectOption(qId, letter) {
+      haptic();
+      quizState.answers[qId] = letter;
+      renderQuizQuestion();
+    }
+
+    function clearCurrentAnswer() {
+      haptic();
+      const q = quizState.questions[quizState.currentIndex];
+      delete quizState.answers[q.id];
+      renderQuizQuestion();
+    }
+
+    function moveQuestion(delta) {
+      haptic();
+      const next = quizState.currentIndex + delta;
+      if (next >= 0 && next < quizState.questions.length) {
+        quizState.currentIndex = next;
+        renderQuizQuestion();
+      }
+    }
+
+    function jumpToQuestion(idx) {
+      haptic();
+      quizState.currentIndex = idx;
+      renderQuizQuestion();
+    }
+
+    function finishQuiz(askConfirm) {
+      if (askConfirm) {
+        const answered = Object.keys(quizState.answers).length;
+        if (answered < quizState.questions.length && !confirm(`${quizState.questions.length - answered} boş sorun var. Sınavı bitirmek istiyor musun?`)) return;
+      }
+      haptic([40, 40, 40]);
+      clearInterval(quizState.timerInterval);
+
+      let correct = 0, wrong = 0, blank = 0;
+      const subStats = {};
+      SUBJECTS.forEach(s => subStats[s.id] = { d: 0, y: 0, net: 0 });
+      const weakTopics = {};
+
+      quizState.questions.forEach(q => {
+        const u = quizState.answers[q.id];
+        const sKey = SUB_TO_ID[q.sub];
+        if (!u) {
+          blank++;
+        } else if (u === q.ans) {
+          correct++;
+          if (sKey) subStats[sKey].d++;
+        } else {
+          wrong++;
+          if (sKey) subStats[sKey].y++;
+          weakTopics[q.topicId] = (weakTopics[q.topicId] || 0) + 1;
+        }
+      });
+
+      let sozelNet = 0, sayisalNet = 0;
+      Object.keys(subStats).forEach(k => {
+        const item = subStats[k];
+        item.net = Number((item.d - item.y / 3).toFixed(2));
+        if (['tr', 'ink', 'din', 'ing'].includes(k)) sozelNet += item.net;
+        else sayisalNet += item.net;
+      });
+
+      const totalQ = quizState.questions.length;
+      const totalNet = Number((correct - wrong / 3).toFixed(2));
+      const ratio = totalNet / totalQ;
+      const scaledScore = Number(Math.min(500, Math.max(100, ratio >= 0 ? 185 + ratio * 315 : 185 + ratio * 85)).toFixed(2));
+
+      // Otomatik olarak Kayıtlı Denemeler'e işle
+      exams.push({
+        id: Date.now(),
+        name: `${quizState.title} (${totalQ} Soru)`,
+        date: getTodayKey(),
+        score: scaledScore,
+        net: totalNet,
+        totalQ,
+        sozelNet: Number(sozelNet.toFixed(2)),
+        sayisalNet: Number(sayisalNet.toFixed(2)),
+        sourceType: 'Deneme Yap',
+        subjects: subStats
+      });
+      saveExamsToStorage();
+
+      // Sonuç Ekranını Doldur
+      document.getElementById('quiz-active-view').style.display = 'none';
+      document.getElementById('quiz-result-view').style.display = 'block';
+
+      document.getElementById('quiz-summary-cards').innerHTML = `
+        <div class="stat-item"><span>Doğru</span><strong style="color:var(--accent)">${correct}</strong></div>
+        <div class="stat-item"><span>Yanlış</span><strong style="color:var(--danger)">${wrong}</strong></div>
+        <div class="stat-item"><span>Boş</span><strong>${blank}</strong></div>
+        <div class="stat-item"><span>Net</span><strong>${totalNet} / ${totalQ}</strong></div>
+        <div class="stat-item"><span>Ölçekli LGS Puanı</span><strong style="color:var(--primary)">${scaledScore}</strong></div>
+      `;
+
+      const weakKeys = Object.keys(weakTopics);
+      const weakEl = document.getElementById('quiz-weak-topics');
+      if (weakKeys.length === 0) {
+        weakEl.innerHTML = '';
+      } else {
+        weakEl.innerHTML = `
+          <div class="weak-topics-box">
+            <strong>⚠️ Dikkat! Yanlış yaptığın konular:</strong>
+            ${weakKeys.map(tid => {
+              const t = TOPICS_DATA.find(x => x.id === tid);
+              return `
+                <div class="weak-topic-row">
+                  <span>• ${t ? `${t.sub} - ${t.title}` : tid} (${weakTopics[tid]} yanlış)</span>
+                  <button class="btn-3d btn-warn btn-mini" onclick="flagWeakTopic('${tid}')">🔁 Tekrara Ekle</button>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `;
+      }
+
+      document.getElementById('quiz-review-list').innerHTML = quizState.questions.map((q, idx) => {
+        const u = quizState.answers[q.id];
+        const cls = !u ? '' : (u === q.ans ? 'is-correct' : 'is-wrong');
+        const statusTxt = !u ? '⭕ Boş' : (u === q.ans ? '✅ Doğru' : '❌ Yanlış');
+        return `
+          <div class="review-item ${cls}">
+            <div style="display:flex; justify-content:space-between; gap:8px; margin-bottom:6px; flex-wrap:wrap;">
+              <strong>Soru ${idx + 1} (${q.sub} • ${q.source})</strong>
+              <strong>${statusTxt}</strong>
+            </div>
+            <p style="font-size:0.9rem; margin-bottom:8px; white-space:pre-line;">${q.q}</p>
+            <div style="font-size:0.84rem;">
+              Senin Cevabın: <strong>${u ? `${u}) ${q.options[u]}` : 'Boş'}</strong><br>
+              Doğru Cevap: <strong style="color:var(--accent)">${q.ans}) ${q.options[q.ans]}</strong>
+            </div>
+            ${q.exp ? `<div class="review-exp">💡 <strong>Çözüm Analizi:</strong> ${q.exp}</div>` : ''}
+          </div>
+        `;
+      }).join('');
+
+      showToast('Sınav sonucu Kayıtlı Denemeler tablosuna otomatik eklendi!');
+    }
+
+    function flagWeakTopic(tid) {
+      haptic();
+      const cur = topicProgress[tid] || { done: false, review: false };
+      topicProgress[tid] = { ...cur, review: true };
+      localStorage.setItem(TOPIC_KEY, JSON.stringify(topicProgress));
+      renderTopics();
+      showToast('Konu tekrar listesine eklendi!');
+    }
+
+    function resetQuizToSetup() {
+      haptic();
+      document.getElementById('quiz-result-view').style.display = 'none';
+      document.getElementById('quiz-active-view').style.display = 'none';
+      document.getElementById('quiz-setup-view').style.display = 'block';
+    }
+
+    // --- 4. KAYITLI DENEMELER (TABLO & GRAFİK) ---
+    const STORAGE_KEY = 'lgs_kocum_exams_v1';
+    let exams = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+
+    function saveExamsToStorage() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(exams));
+      renderExams();
+    }
+
+    function saveCalculatedExam() {
+      haptic();
+      if (!lastCalculated.hasInput) return showToast('Önce Puan modülünde en az 1 soru işaretle!');
+      const nameInput = document.getElementById('quick-exam-name');
+      const dateInput = document.getElementById('quick-exam-date');
+      const name = nameInput.value.trim() || `Deneme #${exams.length + 1}`;
+      const date = dateInput.value || getTodayKey();
+
+      exams.push({
+        id: Date.now(), name, date,
+        score: lastCalculated.score, net: lastCalculated.totalNet, totalQ: 90,
+        sozelNet: lastCalculated.sozelNet, sayisalNet: lastCalculated.sayisalNet,
+        sourceType: 'Puan Hesap',
+        subjects: JSON.parse(JSON.stringify(lastCalculated.subjects))
+      });
+      nameInput.value = '';
+      saveExamsToStorage();
+      showToast(`"${name}" Kayıtlı Denemelere işlendi!`);
+    }
+
+    function deleteExam(id) {
+      haptic(); exams = exams.filter(e => e.id !== id); saveExamsToStorage(); showToast('Deneme silindi.');
+    }
+
+    function renderExams() {
+      exams.sort((a, b) => new Date(a.date) - new Date(b.date));
+      document.getElementById('exam-count-badge').textContent = `${exams.length} Deneme`;
+      const container = document.getElementById('exam-table-container');
+
+      if (exams.length === 0) {
+        ['stat-max', 'stat-avg', 'stat-avg-net', 'stat-diff'].forEach(id => document.getElementById(id).textContent = '-');
+        container.innerHTML = `
+          <div class="empty-deneme-box">
+            <p>Henüz kayıtlı deneme yok. <strong>Deneme Yap</strong> sekmesinden sınav çözdüğünde veya <strong>Puan</strong> modülünden kaydettiğinde sonuçlar otomatik olarak buraya işlenir.</p>
+          </div>
+        `;
+      } else {
+        const scores = exams.map(e => e.score);
+        const nets = exams.map(e => e.net || 0);
+        const max = Math.max(...scores);
+        const avg = scores.reduce((a, b) => a + b, 0) / scores.length;
+        const avgNet = nets.reduce((a, b) => a + b, 0) / nets.length;
+        const diff = exams.length > 1 ? (scores[scores.length - 1] - scores[scores.length - 2]) : 0;
+
+        document.getElementById('stat-max').textContent = max.toFixed(2);
+        document.getElementById('stat-avg').textContent = avg.toFixed(2);
+        document.getElementById('stat-avg-net').textContent = avgNet.toFixed(2);
+        document.getElementById('stat-diff').textContent = exams.length > 1 ? `${diff >= 0 ? '+' : ''}${diff.toFixed(2)}` : '-';
+
+        const rowsHtml = [...exams].reverse().map(ex => {
+          const s = ex.subjects || {};
+          const fmtSub = (k) => s[k] && (s[k].d > 0 || s[k].y > 0) ? `${s[k].net}` : '-';
+          const sozSay = (ex.sozelNet !== undefined && ex.sayisalNet !== undefined) ? `${ex.sozelNet} / ${ex.sayisalNet}` : '-';
+          const isQuiz = ex.sourceType === 'Deneme Yap';
+          const netLabel = ex.totalQ ? `${Number(ex.net).toFixed(2)} / ${ex.totalQ}` : Number(ex.net).toFixed(2);
+
+          return `
+            <tr>
+              <td>
+                <strong>${ex.name}</strong><br>
+                <span style="font-size:0.74rem; color:var(--muted);">${ex.date}</span>
+                <span class="source-tag ${isQuiz ? 'tag-quiz' : 'tag-calc'}">${isQuiz ? '📝 Deneme Yap' : '🧮 Puan Hesap'}</span>
+              </td>
+              <td>${fmtSub('tr')}</td><td>${fmtSub('ink')}</td><td>${fmtSub('din')}</td>
+              <td>${fmtSub('ing')}</td><td>${fmtSub('mat')}</td><td>${fmtSub('fen')}</td>
+              <td>${sozSay}</td>
+              <td><strong>${netLabel}</strong></td>
+              <td><span class="exam-score-badge">${ex.score.toFixed(2)}</span></td>
+              <td><button class="btn-3d btn-danger btn-mini" onclick="deleteExam(${ex.id})">🗑️</button></td>
+            </tr>
+          `;
+        }).join('');
+
+        container.innerHTML = `
+          <div class="table-wrap">
+            <table class="exam-table">
+              <thead>
+                <tr>
+                  <th>Deneme & Kaynak</th><th>TR</th><th>İNK</th><th>DİN</th><th>İNG</th><th>MAT</th><th>FEN</th>
+                  <th>Söz / Say</th><th>Top. Net</th><th>Puan</th><th>Sil</th>
+                </tr>
+              </thead>
+              <tbody>${rowsHtml}</tbody>
+            </table>
+          </div>
+        `;
+      }
+      if (document.getElementById('tab-deneme').classList.contains('active')) drawChart();
+    }
+
+    function drawChart() {
+      const canvas = document.getElementById('examChart');
+      const wrap = canvas.parentElement;
+      const w = wrap.clientWidth - 24;
+      if (w <= 0) return;
+      const h = 230, dpr = window.devicePixelRatio || 1;
+      canvas.width = w * dpr; canvas.height = h * dpr;
+      canvas.style.width = w + 'px'; canvas.style.height = h + 'px';
+      const ctx = canvas.getContext('2d');
+      ctx.scale(dpr, dpr); ctx.clearRect(0, 0, w, h);
+
+      const styles = getComputedStyle(document.body);
+      const gridColor = styles.getPropertyValue('--border').trim() || '#e2e8f0';
+      const mutedColor = styles.getPropertyValue('--muted').trim() || '#64748b';
+      const textColor = styles.getPropertyValue('--text').trim() || '#1e293b';
+
+      const padL = 38, padR = 18, padT = 20, padB = 34;
+      const chartW = w - padL - padR, chartH = h - padT - padB;
+      ctx.strokeStyle = gridColor; ctx.fillStyle = mutedColor; ctx.font = '11px sans-serif'; ctx.textAlign = 'right';
+      [100, 200, 300, 400, 500].forEach(val => {
+        const y = padT + chartH - ((val - 100) / 400) * chartH;
+        ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(w - padR, y); ctx.stroke();
+        ctx.fillText(val, padL - 6, y + 4);
+      });
+
+      if (exams.length === 0) {
+        ctx.fillStyle = mutedColor; ctx.textAlign = 'center'; ctx.font = '13px sans-serif';
+        ctx.fillText('Grafik için Deneme Yap veya Puan modülünden kayıt oluştur', w / 2, h / 2);
+        return;
+      }
+
+      const pts = exams.map((ex, i) => ({
+        x: exams.length === 1 ? padL + chartW / 2 : padL + (i / (exams.length - 1)) * chartW,
+        y: padT + chartH - ((ex.score - 100) / 400) * chartH, ex
+      }));
+
+      if (pts.length > 1) {
+        const grad = ctx.createLinearGradient(0, padT, 0, h - padB);
+        grad.addColorStop(0, 'rgba(99, 102, 241, 0.30)'); grad.addColorStop(1, 'rgba(99, 102, 241, 0.0)');
+        ctx.beginPath(); ctx.moveTo(pts[0].x, h - padB);
+        pts.forEach(p => ctx.lineTo(p.x, p.y));
+        ctx.lineTo(pts[pts.length - 1].x, h - padB); ctx.closePath();
+        ctx.fillStyle = grad; ctx.fill();
+
+        ctx.beginPath(); pts.forEach((p, i) => i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y));
+        ctx.strokeStyle = '#6366f1'; ctx.lineWidth = 3; ctx.stroke();
+      }
+
+      ctx.textAlign = 'center';
+      pts.forEach(p => {
+        ctx.beginPath(); ctx.arc(p.x, p.y, 6, 0, Math.PI * 2);
+        ctx.fillStyle = '#10b981'; ctx.fill();
+        ctx.lineWidth = 2; ctx.strokeStyle = '#ffffff'; ctx.stroke();
+        ctx.fillStyle = textColor; ctx.font = 'bold 11px sans-serif';
+        ctx.fillText(Math.round(p.ex.score), p.x, p.y - 10);
+        ctx.fillStyle = mutedColor; ctx.font = '10px sans-serif';
+        const shortName = p.ex.name.length > 9 ? p.ex.name.slice(0, 8) + '…' : p.ex.name;
+        ctx.fillText(shortName, p.x, h - 12);
+      });
+    }
+
+    // --- 5. KONULAR MODÜLÜ ---
+    const TOPIC_KEY = 'lgs_kocum_topics_v1';
+    let topicProgress = JSON.parse(localStorage.getItem(TOPIC_KEY) || '{}');
+    let activeSubjectFilter = 'Tümü';
+
+    function renderTopics() {
+      const subjects = ['Tümü', 'Türkçe', 'Matematik', 'Fen Bilimleri', 'İnkılap Tarihi', 'Din Kültürü', 'İngilizce'];
+      const filterEl = document.getElementById('topic-filters');
+      filterEl.innerHTML = '';
+      subjects.forEach(s => {
+        const b = document.createElement('button');
+        b.className = `btn-3d ${activeSubjectFilter === s ? 'btn-primary' : 'btn-neutral'}`;
+        b.textContent = s;
+        b.onclick = () => { haptic(); activeSubjectFilter = s; renderTopics(); };
+        filterEl.appendChild(b);
+      });
+
+      const doneCount = TOPICS_DATA.filter(t => topicProgress[t.id]?.done).length;
+      const pct = Math.round((doneCount / TOPICS_DATA.length) * 100);
+      document.getElementById('topic-overall-badge').textContent = `${doneCount} / ${TOPICS_DATA.length} Konu`;
+      document.getElementById('topic-pct-text').textContent = `%${pct}`;
+      document.getElementById('topic-bar-fill').style.width = `${pct}%`;
+
+      const listEl = document.getElementById('topic-list');
+      listEl.innerHTML = '';
+      const filtered = activeSubjectFilter === 'Tümü' ? TOPICS_DATA : TOPICS_DATA.filter(t => t.sub === activeSubjectFilter);
+
+      filtered.forEach(t => {
+        const prog = topicProgress[t.id] || { done: false, review: false };
+        const qCount = QUESTION_BANK.filter(q => q.topicId === t.id).length;
+        const div = document.createElement('div');
+        div.className = `topic-item ${prog.done ? 'done' : ''} ${prog.review && !prog.done ? 'review' : ''}`;
+        div.innerHTML = `
+          <label class="topic-left">
+            <input type="checkbox" ${prog.done ? 'checked' : ''} onchange="toggleTopicDone('${t.id}')">
+            <div>
+              <span class="topic-title">${t.title}</span>
+              <span class="topic-subtag">${t.sub} • ${qCount} Çıkmış Soru</span>
+            </div>
+          </label>
+          <div class="topic-actions">
+            ${qCount > 0 ? `<button class="btn-3d btn-accent btn-mini" onclick="startTopicQuiz('${t.id}')">🧩 ${qCount} Soru Çöz</button>` : ''}
+            <button class="btn-3d ${prog.review ? 'btn-warn' : 'btn-neutral'} btn-mini" onclick="toggleTopicReview('${t.id}')" title="Tekrar İşareti">
+              ${prog.review ? '🔁 Tekrar' : '🔁'}
+            </button>
+          </div>
+        `;
+        listEl.appendChild(div);
+      });
+    }
+
+    function toggleTopicDone(id) {
+      haptic();
+      const cur = topicProgress[id] || { done: false, review: false };
+      topicProgress[id] = { ...cur, done: !cur.done };
+      localStorage.setItem(TOPIC_KEY, JSON.stringify(topicProgress));
+      renderTopics();
+    }
+
+    function toggleTopicReview(id) {
+      haptic();
+      const cur = topicProgress[id] || { done: false, review: false };
+      topicProgress[id] = { ...cur, review: !cur.review };
+      localStorage.setItem(TOPIC_KEY, JSON.stringify(topicProgress));
+      renderTopics();
+    }
+
+    // --- BAŞLAT ---
+    document.getElementById('quick-exam-date').value = getTodayKey();
+    renderSubjects();
+    calculateLGS(false);
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+    renderExams();
+    updateTimerUI();
+    renderTimerStats();
+    initQuizSetup();
+    renderTopics();
+    window.addEventListener('resize', () => {
+      if (document.getElementById('tab-deneme').classList.contains('active')) drawChart();
+    });
+  </script>
+</body>
+</html>

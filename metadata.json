@@ -1,0 +1,6 @@
+{
+  "name": "LGS Koçum",
+  "description": "2027 LGS Sınav Hazırlık Asistanı: Puan hesaplama, çalışma sayacı, çıkmış soru denemeleri, gelişim grafiği ve konu takip çizelgesi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
