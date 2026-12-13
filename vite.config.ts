@@ -7,7 +7,8 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   const isGhPages = process.env.GITHUB_PAGES === 'true';
-  const basePath = isGhPages ? '/LGS-Kocum/' : '/';
+  const repoName = process.env.GITHUB_REPOSITORY?.split('/')[1] || 'LGS-Kocum-v1';
+  const basePath = isGhPages ? `/${repoName}/` : '/';
 
   return {
     base: basePath,
