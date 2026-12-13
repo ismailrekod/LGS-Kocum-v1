@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 185" width="600" height="185">
+  <rect width="600" height="185" fill="#ffffff" rx="10"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" text-anchor="middle">
+    <rect x="14" y="12" width="275" height="68" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="151" y="32" font-size="12.5" font-weight="700" fill="#1e293b">16°C'de yetiştirilmiş sirke sineği</text>
+    <text x="151" y="58" font-size="12" fill="#334155">Larva  →  Pupa  →  Düz kanatlı sinek</text>
+    <rect x="311" y="12" width="275" height="68" rx="8" fill="#fef3c7" stroke="#f59e0b"/>
+    <text x="448" y="32" font-size="12.5" font-weight="700" fill="#1e293b">25°C'de yetiştirilmiş sirke sineği</text>
+    <text x="448" y="58" font-size="12" fill="#334155">Larva  →  Pupa  →  Kıvrık kanatlı sinek</text>
+    <!-- Bottom experiment -->
+    <rect x="14" y="96" width="128" height="72" rx="8" fill="#ffedd5" stroke="#ea580c"/>
+    <text x="78" y="120" font-size="11.5" font-weight="700" fill="#9a3412">25°C'deki kıvrık</text>
+    <text x="78" y="138" font-size="11.5" font-weight="700" fill="#9a3412">kanatlı sinek</text>
+    <text x="154" y="138" font-size="18" font-weight="700" fill="#475569">→</text>
+    <rect x="166" y="96" width="126" height="72" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+    <text x="229" y="128" font-size="11.5" font-weight="700" fill="#1e293b">Yumurtaları</text>
+    <text x="229" y="146" font-size="11.5" font-weight="700" fill="#1e293b">alınıyor</text>
+    <text x="304" y="138" font-size="18" font-weight="700" fill="#475569">→</text>
+    <rect x="316" y="96" width="126" height="72" rx="8" fill="#e0f2fe" stroke="#0284c7"/>
+    <text x="379" y="128" font-size="11.5" font-weight="700" fill="#075985">16°C'de</text>
+    <text x="379" y="146" font-size="11.5" font-weight="700" fill="#075985">yetiştiriliyor</text>
+    <text x="454" y="138" font-size="18" font-weight="700" fill="#475569">→</text>
+    <rect x="466" y="96" width="120" height="72" rx="8" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="526" y="128" font-size="11.5" font-weight="700" fill="#166534">Düz kanatlı</text>
+    <text x="526" y="146" font-size="11.5" font-weight="700" fill="#166534">sinek oluşuyor</text>
+  </g>
+</svg>

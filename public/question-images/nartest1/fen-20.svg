@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 135" width="560" height="135">
+  <rect width="560" height="135" fill="#ffffff" rx="10"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" text-anchor="middle">
+    <rect x="14" y="22" width="130" height="88" rx="10" fill="#f1f5f9" stroke="#64748b"/>
+    <text x="79" y="58" font-size="13" font-weight="700" fill="#1e293b">Tek yumurta ikizi</text>
+    <text x="79" y="78" font-size="13" font-weight="700" fill="#1e293b">olmayan 2 kardeş</text>
+    <text x="162" y="70" font-size="20" font-weight="700" fill="#475569">→</text>
+    <rect x="180" y="22" width="145" height="88" rx="10" fill="#ffe4e6" stroke="#e11d48"/>
+    <text x="252" y="58" font-size="13" font-weight="700" fill="#9f1239">Deri hücrelerinden</text>
+    <text x="252" y="78" font-size="13" font-weight="700" fill="#9f1239">alınan örnekler</text>
+    <text x="344" y="70" font-size="20" font-weight="700" fill="#475569">→</text>
+    <rect x="364" y="22" width="84" height="88" rx="10" fill="#e0f2fe" stroke="#0284c7"/>
+    <text x="406" y="46" font-size="12" font-weight="700" fill="#075985">1. kardeş</text>
+    <text x="406" y="80" font-size="15" font-weight="800" fill="#0284c7">DNA</text>
+    <text x="457" y="72" font-size="16" font-weight="700" fill="#475569">↔</text>
+    <rect x="466" y="22" width="84" height="88" rx="10" fill="#fce7f3" stroke="#db2777"/>
+    <text x="508" y="46" font-size="12" font-weight="700" fill="#9d174d">2. kardeş</text>
+    <text x="508" y="80" font-size="15" font-weight="800" fill="#db2777">DNA</text>
+  </g>
+</svg>

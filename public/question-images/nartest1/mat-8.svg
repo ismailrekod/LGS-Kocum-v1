@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 135" width="560" height="135">
+  <rect width="560" height="135" fill="#ffffff" rx="10"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" text-anchor="middle">
+    <rect x="16" y="18" width="110" height="98" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+    <rect x="26" y="22" width="12" height="14" fill="#f59e0b"/><rect x="42" y="22" width="12" height="14" fill="#f59e0b"/>
+    <rect x="58" y="22" width="12" height="14" fill="#f59e0b"/><rect x="74" y="22" width="12" height="14" fill="#f59e0b"/>
+    <text x="71" y="72" font-size="16" font-weight="800" fill="#1e293b">16 GB</text>
+    <text x="71" y="94" font-size="12" fill="#475569">hafıza kartı</text>
+    <text x="150" y="72" font-size="22" font-weight="700" fill="#ea580c">→</text>
+    <rect x="174" y="26" width="175" height="80" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+    <rect x="174" y="26" width="175" height="26" rx="6" fill="#ea580c"/>
+    <text x="261" y="43" fill="#ffffff" font-size="11.5" font-weight="700">BİRİM DÖNÜŞÜMÜ</text>
+    <text x="261" y="82" font-size="14" font-weight="800" fill="#1e293b">1 GB = 2¹⁰ MB</text>
+    <text x="372" y="72" font-size="22" font-weight="700" fill="#ea580c">→</text>
+    <rect x="396" y="20" width="146" height="94" rx="8" fill="#fefce8" stroke="#eab308" stroke-width="1.5"/>
+    <polygon points="416,80 448,46 476,74 494,58 522,80" fill="#fde047"/>
+    <circle cx="496" cy="40" r="8" fill="#f59e0b"/>
+    <text x="469" y="102" font-size="13" font-weight="700" fill="#1e293b">1 fotoğraf = 8 MB</text>
+  </g>
+</svg>

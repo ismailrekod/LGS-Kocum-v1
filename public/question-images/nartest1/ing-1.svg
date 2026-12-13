@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" width="540" height="280">
+  <rect width="540" height="280" fill="#fef3c7" rx="14"/>
+  <rect x="16" y="16" width="508" height="248" fill="#ffffff" stroke="#f59e0b" stroke-width="3" rx="12"/>
+  <polygon points="40,16 55,40 70,16" fill="#ec4899"/>
+  <polygon points="85,16 100,40 115,16" fill="#3b82f6"/>
+  <polygon points="130,16 145,40 160,16" fill="#10b981"/>
+  <polygon points="380,16 395,40 410,16" fill="#f59e0b"/>
+  <polygon points="425,16 440,40 455,16" fill="#8b5cf6"/>
+  <polygon points="470,16 485,40 500,16" fill="#ec4899"/>
+  <circle cx="54" cy="110" r="24" fill="#fb7185"/><line x1="54" y1="134" x2="54" y2="180" stroke="#94a3b8"/>
+  <circle cx="486" cy="110" r="24" fill="#38bdf8"/><line x1="486" y1="134" x2="486" y2="180" stroke="#94a3b8"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" fill="#1e293b">
+    <text x="105" y="75" font-weight="700" fill="#be185d">Dear Susan,</text>
+    <text x="105" y="102">I hope you are well! I would love you to come</text>
+    <text x="105" y="124">to my birthday party this Saturday at 4 p.m.</text>
+    <text x="105" y="146">at my house. We will have food, music, and</text>
+    <text x="105" y="168">games.</text>
+    <text x="105" y="198">Please let me know if you can come.</text>
+    <text x="105" y="220">I hope to see you there!</text>
+    <text x="360" y="242" font-weight="700" fill="#be185d">Best wishes, Yuka</text>
+  </g>
+</svg>

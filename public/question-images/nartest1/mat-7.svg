@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 105" width="600" height="105">
+  <rect width="600" height="105" fill="#ffffff" rx="10"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" text-anchor="middle">
+    <rect x="12" y="12" width="160" height="80" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+    <rect x="12" y="12" width="160" height="26" rx="6" fill="#16a34a"/>
+    <text x="92" y="29" fill="#ffffff" font-size="11.5" font-weight="700">TAŞIMA ROBOTU</text>
+    <text x="92" y="55" font-size="11.5" fill="#1e293b">En Fazla Kapasite:</text>
+    <text x="92" y="77" font-size="16" font-weight="800" fill="#dc2626">√51 kg</text>
+    <rect x="184" y="12" width="94" height="80" rx="8" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.5"/>
+    <rect x="184" y="12" width="94" height="26" rx="6" fill="#0ea5e9"/>
+    <text x="231" y="29" fill="#ffffff" font-size="12" font-weight="700">K Kolisi</text>
+    <text x="231" y="68" fill="#0f172a" font-size="16" font-weight="800">4√3 kg</text><rect x="288" y="12" width="94" height="80" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+    <rect x="288" y="12" width="94" height="26" rx="6" fill="#f59e0b"/>
+    <text x="335" y="29" fill="#ffffff" font-size="12" font-weight="700">L Kolisi</text>
+    <text x="335" y="68" fill="#0f172a" font-size="16" font-weight="800">2√11 kg</text><rect x="392" y="12" width="94" height="80" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+    <rect x="392" y="12" width="94" height="26" rx="6" fill="#64748b"/>
+    <text x="439" y="29" fill="#ffffff" font-size="12" font-weight="700">M Kolisi</text>
+    <text x="439" y="68" fill="#0f172a" font-size="16" font-weight="800">3√6 kg</text><rect x="496" y="12" width="94" height="80" rx="8" fill="#ecfccb" stroke="#84cc16" stroke-width="1.5"/>
+    <rect x="496" y="12" width="94" height="26" rx="6" fill="#84cc16"/>
+    <text x="543" y="29" fill="#ffffff" font-size="12" font-weight="700">N Kolisi</text>
+    <text x="543" y="68" fill="#0f172a" font-size="16" font-weight="800">5√2 kg</text>
+  </g>
+</svg>

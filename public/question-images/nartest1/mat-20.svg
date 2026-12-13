@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 115" width="540" height="115">
+  <rect width="540" height="115" fill="#ffffff" rx="10"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" text-anchor="middle">
+    <rect x="16" y="14" width="90" height="86" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="61" y="42" font-size="11" font-weight="800" fill="#b45309">ATIK PİL</text>
+    <text x="61" y="58" font-size="11" font-weight="800" fill="#b45309">KUTUSU</text>
+    <text x="61" y="84" font-size="16" font-weight="800" fill="#dc2626">+  −</text>
+    <rect x="124" y="20" width="400" height="32" fill="#94a3b8"/>
+    <text x="220" y="41" fill="#ffffff" font-size="12.5" font-weight="700">Toplama Noktası (Kutu) Sayısı</text>
+    <text x="422" y="41" fill="#ffffff" font-size="12.5" font-weight="700">1 Kutuda Yıllık Toplanan Pil</text>
+    <rect x="124" y="52" width="400" height="40" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="220" y="77" fill="#1e293b" font-size="14" font-weight="700">50 Adet Kutu</text>
+    <text x="422" y="77" fill="#dc2626" font-size="14.5" font-weight="800">3,6 · 10² kg</text>
+  </g>
+</svg>

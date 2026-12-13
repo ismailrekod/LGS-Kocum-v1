@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 200" width="460" height="200">
+  <rect width="460" height="200" fill="#ffffff" rx="10"/>
+  <rect x="85" y="76" width="80" height="80" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="165" y="36" width="120" height="120" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="285" y="66" width="90" height="90" fill="#e9d5ff" stroke="#9333ea" stroke-width="1.5"/>
+  <line x1="65" y1="156" x2="395" y2="156" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="85" cy="156" r="4" fill="#dc2626"/>
+  <circle cx="375" cy="156" r="4" fill="#dc2626"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">
+    <text x="125" y="121">64 cm²</text>
+    <text x="225" y="101">144 cm²</text>
+    <text x="330" y="116">81 cm²</text>
+    <text x="80" y="145" fill="#dc2626">A</text>
+    <text x="382" y="145" fill="#dc2626">B</text>
+    <text x="230" y="182">|AB| = ?</text>
+  </g>
+</svg>

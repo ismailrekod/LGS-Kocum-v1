@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190">
+  <rect width="600" height="190" fill="#ffffff" rx="10"/>
+  <rect x="130" y="10" width="460" height="34" fill="#a855f7" rx="4"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" text-anchor="middle">
+    <g fill="#ffffff" font-weight="700">
+      <text x="187" y="32">Amanda</text><text x="302" y="32">Steve</text><text x="417" y="32">Nick</text><text x="532" y="32">Hannah</text>
+    </g>
+    <rect x="10" y="46" width="580" height="32" fill="#faf5ff" rx="3"/>
+      <text x="70" y="67" font-weight="700" fill="#1e293b">Reading</text>
+      <text x="187" y="67" fill="#334155">fun</text>
+      <text x="302" y="67" fill="#334155">boring</text>
+      <text x="417" y="67" fill="#334155">unbearable</text>
+      <text x="532" y="67" fill="#334155">awesome</text><rect x="10" y="80" width="580" height="32" fill="#f3e8ff" rx="3"/>
+      <text x="70" y="101" font-weight="700" fill="#1e293b">Shopping</text>
+      <text x="187" y="101" fill="#334155">ridiculous</text>
+      <text x="302" y="101" fill="#334155">exciting</text>
+      <text x="417" y="101" fill="#334155">fantastic</text>
+      <text x="532" y="101" fill="#334155">boring</text><rect x="10" y="114" width="580" height="32" fill="#faf5ff" rx="3"/>
+      <text x="70" y="135" font-weight="700" fill="#1e293b">Camping</text>
+      <text x="187" y="135" fill="#334155">terrific</text>
+      <text x="302" y="135" fill="#334155">amazing</text>
+      <text x="417" y="135" fill="#334155">exciting</text>
+      <text x="532" y="135" fill="#334155">interesting</text><rect x="10" y="148" width="580" height="32" fill="#f3e8ff" rx="3"/>
+      <text x="70" y="169" font-weight="700" fill="#1e293b">Swimming</text>
+      <text x="187" y="169" fill="#334155">great</text>
+      <text x="302" y="169" fill="#334155">fun</text>
+      <text x="417" y="169" fill="#334155">terrible</text>
+      <text x="532" y="169" fill="#334155">fantastic</text>
+  </g>
+</svg>

@@ -68,7 +68,10 @@ export interface LgsQuestion {
   year: number;
   source: string;
   q: string;
+  image?: string;
+  imageAlt?: string;
   options: Record<OptionLetter, string>;
+  optionImages?: Partial<Record<OptionLetter, string>>;
   ans: OptionLetter;
   exp: string;
 }

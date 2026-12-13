@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" width="460" height="320">
+  <rect width="460" height="320" fill="#ffffff" rx="10"/>
+  <!-- Blue rectangle 12x5 => 240x100 -->
+  <rect x="110" y="110" width="240" height="100" fill="#bae6fd" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="230" y="166" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="700" fill="#0f172a">60 cm²</text>
+  <!-- Left triangle (base 100 on left edge) -->
+  <polygon points="110,110 110,210 23.4,160" fill="#bbf7d0" stroke="#15803d" stroke-width="1.8"/>
+  <!-- Top 2 triangles (base 100 each: 110..210, 210..310) -->
+  <polygon points="110,110 210,110 160,23.4" fill="#bbf7d0" stroke="#15803d" stroke-width="1.8"/>
+  <polygon points="210,110 310,110 260,23.4" fill="#bbf7d0" stroke="#15803d" stroke-width="1.8"/>
+  <!-- Bottom 3 triangles (base 100 each: 110..210, 210..310, 310..410 - sticking out past 350!) -->
+  <polygon points="110,210 210,210 160,296.6" fill="#bbf7d0" stroke="#15803d" stroke-width="1.8"/>
+  <polygon points="210,210 310,210 260,296.6" fill="#bbf7d0" stroke="#15803d" stroke-width="1.8"/>
+  <polygon points="310,210 410,210 360,296.6" fill="#bbf7d0" stroke="#15803d" stroke-width="1.8"/>
+  <circle cx="110" cy="110" r="4.5" fill="#dc2626"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 185" width="480" height="185">
+  <rect width="480" height="185" fill="#ffffff" rx="10"/>
+  <line x1="30" y1="158" x2="450" y2="158" stroke="#64748b" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">
+    <!-- Pole A: 6m => 108px -->
+    <text x="95" y="34" text-anchor="middle">A Direği</text>
+    <rect x="90" y="50" width="10" height="108" fill="#cbd5e1" stroke="#475569"/>
+    <rect x="90" y="50" width="24" height="7" fill="#94a3b8"/>
+    <line x1="65" y1="50" x2="65" y2="158" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="58" y="108" text-anchor="end">6 m</text>
+    <!-- Sapling 2m => 36px -->
+    <rect x="237" y="136" width="6" height="22" fill="#854d0e"/>
+    <circle cx="240" cy="126" r="14" fill="#86efac" stroke="#16a34a"/>
+    <line x1="264" y1="122" x2="264" y2="158" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="272" y="144" fill="#15803d">2 m (İlk Boy)</text>
+    <!-- Pole B: 7m => 126px -->
+    <text x="385" y="18" text-anchor="middle">B Direği</text>
+    <rect x="380" y="32" width="10" height="126" fill="#cbd5e1" stroke="#475569"/>
+    <rect x="366" y="32" width="24" height="7" fill="#94a3b8"/>
+    <line x1="415" y1="32" x2="415" y2="158" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="422" y="98">7 m</text>
+  </g>
+</svg>

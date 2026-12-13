@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250">
+  <rect width="680" height="250" fill="#ffffff" rx="10"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <rect x="12" y="14" width="210" height="222" rx="10" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+    <rect x="12" y="14" width="210" height="36" rx="10" fill="#e11d48"/>
+    <text x="117" y="37" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">ÇANAKKALE CEPHESİ</text>
+    <text x="24" y="72" font-size="11.5" fill="#1e293b">• 19. Tümen Komutanlığına</text><text x="32" y="88" font-size="11.5" fill="#1e293b">atandı.</text>
+    <text x="24" y="112" font-size="11.5" fill="#1e293b">• Arıburnu'na çıkarma yapan</text><text x="32" y="128" font-size="11.5" fill="#1e293b">düşmanı durdurmak için</text><text x="32" y="144" font-size="11.5" fill="#1e293b">birliklerini harekete geçirdi.</text>
+    <text x="24" y="168" font-size="11.5" fill="#1e293b">• Anafartalar Grup Komutanı</text><text x="32" y="184" font-size="11.5" fill="#1e293b">olarak Conkbayırı'nda düş-</text><text x="32" y="200" font-size="11.5" fill="#1e293b">man ilerleyişini durdurdu.</text>
+
+    <rect x="235" y="14" width="210" height="222" rx="10" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.5"/>
+    <rect x="235" y="14" width="210" height="36" rx="10" fill="#7e22ce"/>
+    <text x="340" y="37" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">KAFKAS CEPHESİ</text>
+    <text x="247" y="72" font-size="11.5" fill="#1e293b">• 16. Kolordu Komutanı olarak</text><text x="255" y="88" font-size="11.5" fill="#1e293b">Doğu Anadolu'da görev yaptı.</text>
+    <text x="247" y="112" font-size="11.5" fill="#1e293b">• Yönettiği harekâtlarla Muş</text><text x="255" y="128" font-size="11.5" fill="#1e293b">ve Bitlis'in Rus işgalinden</text><text x="255" y="144" font-size="11.5" fill="#1e293b">kurtarılmasında rol oynadı.</text>
+    <text x="247" y="168" font-size="11.5" fill="#1e293b">• Bu başarılar, Osmanlı'nın</text><text x="255" y="184" font-size="11.5" fill="#1e293b">bölgedeki askerî konumunu</text><text x="255" y="200" font-size="11.5" fill="#1e293b">güçlendirdi.</text>
+
+    <rect x="458" y="14" width="210" height="222" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+    <rect x="458" y="14" width="210" height="36" rx="10" fill="#15803d"/>
+    <text x="563" y="37" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">SURİYE-FİLİSTİN CEPHESİ</text>
+    <text x="470" y="72" font-size="11.5" fill="#1e293b">• 7. Ordu Komutanlığına atandı.</text>
+    <text x="470" y="102" font-size="11.5" fill="#1e293b">• Askerlerin donanım, ikmal</text><text x="478" y="118" font-size="11.5" fill="#1e293b">ve ulaşım sorunlarını üst</text><text x="478" y="134" font-size="11.5" fill="#1e293b">makamlara raporladı.</text>
+    <text x="470" y="162" font-size="11.5" fill="#1e293b">• İngiliz ilerleyişini Halep'in</text><text x="478" y="178" font-size="11.5" fill="#1e293b">kuzeyinde kurduğu savunma</text><text x="478" y="194" font-size="11.5" fill="#1e293b">hattında durdurdu.</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" width="520" height="140">
+  <rect width="520" height="140" fill="#ffffff" rx="10"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" text-anchor="middle">
+    <rect x="45" y="14" width="70" height="48" rx="6" fill="#fef9c3" stroke="#475569" stroke-width="1.5"/>
+    <text x="80" y="44" font-size="17" font-weight="800" fill="#0f172a">√16</text><rect x="135" y="14" width="70" height="48" rx="6" fill="#fef08a" stroke="#475569" stroke-width="1.5"/>
+    <text x="170" y="44" font-size="17" font-weight="800" fill="#0f172a">√25</text><rect x="225" y="14" width="70" height="48" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+    <text x="260" y="44" font-size="17" font-weight="800" fill="#0f172a">√36</text><rect x="315" y="14" width="70" height="48" rx="6" fill="#fbcfe8" stroke="#475569" stroke-width="1.5"/>
+    <text x="350" y="44" font-size="17" font-weight="800" fill="#0f172a">√49</text><rect x="405" y="14" width="70" height="48" rx="6" fill="#fef9c3" stroke="#475569" stroke-width="1.5"/>
+    <text x="440" y="44" font-size="17" font-weight="800" fill="#0f172a">√64</text>
+    <!-- Big square root expression -->
+    <polyline points="120,104 132,122 148,80 398,80" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+    <rect x="160" y="90" width="34" height="34" fill="#334155" rx="4"/>
+    <text x="208" y="114" font-size="20" font-weight="800" fill="#0f172a">+</text><rect x="222" y="90" width="34" height="34" fill="#334155" rx="4"/>
+    <text x="270" y="114" font-size="20" font-weight="800" fill="#0f172a">+</text><rect x="284" y="90" width="34" height="34" fill="#334155" rx="4"/>
+    <text x="332" y="114" font-size="20" font-weight="800" fill="#0f172a">+</text><rect x="346" y="90" width="34" height="34" fill="#334155" rx="4"/>
+    
+  </g>
+</svg>

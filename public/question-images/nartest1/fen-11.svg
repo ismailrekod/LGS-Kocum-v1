@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210">
+  <rect width="400" height="210" fill="#ffffff" rx="10"/>
+  <g transform="translate(60,35)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <text x="0" y="-12" font-size="13" font-weight="700" fill="#1e293b">Genotip oranı (%)</text>
+    <line x1="0" y1="140" x2="275" y2="140" stroke="#1e293b" stroke-width="2"/>
+    <line x1="0" y1="140" x2="0" y2="10" stroke="#1e293b" stroke-width="2"/>
+    <text x="282" y="144" font-size="12.5" font-weight="700" fill="#1e293b">Genotipler</text>
+    <line x1="0" y1="90" x2="250" y2="90" stroke="#cbd5e1" stroke-dasharray="4,4"/>
+    <line x1="0" y1="40" x2="250" y2="40" stroke="#cbd5e1" stroke-dasharray="4,4"/>
+    <text x="-10" y="94" text-anchor="end" font-size="12" fill="#334155">25</text>
+    <text x="-10" y="44" text-anchor="end" font-size="12" fill="#334155">50</text>
+    <rect x="38" y="90" width="34" height="50" fill="#ea580c"/>
+    <rect x="113" y="40" width="34" height="100" fill="#ea580c"/>
+    <rect x="188" y="90" width="34" height="50" fill="#ea580c"/>
+    <text x="55" y="158" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">DD</text>
+    <text x="130" y="158" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">Dd</text>
+    <text x="205" y="158" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">dd</text>
+  </g>
+</svg>

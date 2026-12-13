@@ -12,7 +12,9 @@ import {
   Play,
   RotateCcw,
   Shuffle,
+  X,
   XCircle,
+  ZoomIn,
 } from 'lucide-react';
 import { SUBJECTS, SUB_TO_ID, TOPICS_DATA } from '../data/curriculum';
 import { MEB_PROFILES, calculateMebScore } from '../data/mebScoring';
@@ -132,6 +134,12 @@ function getTodayKey(): string {
   return new Date().toISOString().split('T')[0];
 }
 
+function resolveAssetUrl(path: string): string {
+  if (/^(https?:|data:|blob:)/.test(path)) return path;
+  const clean = path.replace(/^\/+/, '');
+  return `${import.meta.env.BASE_URL}${clean}`;
+}
+
 function gradeSession(
   session: SessionType,
   questions: LgsQuestion[],
@@ -230,6 +238,9 @@ export function PracticeQuiz({
 
   // Final result review filter & double-save guard
   const [reviewFilter, setReviewFilter] = useState<ReviewFilter>('all');
+  const [zoomedImage, setZoomedImage] = useState<{ src: string; alt: string } | null>(
+    null
+  );
   const savedPkgIdRef = useRef<number | null>(null);
 
   // Topic-only practice mode (launched from Konular tab)
@@ -629,11 +640,38 @@ export function PracticeQuiz({
             <p className="text-base sm:text-[17px] leading-relaxed font-medium text-slate-900 dark:text-slate-100 whitespace-pre-line">
               {q.q}
             </p>
+
+            {q.image && (
+              <div className="pt-1">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setZoomedImage({
+                      src: resolveAssetUrl(q.image!),
+                      alt: q.imageAlt || `${q.sub} soru görseli`,
+                    })
+                  }
+                  className="group relative inline-flex max-w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-2.5 overflow-hidden hover:border-indigo-400 transition-colors"
+                >
+                  <img
+                    src={resolveAssetUrl(q.image)}
+                    alt={q.imageAlt || `${q.sub} soru görseli`}
+                    className="max-h-72 sm:max-h-80 w-auto object-contain mx-auto"
+                    loading="lazy"
+                  />
+                  <span className="absolute bottom-2 right-2 h-7 px-2 rounded-lg bg-slate-900/75 text-white text-[11px] font-medium inline-flex items-center gap-1 opacity-85 group-hover:opacity-100">
+                    <ZoomIn className="w-3.5 h-3.5" />
+                    Büyüt
+                  </span>
+                </button>
+              </div>
+            )}
           </div>
 
           <div className="space-y-2.5 pt-2">
             {(['A', 'B', 'C', 'D'] as OptionLetter[]).map((letter) => {
               const selected = userAns === letter;
+              const optImg = q.optionImages?.[letter];
               return (
                 <button
                   key={letter}
@@ -659,7 +697,21 @@ export function PracticeQuiz({
                   >
                     {letter}
                   </span>
-                  <span className="leading-snug pt-0.5">{q.options[letter]}</span>
+                  <div className="flex-1 space-y-2">
+                    {q.options[letter] && (
+                      <span className="block leading-snug pt-0.5">
+                        {q.options[letter]}
+                      </span>
+                    )}
+                    {optImg && (
+                      <img
+                        src={resolveAssetUrl(optImg)}
+                        alt={`${letter} seçeneği görseli`}
+                        className="max-h-28 w-auto rounded-lg bg-white p-1.5 object-contain border border-slate-200 dark:border-slate-700"
+                        loading="lazy"
+                      />
+                    )}
+                  </div>
                 </button>
               );
             })}
@@ -725,6 +777,34 @@ export function PracticeQuiz({
             <ArrowRight className="w-4 h-4" />
           </button>
         </div>
+
+        {zoomedImage && (
+          <div
+            role="dialog"
+            aria-modal="true"
+            onClick={() => setZoomedImage(null)}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4"
+          >
+            <div
+              onClick={(e) => e.stopPropagation()}
+              className="relative max-w-4xl w-full rounded-2xl bg-white p-3 sm:p-4 shadow-2xl"
+            >
+              <button
+                type="button"
+                onClick={() => setZoomedImage(null)}
+                aria-label="Görseli kapat"
+                className="absolute top-3 right-3 h-9 w-9 rounded-lg bg-slate-900/80 text-white inline-flex items-center justify-center hover:bg-slate-900"
+              >
+                <X className="w-4 h-4" />
+              </button>
+              <img
+                src={zoomedImage.src}
+                alt={zoomedImage.alt}
+                className="max-h-[82vh] w-auto mx-auto object-contain"
+              />
+            </div>
+          </div>
+        )}
       </div>
     );
   }
@@ -1152,6 +1232,17 @@ export function PracticeQuiz({
                       {q.q}
                     </p>
 
+                    {q.image && (
+                      <div className="pt-1">
+                        <img
+                          src={resolveAssetUrl(q.image)}
+                          alt={q.imageAlt || `${q.sub} soru görseli`}
+                          className="max-h-56 w-auto rounded-lg border border-slate-200 dark:border-slate-700 bg-white p-2 object-contain"
+                          loading="lazy"
+                        />
+                      </div>
+                    )}
+
                     <div className="text-xs sm:text-sm space-y-1 text-slate-700 dark:text-slate-300">
                       <div>
                         Senin Cevabın:{' '}
@@ -1280,11 +1371,38 @@ export function PracticeQuiz({
             <p className="text-base sm:text-[17px] leading-relaxed font-medium text-slate-900 dark:text-slate-100 whitespace-pre-line">
               {q.q}
             </p>
+
+            {q.image && (
+              <div className="pt-1">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setZoomedImage({
+                      src: resolveAssetUrl(q.image!),
+                      alt: q.imageAlt || `${q.sub} soru görseli`,
+                    })
+                  }
+                  className="group relative inline-flex max-w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-2.5 overflow-hidden hover:border-indigo-400 transition-colors"
+                >
+                  <img
+                    src={resolveAssetUrl(q.image)}
+                    alt={q.imageAlt || `${q.sub} soru görseli`}
+                    className="max-h-72 sm:max-h-80 w-auto object-contain mx-auto"
+                    loading="lazy"
+                  />
+                  <span className="absolute bottom-2 right-2 h-7 px-2 rounded-lg bg-slate-900/75 text-white text-[11px] font-medium inline-flex items-center gap-1 opacity-85 group-hover:opacity-100">
+                    <ZoomIn className="w-3.5 h-3.5" />
+                    Büyüt
+                  </span>
+                </button>
+              </div>
+            )}
           </div>
 
           <div className="space-y-2.5 pt-2">
             {(['A', 'B', 'C', 'D'] as OptionLetter[]).map((letter) => {
               const selected = userAns === letter;
+              const optImg = q.optionImages?.[letter];
               return (
                 <button
                   key={letter}
@@ -1307,7 +1425,21 @@ export function PracticeQuiz({
                   >
                     {letter}
                   </span>
-                  <span className="leading-snug pt-0.5">{q.options[letter]}</span>
+                  <div className="flex-1 space-y-2">
+                    {q.options[letter] && (
+                      <span className="block leading-snug pt-0.5">
+                        {q.options[letter]}
+                      </span>
+                    )}
+                    {optImg && (
+                      <img
+                        src={resolveAssetUrl(optImg)}
+                        alt={`${letter} seçeneği görseli`}
+                        className="max-h-28 w-auto rounded-lg bg-white p-1.5 object-contain border border-slate-200 dark:border-slate-700"
+                        loading="lazy"
+                      />
+                    )}
+                  </div>
                 </button>
               );
             })}
@@ -1352,6 +1484,34 @@ export function PracticeQuiz({
             <ArrowRight className="w-4 h-4" />
           </button>
         </div>
+
+        {zoomedImage && (
+          <div
+            role="dialog"
+            aria-modal="true"
+            onClick={() => setZoomedImage(null)}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4"
+          >
+            <div
+              onClick={(e) => e.stopPropagation()}
+              className="relative max-w-4xl w-full rounded-2xl bg-white p-3 sm:p-4 shadow-2xl"
+            >
+              <button
+                type="button"
+                onClick={() => setZoomedImage(null)}
+                aria-label="Görseli kapat"
+                className="absolute top-3 right-3 h-9 w-9 rounded-lg bg-slate-900/80 text-white inline-flex items-center justify-center hover:bg-slate-900"
+              >
+                <X className="w-4 h-4" />
+              </button>
+              <img
+                src={zoomedImage.src}
+                alt={zoomedImage.alt}
+                className="max-h-[82vh] w-auto mx-auto object-contain"
+              />
+            </div>
+          </div>
+        )}
       </div>
     );
   }
@@ -1394,6 +1554,14 @@ export function PracticeQuiz({
                 <p className="text-slate-900 dark:text-slate-100 whitespace-pre-line">
                   {q.q}
                 </p>
+                {q.image && (
+                  <img
+                    src={resolveAssetUrl(q.image)}
+                    alt={q.imageAlt || `${q.sub} soru görseli`}
+                    className="max-h-56 w-auto rounded-lg border border-slate-200 dark:border-slate-700 bg-white p-2 object-contain"
+                    loading="lazy"
+                  />
+                )}
                 <div className="text-xs text-slate-600 dark:text-slate-300">
                   Senin Cevabın: <strong>{ua || 'Boş'}</strong> · Doğru:{' '}
                   <strong className="text-emerald-700 dark:text-emerald-400">

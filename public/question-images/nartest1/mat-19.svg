@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 155" width="560" height="155">
+  <rect width="560" height="155" fill="#ffffff" rx="10"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" text-anchor="middle">
+    <!-- Şekil-1: 36 cm^2 squares (side 6 => 48px) -->
+    <rect x="20" y="34" width="48" height="48" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+    <rect x="68" y="34" width="48" height="48" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="132" y="64" font-size="18" font-weight="700" fill="#334155">...</text>
+    <rect x="148" y="34" width="48" height="48" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="44" y="63" font-size="12" font-weight="700" fill="#075985">36 cm²</text>
+    <text x="108" y="122" font-size="14" font-weight="700" fill="#1e293b">Şekil-1</text>
+
+    <!-- Şekil-2: 81 cm^2 squares (side 9 => 72px) -->
+    <rect x="255" y="18" width="72" height="72" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5"/>
+    <rect x="327" y="18" width="72" height="72" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="419" y="60" font-size="18" font-weight="700" fill="#334155">...</text>
+    <rect x="438" y="18" width="72" height="72" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="291" y="59" font-size="13" font-weight="700" fill="#9a3412">81 cm²</text>
+    <text x="382" y="122" font-size="14" font-weight="700" fill="#1e293b">Şekil-2</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220">
+  <rect width="460" height="220" fill="#ffffff" rx="10"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" text-anchor="middle" font-weight="700">
+    <text x="140" y="34" fill="#db2777" font-size="15">XX (Anne)</text>
+    <text x="320" y="34" fill="#2563eb" font-size="15">XY (Baba)</text>
+    <circle cx="95" cy="70" r="18" fill="#fce7f3" stroke="#db2777" stroke-width="2"/><text x="95" y="75" fill="#9d174d">X</text>
+    <circle cx="185" cy="70" r="18" fill="#fce7f3" stroke="#db2777" stroke-width="2"/><text x="185" y="75" fill="#9d174d">X</text>
+    <circle cx="275" cy="70" r="18" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="275" y="75" fill="#1e40af">X</text>
+    <circle cx="365" cy="70" r="18" fill="#e2e8f0" stroke="#475569" stroke-width="2"/><text x="365" y="75" fill="#1e293b">Y</text>
+    <!-- Lines -->
+    <line x1="95" y1="88" x2="95" y2="152" stroke="#db2777" stroke-width="2"/>
+    <line x1="275" y1="88" x2="95" y2="152" stroke="#db2777" stroke-width="2"/>
+    <line x1="95" y1="88" x2="185" y2="152" stroke="#2563eb" stroke-width="2"/>
+    <line x1="365" y1="88" x2="185" y2="152" stroke="#2563eb" stroke-width="2"/>
+    <line x1="185" y1="88" x2="275" y2="152" stroke="#db2777" stroke-width="2"/>
+    <line x1="275" y1="88" x2="275" y2="152" stroke="#db2777" stroke-width="2"/>
+    <line x1="185" y1="88" x2="365" y2="152" stroke="#2563eb" stroke-width="2"/>
+    <line x1="365" y1="88" x2="365" y2="152" stroke="#2563eb" stroke-width="2"/>
+    <text x="95" y="174" fill="#db2777" font-size="14">XX</text><text x="95" y="196" fill="#334155">Kız</text><text x="185" y="174" fill="#2563eb" font-size="14">XY</text><text x="185" y="196" fill="#334155">Erkek</text><text x="275" y="174" fill="#db2777" font-size="14">XX</text><text x="275" y="196" fill="#334155">Kız</text><text x="365" y="174" fill="#2563eb" font-size="14">XY</text><text x="365" y="196" fill="#334155">Erkek</text>
+  </g>
+</svg>

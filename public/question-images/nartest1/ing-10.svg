@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" width="440" height="220">
+  <rect width="440" height="220" fill="#ffffff" rx="10"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b" text-anchor="middle">
+    <text x="115" y="26">ACTIVITY</text><text x="315" y="26">WHEN</text>
+  </g>
+  <rect x="16" y="38" width="195" height="29" rx="5" fill="#fef3c7" stroke="#f59e0b"/>
+    <rect x="222" y="38" width="202" height="29" rx="5" fill="#fef3c7" stroke="#f59e0b"/>
+    <text x="113" y="57" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#1e293b">play volleyball</text>
+    <text x="323" y="57" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Monday</text><rect x="16" y="73" width="195" height="29" rx="5" fill="#dcfce7" stroke="#22c55e"/>
+    <rect x="222" y="73" width="202" height="29" rx="5" fill="#dcfce7" stroke="#22c55e"/>
+    <text x="113" y="92" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#1e293b">watch movies</text>
+    <text x="323" y="92" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Every evening</text><rect x="16" y="108" width="195" height="29" rx="5" fill="#fce7f3" stroke="#ec4899"/>
+    <rect x="222" y="108" width="202" height="29" rx="5" fill="#fce7f3" stroke="#ec4899"/>
+    <text x="113" y="127" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#1e293b">read books</text>
+    <text x="323" y="127" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Saturday and Sunday</text><rect x="16" y="143" width="195" height="29" rx="5" fill="#e0f2fe" stroke="#0ea5e9"/>
+    <rect x="222" y="143" width="202" height="29" rx="5" fill="#e0f2fe" stroke="#0ea5e9"/>
+    <text x="113" y="162" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#1e293b">go cycling</text>
+    <text x="323" y="162" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Thursday</text><rect x="16" y="178" width="195" height="29" rx="5" fill="#ffe4e6" stroke="#f43f5e"/>
+    <rect x="222" y="178" width="202" height="29" rx="5" fill="#ffe4e6" stroke="#f43f5e"/>
+    <text x="113" y="197" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#1e293b">visit friends</text>
+    <text x="323" y="197" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Friday</text>
+</svg>

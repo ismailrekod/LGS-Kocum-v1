@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 185" width="380" height="185">
+    <rect width="380" height="185" fill="#ffffff" rx="8"/>
+    <rect x="6" y="6" width="368" height="36" fill="#47a896" rx="4"/>
+    <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">
+      <text x="54" y="28">Gün</text>
+      <text x="142" y="21">Kitap</text><text x="142" y="34" font-weight="500">(adet)</text>
+      <text x="228" y="21">Gönüllü</text><text x="228" y="34" font-weight="500">(kişi)</text>
+      <text x="320" y="21">Kurutma</text><text x="320" y="34" font-weight="500">(dakika)</text>
+    </g>
+    <rect x="6" y="44" width="368" height="27" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.6"/>
+      <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" fill="#1e293b" text-anchor="middle">
+        <text x="54" y="62" font-weight="600">Pazartesi</text>
+        <text x="142" y="62">18</text>
+        <text x="228" y="62">5</text>
+        <text x="320" y="62">40</text>
+      </g><rect x="6" y="71" width="368" height="27" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.6"/>
+      <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" fill="#1e293b" text-anchor="middle">
+        <text x="54" y="89" font-weight="600">Salı</text>
+        <text x="142" y="89">20</text>
+        <text x="228" y="89">6</text>
+        <text x="320" y="89">25</text>
+      </g><rect x="6" y="98" width="368" height="27" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.6"/>
+      <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" fill="#1e293b" text-anchor="middle">
+        <text x="54" y="116" font-weight="600">Çarşamba</text>
+        <text x="142" y="116">22</text>
+        <text x="228" y="116">4</text>
+        <text x="320" y="116">30</text>
+      </g><rect x="6" y="125" width="368" height="27" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.6"/>
+      <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" fill="#1e293b" text-anchor="middle">
+        <text x="54" y="143" font-weight="600">Perşembe</text>
+        <text x="142" y="143">26</text>
+        <text x="228" y="143">8</text>
+        <text x="320" y="143">20</text>
+      </g><rect x="6" y="152" width="368" height="27" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.6"/>
+      <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" fill="#1e293b" text-anchor="middle">
+        <text x="54" y="170" font-weight="600">Cuma</text>
+        <text x="142" y="170">24</text>
+        <text x="228" y="170">7</text>
+        <text x="320" y="170">25</text>
+      </g>
+  </svg>

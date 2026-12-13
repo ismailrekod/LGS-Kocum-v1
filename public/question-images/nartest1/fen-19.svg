@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 140" width="600" height="140">
+  <rect width="600" height="140" fill="#ffffff" rx="10"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <rect x="12" y="12" width="184" height="116" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+    <circle cx="32" cy="30" r="12" fill="#0284c7"/><text x="32" y="35" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">1</text>
+    <text x="104" y="66" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">İnsanda insülin hormonu</text>
+    <text x="104" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">üretiminden sorumlu genin</text>
+    <text x="104" y="102" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">bakterilere aktarılması</text><rect x="208" y="12" width="184" height="116" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+    <circle cx="228" cy="30" r="12" fill="#16a34a"/><text x="228" y="35" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">2</text>
+    <text x="300" y="66" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Zararlı böceklere karşı</text>
+    <text x="300" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">dirençli pamuk bitkilerinin</text>
+    <text x="300" y="102" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">geliştirilmesi</text><rect x="404" y="12" width="184" height="116" rx="10" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.5"/>
+    <circle cx="424" cy="30" r="12" fill="#7c3aed"/><text x="424" y="35" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">3</text>
+    <text x="496" y="66" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Aşı ve ilaç</text>
+    <text x="496" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">üretimi yapılması</text>
+    <text x="496" y="102" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b"></text>
+  </g>
+</svg>

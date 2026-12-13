@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 125" width="580" height="125">
+  <rect width="580" height="125" fill="#ffffff" rx="10"/>
+  <rect x="20" y="84" width="540" height="12" rx="4" fill="#cbd5e1"/>
+  <rect x="260" y="96" width="60" height="18" fill="#94a3b8"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">
+    <rect x="35" y="30" width="44" height="54" rx="5" fill="#fed7aa" stroke="#ea580c"/>
+    <circle cx="57" cy="24" r="6" fill="#fdba74" stroke="#ea580c"/>
+    <text x="57" y="62">10¹</text><rect x="88" y="30" width="44" height="54" rx="5" fill="#fed7aa" stroke="#ea580c"/>
+    <circle cx="110" cy="24" r="6" fill="#fdba74" stroke="#ea580c"/>
+    <text x="110" y="62">10¹</text>
+    <rect x="152" y="40" width="38" height="44" rx="5" fill="#e2e8f0" stroke="#64748b"/>
+    <circle cx="171" cy="35" r="5" fill="#cbd5e1" stroke="#64748b"/>
+    <text x="171" y="66">10⁻¹</text><rect x="198" y="40" width="38" height="44" rx="5" fill="#e2e8f0" stroke="#64748b"/>
+    <circle cx="217" cy="35" r="5" fill="#cbd5e1" stroke="#64748b"/>
+    <text x="217" y="66">10⁻¹</text><rect x="244" y="40" width="38" height="44" rx="5" fill="#e2e8f0" stroke="#64748b"/>
+    <circle cx="263" cy="35" r="5" fill="#cbd5e1" stroke="#64748b"/>
+    <text x="263" y="66">10⁻¹</text><rect x="290" y="40" width="38" height="44" rx="5" fill="#e2e8f0" stroke="#64748b"/>
+    <circle cx="309" cy="35" r="5" fill="#cbd5e1" stroke="#64748b"/>
+    <text x="309" y="66">10⁻¹</text><rect x="336" y="40" width="38" height="44" rx="5" fill="#e2e8f0" stroke="#64748b"/>
+    <circle cx="355" cy="35" r="5" fill="#cbd5e1" stroke="#64748b"/>
+    <text x="355" y="66">10⁻¹</text>
+    <rect x="396" y="46" width="38" height="38" rx="5" fill="#fbcfe8" stroke="#db2777"/>
+    <circle cx="415" cy="41" r="5" fill="#f9a8d4" stroke="#db2777"/>
+    <text x="415" y="70">10⁻³</text><rect x="442" y="46" width="38" height="38" rx="5" fill="#fbcfe8" stroke="#db2777"/>
+    <circle cx="461" cy="41" r="5" fill="#f9a8d4" stroke="#db2777"/>
+    <text x="461" y="70">10⁻³</text><rect x="488" y="46" width="38" height="38" rx="5" fill="#fbcfe8" stroke="#db2777"/>
+    <circle cx="507" cy="41" r="5" fill="#f9a8d4" stroke="#db2777"/>
+    <text x="507" y="70">10⁻³</text>
+  </g>
+</svg>

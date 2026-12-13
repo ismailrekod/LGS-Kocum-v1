@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 175" width="520" height="175">
+  <rect width="520" height="175" fill="#ffffff" rx="10"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" text-anchor="middle">
+    <text x="55" y="48" font-size="14" font-weight="700" fill="#1e293b">A türü</text>
+    <circle cx="170" cy="44" r="28" fill="#ecfccb" stroke="#84cc16" stroke-width="2"/>
+    <text x="170" y="88" font-size="12.5" font-weight="700" fill="#1e293b">başlangıç: 2⁶</text>
+    <line x1="215" y1="44" x2="365" y2="44" stroke="#16a34a" stroke-width="3"/>
+    <polygon points="375,44 360,37 360,51" fill="#16a34a"/>
+    <text x="290" y="34" font-size="12.5" font-weight="700" fill="#15803d">her saat 2 katı</text>
+    <circle cx="430" cy="44" r="28" fill="#ecfccb" stroke="#84cc16" stroke-width="2"/>
+    <text x="430" y="88" font-size="12.5" font-weight="700" fill="#1e293b">? saat sonra</text>
+
+    <text x="55" y="132" font-size="14" font-weight="700" fill="#1e293b">B türü</text>
+    <circle cx="170" cy="128" r="28" fill="#fce7f3" stroke="#ec4899" stroke-width="2"/>
+    <text x="170" y="170" font-size="12.5" font-weight="700" fill="#1e293b">başlangıç: 2²</text>
+    <line x1="215" y1="128" x2="365" y2="128" stroke="#db2777" stroke-width="3"/>
+    <polygon points="375,128 360,121 360,135" fill="#db2777"/>
+    <text x="290" y="118" font-size="12.5" font-weight="700" fill="#be185d">her saat 4 katı</text>
+    <circle cx="430" cy="128" r="28" fill="#fce7f3" stroke="#ec4899" stroke-width="2"/>
+    <text x="430" y="170" font-size="12.5" font-weight="700" fill="#1e293b">? saat sonra</text>
+  </g>
+</svg>

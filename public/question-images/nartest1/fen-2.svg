@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 210" width="540" height="210">
+  <rect width="540" height="210" fill="#ffffff" rx="10"/>
+  <g transform="translate(65,30)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <line x1="0" y1="145" x2="435" y2="145" stroke="#1e293b" stroke-width="2"/>
+    <line x1="0" y1="145" x2="0" y2="10" stroke="#1e293b" stroke-width="2"/>
+    <polygon points="0,4 -4,14 4,14" fill="#1e293b"/>
+    <polygon points="442,145 432,141 432,149" fill="#1e293b"/>
+    <text x="0" y="0" font-size="13" font-weight="700" fill="#1e293b">Gölge boyu</text>
+    <text x="446" y="149" font-size="13" font-weight="700" fill="#1e293b">Tarih</text>
+    <polyline fill="none" stroke="#dc2626" stroke-width="3" points="2,38 155,145 205,112 255,145 405,38"/>
+    <line x1="205" y1="112" x2="205" y2="145" stroke="#94a3b8" stroke-dasharray="3,3"/>
+    <line x1="405" y1="38" x2="405" y2="145" stroke="#94a3b8" stroke-dasharray="3,3"/>
+    <text x="2" y="165" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">21 Mart</text>
+    <text x="205" y="165" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">21 Haziran</text>
+    <text x="405" y="165" text-anchor="middle" font-size="12.5" font-weight="600" fill="#334155">23 Eylül</text>
+  </g>
+</svg>

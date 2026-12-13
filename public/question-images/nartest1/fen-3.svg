@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220">
+  <rect width="600" height="220" fill="#ffffff" rx="10"/>
+  <!-- A düzeneği -->
+  <g transform="translate(20,15)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <text x="10" y="18" font-size="14" font-weight="700" fill="#1e293b">A düzeneği</text>
+    <polygon points="105,65 135,65 162,170 78,170" fill="#fef08a" opacity="0.65"/>
+    <ellipse cx="120" cy="170" rx="44" ry="11" fill="#fde047"/>
+    <rect x="20" y="170" width="230" height="10" fill="#334155"/>
+    <rect x="42" y="160" width="32" height="10" fill="#94a3b8"/>
+    <polyline points="58,160 58,95 95,45 118,52" fill="none" stroke="#64748b" stroke-width="5"/>
+    <polygon points="105,65 135,65 127,42 113,42" fill="#eab308" stroke="#854d0e"/>
+    <!-- Thermometer -->
+    <text x="195" y="138" font-size="13" font-weight="700" fill="#dc2626">48.3 °C</text>
+    <rect x="175" y="148" width="70" height="14" rx="4" fill="#e2e8f0" stroke="#475569"/>
+    <rect x="182" y="152" width="46" height="6" fill="#dc2626"/>
+  </g>
+  <!-- B düzeneği -->
+  <g transform="translate(310,15)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <text x="10" y="18" font-size="14" font-weight="700" fill="#1e293b">B düzeneği</text>
+    <polygon points="95,62 120,44 195,170 95,170" fill="#fef08a" opacity="0.55"/>
+    <ellipse cx="145" cy="170" rx="58" ry="12" fill="#fde047"/>
+    <rect x="20" y="170" width="245" height="10" fill="#334155"/>
+    <rect x="40" y="160" width="32" height="10" fill="#94a3b8"/>
+    <polyline points="56,160 40,105 72,50 98,48" fill="none" stroke="#64748b" stroke-width="5"/>
+    <polygon points="92,64 118,46 105,32 88,44" fill="#eab308" stroke="#854d0e"/>
+    <text x="205" y="138" font-size="13" font-weight="700" fill="#0284c7">35.1 °C</text>
+    <rect x="185" y="148" width="70" height="14" rx="4" fill="#e2e8f0" stroke="#475569"/>
+    <rect x="192" y="152" width="34" height="6" fill="#0284c7"/>
+  </g>
+</svg>

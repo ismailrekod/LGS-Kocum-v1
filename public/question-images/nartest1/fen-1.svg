@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 280" width="540" height="280">
+  <rect width="540" height="280" fill="#ffffff" rx="10"/>
+  <ellipse cx="270" cy="142" rx="185" ry="90" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7,6"/>
+  <!-- Sun -->
+  <circle cx="270" cy="135" r="28" fill="#fbbf24" stroke="#f59e0b" stroke-width="2"/>
+  <!-- Orbit direction arrows -->
+  <polygon points="150,74 142,84 156,84" fill="#334155" transform="rotate(-120,150,74)"/>
+  <polygon points="162,216 154,226 168,226" fill="#334155" transform="rotate(140,162,216)"/>
+  <polygon points="390,212 382,222 396,222" fill="#334155" transform="rotate(40,390,212)"/>
+  <polygon points="385,68 377,78 391,78" fill="#334155" transform="rotate(-40,385,68)"/>
+  <g transform="translate(85,142)">
+    <circle r="22" fill="#60a5fa" stroke="#1e293b" stroke-width="1.2"/>
+    <path d="M-8,-14 Q0,-4 -12,10 Q0,18 10,8 Q14,-6 4,-16 Z" fill="#86efac" opacity="0.85"/>
+    <line x1="-18" y1="6" x2="18" y2="-6" stroke="#b91c1c" stroke-width="1" stroke-dasharray="2,2"/>
+    <line x1="-10" y1="28" x2="10" y2="-28" stroke="#ca8a04" stroke-width="2.5"/>
+  </g>
+  <text x="44" y="146" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="800" fill="#0f172a">1</text><g transform="translate(270,232)">
+    <circle r="22" fill="#60a5fa" stroke="#1e293b" stroke-width="1.2"/>
+    <path d="M-8,-14 Q0,-4 -12,10 Q0,18 10,8 Q14,-6 4,-16 Z" fill="#86efac" opacity="0.85"/>
+    <line x1="-18" y1="6" x2="18" y2="-6" stroke="#b91c1c" stroke-width="1" stroke-dasharray="2,2"/>
+    <line x1="-10" y1="28" x2="10" y2="-28" stroke="#ca8a04" stroke-width="2.5"/>
+  </g>
+  <text x="230" y="252" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="800" fill="#0f172a">2</text><g transform="translate(455,142)">
+    <circle r="22" fill="#60a5fa" stroke="#1e293b" stroke-width="1.2"/>
+    <path d="M-8,-14 Q0,-4 -12,10 Q0,18 10,8 Q14,-6 4,-16 Z" fill="#86efac" opacity="0.85"/>
+    <line x1="-18" y1="6" x2="18" y2="-6" stroke="#b91c1c" stroke-width="1" stroke-dasharray="2,2"/>
+    <line x1="-10" y1="28" x2="10" y2="-28" stroke="#ca8a04" stroke-width="2.5"/>
+  </g>
+  <text x="492" y="146" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="800" fill="#0f172a">3</text><g transform="translate(270,52)">
+    <circle r="22" fill="#60a5fa" stroke="#1e293b" stroke-width="1.2"/>
+    <path d="M-8,-14 Q0,-4 -12,10 Q0,18 10,8 Q14,-6 4,-16 Z" fill="#86efac" opacity="0.85"/>
+    <line x1="-18" y1="6" x2="18" y2="-6" stroke="#b91c1c" stroke-width="1" stroke-dasharray="2,2"/>
+    <line x1="-10" y1="28" x2="10" y2="-28" stroke="#ca8a04" stroke-width="2.5"/>
+  </g>
+  <text x="230" y="42" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="800" fill="#0f172a">4</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 130" width="540" height="130">
+  <rect width="540" height="130" fill="#ffffff" rx="10"/>
+  <polygon points="102.3,54.5 90.0,92.5 50.0,92.5 37.7,54.5 70.0,31.0" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+  <polygon points="157.3,75.5 125.0,99.0 92.7,75.5 105.0,37.5 145.0,37.5" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+  <polygon points="212.3,54.5 200.0,92.5 160.0,92.5 147.7,54.5 180.0,31.0" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+  <polygon points="267.3,75.5 235.0,99.0 202.7,75.5 215.0,37.5 255.0,37.5" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+  <text x="295" y="72" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800" fill="#334155">...</text>
+  <polygon points="392.3,54.5 380.0,92.5 340.0,92.5 327.7,54.5 360.0,31.0" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+  <polygon points="447.3,75.5 415.0,99.0 382.7,75.5 395.0,37.5 435.0,37.5" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+  <polygon points="502.3,54.5 490.0,92.5 450.0,92.5 437.7,54.5 470.0,31.0" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+  <text x="270" y="118" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#475569">42 adet eş düzgün beşgen (her birinin çevresi 10 · 2⁹ br)</text>
+</svg>
