@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" width="440" height="220">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="440" height="220" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <rect x="18" y="16" width="404" height="188" rx="10" fill="#bae6fd"/>
+  <rect x="18" y="112" width="404" height="92" rx="10" fill="#38bdf8"/>
+  <path d="M18 148 Q120 138 220 148 Q320 158 422 146 L422 204 L18 204 Z" fill="#0284c7" fill-opacity="0.45"/>
+  <!-- Melting ice floe -->
+  <polygon points="155,148 285,148 272,188 195,194 162,175" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="2"/>
+  <polygon points="155,148 285,148 265,134 176,134" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <!-- Polar bear -->
+  <ellipse cx="220" cy="108" rx="34" ry="22" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+  <circle cx="192" cy="92" r="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.8"/>
+  <circle cx="198" cy="79" r="4.5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="184" cy="90" r="2" fill="#0f172a"/>
+  <circle cx="179" cy="95" r="2.5" fill="#0f172a"/>
+  <rect x="193" y="118" width="12" height="22" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+  <rect x="235" y="118" width="12" height="22" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+
+</svg>

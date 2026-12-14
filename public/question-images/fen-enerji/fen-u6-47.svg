@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210" width="480" height="210">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="480" height="210" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <rect x="18" y="14" width="444" height="182" rx="10" fill="#dcfce7"/>
+  <!-- Wooden fence -->
+  <g fill="#cbd5e1" stroke="#64748b" stroke-width="1.4">
+    <rect x="38" y="34" width="38" height="145" rx="4"/>
+    <rect x="82" y="28" width="38" height="151" rx="4"/>
+    <rect x="126" y="36" width="38" height="143" rx="4"/>
+    <rect x="170" y="24" width="38" height="155" rx="4"/>
+    <rect x="214" y="32" width="38" height="147" rx="4"/>
+    <rect x="258" y="26" width="38" height="153" rx="4"/>
+    <rect x="302" y="34" width="38" height="145" rx="4"/>
+    <rect x="346" y="28" width="38" height="151" rx="4"/>
+    <rect x="390" y="36" width="38" height="143" rx="4"/>
+  </g>
+  <rect x="30" y="162" width="420" height="26" rx="6" fill="#86efac"/>
+  <!-- Reused colorful boots with flowers -->
+  <g stroke="#1e293b" stroke-width="1.4">
+    <!-- Boot 1: Blue -->
+    <path d="M72 115 L96 115 L96 154 L112 154 L112 168 L72 168 Z" fill="#0284c7"/>
+    <!-- Boot 2: Yellow -->
+    <path d="M138 106 L164 106 L164 154 L180 154 L180 168 L138 168 Z" fill="#eab308"/>
+    <!-- Boot 3: Pink -->
+    <path d="M206 112 L232 112 L232 154 L248 154 L248 168 L206 168 Z" fill="#ec4899"/>
+    <!-- Boot 4: Green -->
+    <path d="M274 108 L300 108 L300 154 L316 154 L316 168 L274 168 Z" fill="#22c55e"/>
+    <!-- Boot 5: Yellow -->
+    <path d="M342 114 L368 114 L368 154 L384 154 L384 168 L342 168 Z" fill="#facc15"/>
+  </g>
+  <!-- Flowers inside boots -->
+  <g stroke="#15803d" stroke-width="2.2">
+    <line x1="84" y1="115" x2="80" y2="92"/><line x1="151" y1="106" x2="150" y2="76"/>
+    <line x1="219" y1="112" x2="220" y2="82"/><line x1="287" y1="108" x2="288" y2="80"/>
+    <line x1="355" y1="114" x2="354" y2="86"/>
+  </g>
+  <circle cx="80" cy="88" r="8" fill="#f97316"/>
+  <circle cx="150" cy="72" r="9" fill="#f97316"/><circle cx="162" cy="84" r="7" fill="#fde047"/>
+  <circle cx="220" cy="78" r="8" fill="#f43f5e"/>
+  <circle cx="288" cy="76" r="9" fill="#f97316"/><circle cx="276" cy="88" r="7" fill="#fde047"/>
+  <circle cx="354" cy="82" r="8" fill="#a855f7"/>
+
+</svg>

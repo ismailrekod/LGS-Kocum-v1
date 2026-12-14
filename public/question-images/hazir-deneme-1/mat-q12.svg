@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" width="380" height="230">
+  <rect width="380" height="230" rx="14" fill="#ffffff"/>
+  <rect x="16" y="14" width="348" height="202" rx="6" fill="#ffffff" stroke="#d4b483" stroke-width="2"/>
+  <text x="190" y="46" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-style="italic" font-weight="700" fill="#0284c7">Kasım 2020</text>
+  <line x1="34" y1="56" x2="346" y2="56" stroke="#d4b483" stroke-width="1.2"/>
+<text x="48" y="76" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#334155">Pzt</text>
+<text x="95" y="76" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#334155">Salı</text>
+<text x="142" y="76" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#334155">Çrş</text>
+<text x="189" y="76" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#334155">Prş</text>
+<text x="236" y="76" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#334155">Cuma</text>
+<text x="283" y="76" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#334155">Cts</text>
+<text x="330" y="76" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#334155">Pzr</text>
+<text x="330" y="96" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">1</text>
+<text x="48" y="120" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">2</text>
+<text x="95" y="120" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">3</text>
+<text x="142" y="120" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">4</text>
+<text x="189" y="120" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">5</text>
+<text x="236" y="120" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">6</text>
+<text x="283" y="120" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">7</text>
+<text x="330" y="120" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">8</text>
+<text x="48" y="142" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">9</text>
+<text x="95" y="142" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">10</text>
+<text x="142" y="142" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">11</text>
+<text x="189" y="142" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">12</text>
+<text x="236" y="142" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">13</text>
+<text x="283" y="142" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">14</text>
+<text x="330" y="142" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">15</text>
+<text x="48" y="164" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">16</text>
+<text x="95" y="164" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">17</text>
+<text x="142" y="164" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">18</text>
+<text x="189" y="164" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">19</text>
+<text x="236" y="164" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">20</text>
+<text x="283" y="164" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">21</text>
+<text x="330" y="164" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">22</text>
+<text x="48" y="186" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">23</text>
+<text x="95" y="186" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">24</text>
+<text x="142" y="186" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">25</text>
+<text x="189" y="186" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">26</text>
+<text x="236" y="186" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">27</text>
+<text x="283" y="186" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">28</text>
+<text x="330" y="186" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">29</text>
+<text x="48" y="208" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">30</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 265" width="580" height="265">
+  <rect width="580" height="265" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- Schematic Sea Route -->
+    <rect x="20" y="14" width="540" height="122" rx="8" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+    <path d="M52,26 Q180,58 290,46 Q410,36 530,64 Q510,120 420,116 L180,116 Q90,94 52,26 Z" fill="#e2e8f0" stroke="#94a3b8"/>
+    <path d="M260,34 L170,56 L92,76 L108,116 L246,124" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+    <circle cx="260" cy="34" r="4" fill="#0f172a"/><text x="260" y="26" text-anchor="middle" font-size="10.5" font-weight="800" fill="#dc2626">K (%18)</text>
+    <circle cx="170" cy="56" r="4" fill="#0f172a"/><text x="170" y="48" text-anchor="middle" font-size="10.5" font-weight="800" fill="#dc2626">L (%23)</text>
+    <circle cx="92" cy="76" r="4" fill="#0f172a"/><text x="64" y="76" text-anchor="middle" font-size="10.5" font-weight="800" fill="#dc2626">M (%33)</text>
+    <circle cx="108" cy="116" r="4" fill="#0f172a"/><text x="80" y="122" text-anchor="middle" font-size="10.5" font-weight="800" fill="#dc2626">N (%37)</text>
+    <circle cx="246" cy="124" r="4" fill="#0f172a"/><text x="276" y="128" font-size="10.5" font-weight="800" fill="#dc2626">O (%39)</text>
+    <text x="415" y="84" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">Tuzluluk artışı rotası</text>
+    <!-- 4 option bar graphs -->
+    <g transform="translate(22, 152)">
+      <text x="2" y="14" font-size="12" font-weight="800">A)</text>
+      <line x1="16" y1="16" x2="16" y2="78" stroke="#475569" stroke-width="1.4"/>
+      <line x1="16" y1="78" x2="116" y2="78" stroke="#475569" stroke-width="1.4"/>
+      <rect x="20" y="44" width="11" height="34" fill="#a855f7"/><rect x="38" y="44" width="11" height="34" fill="#a855f7"/><rect x="56" y="44" width="11" height="34" fill="#a855f7"/><rect x="74" y="44" width="11" height="34" fill="#a855f7"/><rect x="92" y="44" width="11" height="34" fill="#a855f7"/><text x="25" y="90" text-anchor="middle" font-size="8.5" font-weight="700">K</text><text x="43" y="90" text-anchor="middle" font-size="8.5" font-weight="700">L</text><text x="61" y="90" text-anchor="middle" font-size="8.5" font-weight="700">M</text><text x="79" y="90" text-anchor="middle" font-size="8.5" font-weight="700">N</text><text x="97" y="90" text-anchor="middle" font-size="8.5" font-weight="700">O</text>
+    </g>
+    <g transform="translate(158, 152)">
+      <text x="2" y="14" font-size="12" font-weight="800">B)</text>
+      <line x1="16" y1="16" x2="16" y2="78" stroke="#475569" stroke-width="1.4"/>
+      <line x1="16" y1="78" x2="116" y2="78" stroke="#475569" stroke-width="1.4"/>
+      <rect x="20" y="24" width="11" height="54" fill="#a855f7"/><rect x="38" y="34" width="11" height="44" fill="#a855f7"/><rect x="56" y="44" width="11" height="34" fill="#a855f7"/><rect x="74" y="50" width="11" height="28" fill="#a855f7"/><rect x="92" y="56" width="11" height="22" fill="#a855f7"/><text x="25" y="90" text-anchor="middle" font-size="8.5" font-weight="700">K</text><text x="43" y="90" text-anchor="middle" font-size="8.5" font-weight="700">L</text><text x="61" y="90" text-anchor="middle" font-size="8.5" font-weight="700">M</text><text x="79" y="90" text-anchor="middle" font-size="8.5" font-weight="700">N</text><text x="97" y="90" text-anchor="middle" font-size="8.5" font-weight="700">O</text>
+    </g>
+    <g transform="translate(294, 152)">
+      <text x="2" y="14" font-size="12" font-weight="800">C)</text>
+      <line x1="16" y1="16" x2="16" y2="78" stroke="#475569" stroke-width="1.4"/>
+      <line x1="16" y1="78" x2="116" y2="78" stroke="#475569" stroke-width="1.4"/>
+      <rect x="20" y="54" width="11" height="24" fill="#a855f7"/><rect x="38" y="54" width="11" height="24" fill="#a855f7"/><rect x="56" y="38" width="11" height="40" fill="#a855f7"/><rect x="74" y="28" width="11" height="50" fill="#a855f7"/><rect x="92" y="28" width="11" height="50" fill="#a855f7"/><text x="25" y="90" text-anchor="middle" font-size="8.5" font-weight="700">K</text><text x="43" y="90" text-anchor="middle" font-size="8.5" font-weight="700">L</text><text x="61" y="90" text-anchor="middle" font-size="8.5" font-weight="700">M</text><text x="79" y="90" text-anchor="middle" font-size="8.5" font-weight="700">N</text><text x="97" y="90" text-anchor="middle" font-size="8.5" font-weight="700">O</text>
+    </g>
+    <g transform="translate(430, 152)">
+      <text x="2" y="14" font-size="12" font-weight="800">D)</text>
+      <line x1="16" y1="16" x2="16" y2="78" stroke="#475569" stroke-width="1.4"/>
+      <line x1="16" y1="78" x2="116" y2="78" stroke="#475569" stroke-width="1.4"/>
+      <rect x="20" y="58" width="11" height="20" fill="#a855f7"/><rect x="38" y="50" width="11" height="28" fill="#a855f7"/><rect x="56" y="40" width="11" height="38" fill="#a855f7"/><rect x="74" y="32" width="11" height="46" fill="#a855f7"/><rect x="92" y="24" width="11" height="54" fill="#a855f7"/><text x="25" y="90" text-anchor="middle" font-size="8.5" font-weight="700">K</text><text x="43" y="90" text-anchor="middle" font-size="8.5" font-weight="700">L</text><text x="61" y="90" text-anchor="middle" font-size="8.5" font-weight="700">M</text><text x="79" y="90" text-anchor="middle" font-size="8.5" font-weight="700">N</text><text x="97" y="90" text-anchor="middle" font-size="8.5" font-weight="700">O</text>
+    </g>
+  </g>
+</svg>

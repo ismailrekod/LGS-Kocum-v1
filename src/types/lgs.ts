@@ -1,4 +1,11 @@
-export type TabId = 'puan' | 'sayac' | 'deneme-yap' | 'deneme' | 'konular' | 'yonetim';
+export type TabId =
+  | 'puan'
+  | 'sayac'
+  | 'deneme-yap'
+  | 'deneme'
+  | 'hazir-deneme'
+  | 'konular'
+  | 'yonetim';
 
 export type SubjectKey = 'tr' | 'ink' | 'din' | 'ing' | 'mat' | 'fen';
 
@@ -68,7 +75,7 @@ export interface ExamRecord {
   totalQ: number;
   sozelNet: number;
   sayisalNet: number;
-  sourceType: 'Deneme Yap' | 'Puan Hesap';
+  sourceType: 'Deneme Yap' | 'Hazır Deneme' | 'Puan Hesap';
   subjects: Record<SubjectKey, SubjectBreakdown>;
 }
 
@@ -98,6 +105,54 @@ export interface LgsQuestion {
   optionImages?: Partial<Record<OptionLetter, string>>;
   ans: OptionLetter;
   exp: string;
+}
+
+export interface ExamSessionResult {
+  session: SessionType;
+  questions: LgsQuestion[];
+  answers: Record<string, OptionLetter>;
+  correct: number;
+  wrong: number;
+  blank: number;
+  net: number;
+  durationUsedSecs: number;
+  subjects: Partial<Record<SubjectKey, SubjectBreakdown>>;
+}
+
+export type ReadyExamFormat = 'tam' | 'sozel' | 'sayisal';
+
+export interface ReadyExamPackage {
+  id: string;
+  order: number;
+  title: string;
+  subtitle: string;
+  format: ReadyExamFormat;
+  sozelDurationSecs?: number;
+  sayisalDurationSecs?: number;
+  sozelQuestions: LgsQuestion[];
+  sayisalQuestions: LgsQuestion[];
+}
+
+export interface ReadyExamHistoryEntry {
+  examId: string;
+  lastScore: number;
+  lastNet: number;
+  totalQ: number;
+  completedAt: string;
+  attemptsCount: number;
+}
+
+export interface ReadyExamDraft {
+  examId: string;
+  activeSession: SessionType;
+  currentIdx: number;
+  answers: Record<string, OptionLetter>;
+  flaggedIds: string[];
+  remainingSecs: number;
+  isPaused: boolean;
+  sozelResult: ExamSessionResult | null;
+  sayisalResult: ExamSessionResult | null;
+  updatedAtMs: number;
 }
 
 export interface TimerStats {

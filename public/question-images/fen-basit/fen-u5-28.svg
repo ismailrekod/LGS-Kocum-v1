@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 160" width="500" height="160">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="500" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- I -->
+  <rect x="35" y="112" width="110" height="16" fill="#d97706" stroke="#78350f"/>
+  <path d="M90 112 L90 95 L72 95" fill="none" stroke="#475569" stroke-width="5"/>
+  <line x1="88" y1="106" x2="48" y2="54" stroke="#92400e" stroke-width="7" stroke-linecap="round"/>
+  <line x1="48" y1="54" x2="66" y2="40" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr)"/>
+  <text x="72" y="64" font-size="11.5" font-weight="700">15 cm</text>
+  <text x="90" y="146" text-anchor="middle" font-size="13" font-weight="700">I</text>
+
+  <!-- II -->
+  <rect x="195" y="112" width="110" height="16" fill="#d97706" stroke="#78350f"/>
+  <path d="M250 112 L250 95 L232 95" fill="none" stroke="#475569" stroke-width="5"/>
+  <line x1="248" y1="106" x2="220" y2="70" stroke="#92400e" stroke-width="7" stroke-linecap="round"/>
+  <line x1="220" y1="70" x2="236" y2="56" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr)"/>
+  <text x="242" y="80" font-size="11.5" font-weight="700">10 cm</text>
+  <text x="250" y="146" text-anchor="middle" font-size="13" font-weight="700">II</text>
+
+  <!-- III -->
+  <rect x="355" y="112" width="110" height="16" fill="#d97706" stroke="#78350f"/>
+  <path d="M410 112 L410 95 L392 95" fill="none" stroke="#475569" stroke-width="5"/>
+  <line x1="408" y1="106" x2="358" y2="40" stroke="#92400e" stroke-width="7" stroke-linecap="round"/>
+  <line x1="358" y1="40" x2="376" y2="26" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr)"/>
+  <text x="382" y="52" font-size="11.5" font-weight="700">20 cm</text>
+  <text x="410" y="146" text-anchor="middle" font-size="13" font-weight="700">III</text>
+
+</svg>

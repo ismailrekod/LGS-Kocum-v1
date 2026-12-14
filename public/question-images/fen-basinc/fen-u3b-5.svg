@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220">
+  <rect width="600" height="220" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- Duzenek 1: 4 blocks on 2S -->
+    <g transform="translate(14, 18)">
+      <rect x="6" y="132" width="124" height="28" rx="3" fill="#d6b88d" stroke="#78350f" stroke-width="1.2"/>
+      <rect x="46" y="110" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/><rect x="68" y="110" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/><rect x="46" y="88" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/><rect x="68" y="88" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/>
+      <text x="114" y="124" font-size="11" font-weight="600" fill="#475569">Kum</text>
+      <text x="68" y="182" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">Düzenek - 1</text>
+    </g>
+    <!-- Duzenek 2: 6 blocks on 2S -->
+    <g transform="translate(154, 18)">
+      <rect x="6" y="132" width="124" height="28" rx="3" fill="#d6b88d" stroke="#78350f" stroke-width="1.2"/>
+      <rect x="46" y="110" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/><rect x="68" y="110" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/><rect x="46" y="88" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/><rect x="68" y="88" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/><rect x="46" y="66" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/><rect x="68" y="66" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/>
+      <text x="114" y="124" font-size="11" font-weight="600" fill="#475569">Kum</text>
+      <text x="68" y="182" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">Düzenek - 2</text>
+    </g>
+    <!-- Duzenek 3: 6 blocks on 4S -->
+    <g transform="translate(294, 18)">
+      <rect x="6" y="132" width="128" height="28" rx="3" fill="#d6b88d" stroke="#78350f" stroke-width="1.2"/>
+      <rect x="22" y="110" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/><rect x="44" y="110" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/><rect x="66" y="110" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/><rect x="88" y="110" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/><rect x="44" y="88" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/><rect x="66" y="88" width="22" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/>
+      <text x="116" y="124" font-size="11" font-weight="600" fill="#475569">Kum</text>
+      <text x="70" y="182" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">Düzenek - 3</text>
+    </g>
+    <!-- Result Bar Chart -->
+    <g transform="translate(442, 18)">
+      <text x="58" y="12" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">Kumda Derinlik</text>
+      <line x1="20" y1="24" x2="20" y2="152" stroke="#475569" stroke-width="1.8"/>
+      <polygon points="20,18 16,26 24,26" fill="#475569"/>
+      <line x1="20" y1="152" x2="140" y2="152" stroke="#475569" stroke-width="1.8"/>
+      <polygon points="146,152 138,148 138,156" fill="#475569"/>
+      <rect x="30" y="80" width="22" height="71" fill="#fca5a5" stroke="#dc2626" stroke-width="1.2"/>
+      <rect x="64" y="42" width="22" height="109" fill="#bef264" stroke="#65a30d" stroke-width="1.2"/>
+      <rect x="98" y="102" width="22" height="49" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.2"/>
+      <text x="41" y="168" text-anchor="middle" font-size="11.5" font-weight="700">1</text>
+      <text x="75" y="168" text-anchor="middle" font-size="11.5" font-weight="700">2</text>
+      <text x="109" y="168" text-anchor="middle" font-size="11.5" font-weight="700">3</text>
+      <text x="80" y="184" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">Sonuç Grafiği</text>
+    </g>
+  </g>
+</svg>

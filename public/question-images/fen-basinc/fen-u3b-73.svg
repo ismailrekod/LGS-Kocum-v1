@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 210" width="520" height="210">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="520" height="210" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- (a) Heating -->
+  <rect x="45" y="42" width="58" height="75" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <rect x="47" y="88" width="54" height="27" fill="#bae6fd"/>
+  <path d="M 60 35 Q 56 22 62 15 M 74 35 Q 70 22 76 15 M 88 35 Q 84 22 90 15" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+  <line x1="35" y1="124" x2="112" y2="124" stroke="#475569" stroke-width="3"/>
+  <path d="M 68 152 Q 74 128 80 152 Z" fill="#f97316"/>
+  <rect x="64" y="152" width="20" height="22" fill="#64748b"/>
+  <text x="74" y="194" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">(a) Isıtma</text>
+
+  <!-- (b) Crushed -->
+  <path d="M 162 55 L 214 55 L 204 88 L 214 125 L 160 125 L 170 88 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+  <rect x="176" y="45" width="24" height="10" fill="#475569"/>
+  <text x="187" y="194" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">(b) Kapak kapatılır</text>
+
+  <!-- Altitude table -->
+  <g transform="translate(260,38)">
+    <rect x="0" y="0" width="235" height="128" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="0" y1="32" x2="235" y2="32" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="0" y1="64" x2="235" y2="64" stroke="#cbd5e1" stroke-width="1"/>
+    <line x1="0" y1="96" x2="235" y2="96" stroke="#cbd5e1" stroke-width="1"/>
+    <line x1="145" y1="0" x2="145" y2="128" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="72" y="21" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Deney Ortamı</text>
+    <text x="190" y="21" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Rakım</text>
+    <text x="72" y="53" text-anchor="middle" font-size="12" fill="#334155">Sınıf ortamı</text>
+    <text x="190" y="53" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1">1200 m</text>
+    <text x="72" y="85" text-anchor="middle" font-size="12" fill="#334155">A noktası</text>
+    <text x="190" y="85" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1">0 m</text>
+    <text x="72" y="117" text-anchor="middle" font-size="12" fill="#334155">B noktası</text>
+    <text x="190" y="117" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1">1400 m</text>
+  </g>
+
+</svg>

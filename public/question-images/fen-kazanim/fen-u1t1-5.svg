@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 175" width="480" height="175">
+  <rect width="480" height="175" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <g transform="translate(18,14)">
+      <rect width="212" height="122" rx="10" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+      <path d="M0,88 L56,52 L112,84 L164,46 L212,86 L212,122 L0,122 Z" fill="#cbd5e1"/>
+      <path d="M56,52 L42,66 L68,66 Z M164,46 L148,62 L180,62 Z" fill="#ffffff"/>
+      <rect y="94" width="212" height="28" fill="#f8fafc"/>
+      <circle cx="42" cy="28" r="3" fill="#ffffff"/>
+      <circle cx="88" cy="22" r="2.5" fill="#ffffff"/>
+      <circle cx="128" cy="34" r="3" fill="#ffffff"/>
+      <circle cx="190" cy="24" r="2.5" fill="#ffffff"/>
+      <text x="106" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Arjantin (Temmuz · Kış)</text>
+    </g>
+    <g transform="translate(250,14)">
+      <rect width="212" height="122" rx="10" fill="#e0f2fe" stroke="#bae6fd" stroke-width="1.5"/>
+      <circle cx="172" cy="30" r="16" fill="#fbbf24"/>
+      <rect y="74" width="212" height="24" fill="#38bdf8"/>
+      <rect y="98" width="212" height="24" fill="#fde68a"/>
+      <rect x="44" y="54" width="5" height="48" fill="#92400e"/>
+      <path d="M46,56 Q28,46 18,62 M46,56 Q68,46 76,62 M46,56 Q46,38 34,42" stroke="#16a34a" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <text x="106" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Türkiye (Temmuz · Yaz)</text>
+    </g>
+  </g>
+</svg>

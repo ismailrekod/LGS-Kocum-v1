@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 285" width="560" height="285">
+  <rect width="560" height="285" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <g transform="translate(44, 14)">
+      <text x="84" y="12" text-anchor="middle" font-size="12" font-weight="800" fill="#1e293b">Murat'ın Grafiği</text>
+      <line x1="22" y1="24" x2="22" y2="96" stroke="#475569" stroke-width="1.6"/>
+      <line x1="22" y1="96" x2="156" y2="96" stroke="#475569" stroke-width="1.6"/>
+      <rect x="34" y="42" width="24" height="54" fill="#7dd3fc" stroke="#475569"/>
+      <rect x="72" y="42" width="24" height="54" fill="#7dd3fc" stroke="#475569"/>
+      <rect x="110" y="72" width="24" height="24" fill="#7dd3fc" stroke="#475569"/>
+      <text x="46" y="110" text-anchor="middle" font-size="10.5" font-weight="700">1</text>
+      <text x="84" y="110" text-anchor="middle" font-size="10.5" font-weight="700">2</text>
+      <text x="122" y="110" text-anchor="middle" font-size="10.5" font-weight="700">3</text>
+    </g>
+    <g transform="translate(316, 14)">
+      <text x="84" y="12" text-anchor="middle" font-size="12" font-weight="800" fill="#1e293b">Kemal'in Grafiği</text>
+      <line x1="22" y1="24" x2="22" y2="96" stroke="#475569" stroke-width="1.6"/>
+      <line x1="22" y1="96" x2="156" y2="96" stroke="#475569" stroke-width="1.6"/>
+      <rect x="34" y="42" width="24" height="54" fill="#fde047" stroke="#475569"/>
+      <rect x="72" y="62" width="24" height="34" fill="#fde047" stroke="#475569"/>
+      <rect x="110" y="78" width="24" height="18" fill="#fde047" stroke="#475569"/>
+      <text x="46" y="110" text-anchor="middle" font-size="10.5" font-weight="700">1</text>
+      <text x="84" y="110" text-anchor="middle" font-size="10.5" font-weight="700">2</text>
+      <text x="122" y="110" text-anchor="middle" font-size="10.5" font-weight="700">3</text>
+    </g>
+    <g transform="translate(28, 136)">
+      <text x="2" y="14" font-size="12" font-weight="800">A) Murat:</text>
+      <rect x="20" y="52" width="180" height="16" fill="#d97706" opacity="0.4" stroke="#78350f"/>
+      <rect x="34" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="48" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="34" y="24" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="48" y="24" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="94" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="108" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="154" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/>
+      <text x="48" y="64" text-anchor="middle" font-size="10" font-weight="700">1</text>
+      <text x="108" y="64" text-anchor="middle" font-size="10" font-weight="700">2</text>
+      <text x="162" y="64" text-anchor="middle" font-size="10" font-weight="700">3</text>
+    </g>
+    <g transform="translate(300, 136)">
+      <text x="2" y="14" font-size="12" font-weight="800">B) Kemal:</text>
+      <rect x="20" y="52" width="180" height="16" fill="#d97706" opacity="0.4" stroke="#78350f"/>
+      <rect x="34" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="48" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="34" y="24" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="48" y="24" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="100" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="100" y="24" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="154" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/>
+      <text x="48" y="64" text-anchor="middle" font-size="10" font-weight="700">1</text>
+      <text x="108" y="64" text-anchor="middle" font-size="10" font-weight="700">2</text>
+      <text x="162" y="64" text-anchor="middle" font-size="10" font-weight="700">3</text>
+    </g>
+    <g transform="translate(28, 212)">
+      <text x="2" y="14" font-size="12" font-weight="800">C) Kemal:</text>
+      <rect x="20" y="52" width="180" height="16" fill="#d97706" opacity="0.4" stroke="#78350f"/>
+      <rect x="34" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="48" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="34" y="24" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="48" y="24" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="100" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="154" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="154" y="24" width="14" height="14" fill="#fcd34d" stroke="#b45309"/>
+      <text x="48" y="64" text-anchor="middle" font-size="10" font-weight="700">1</text>
+      <text x="108" y="64" text-anchor="middle" font-size="10" font-weight="700">2</text>
+      <text x="162" y="64" text-anchor="middle" font-size="10" font-weight="700">3</text>
+    </g>
+    <g transform="translate(300, 212)">
+      <text x="2" y="14" font-size="12" font-weight="800">D) Murat:</text>
+      <rect x="20" y="52" width="180" height="16" fill="#d97706" opacity="0.4" stroke="#78350f"/>
+      <rect x="34" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="48" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="34" y="24" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="48" y="24" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="100" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="100" y="24" width="14" height="14" fill="#fcd34d" stroke="#b45309"/><rect x="154" y="38" width="14" height="14" fill="#fcd34d" stroke="#b45309"/>
+      <text x="48" y="64" text-anchor="middle" font-size="10" font-weight="700">1</text>
+      <text x="108" y="64" text-anchor="middle" font-size="10" font-weight="700">2</text>
+      <text x="162" y="64" text-anchor="middle" font-size="10" font-weight="700">3</text>
+    </g>
+  </g>
+</svg>

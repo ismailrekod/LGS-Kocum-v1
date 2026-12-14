@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 205" width="540" height="205">
+  <rect width="540" height="205" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <g transform="translate(16, 14)">
+      <rect x="74" y="76" width="56" height="84" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+      <rect x="76" y="102" width="52" height="56" fill="#7dd3fc"/>
+      <rect x="88" y="64" width="28" height="14" fill="#d97706"/>
+      <!-- Blue straw in water -->
+      <path d="M96,144 L96,42 L54,28" fill="none" stroke="#0284c7" stroke-width="4"/>
+      <!-- Red straw above water -->
+      <path d="M108,88 L108,38 L124,38" fill="none" stroke="#dc2626" stroke-width="4"/>
+      <!-- Boy head -->
+      <circle cx="38" cy="28" r="16" fill="#fed7aa" stroke="#c2410c" stroke-width="1.4"/>
+      <text x="134" y="42" font-size="10.5" font-weight="700" fill="#16a34a">Kırmızı pipet açık</text>
+      <text x="102" y="178" text-anchor="middle" font-size="12" font-weight="700">İlk durum (İçebiliyor)</text>
+    </g>
+    <g transform="translate(278, 14)">
+      <rect x="74" y="76" width="56" height="84" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+      <rect x="76" y="102" width="52" height="56" fill="#7dd3fc"/>
+      <rect x="88" y="64" width="28" height="14" fill="#d97706"/>
+      <!-- Blue straw in water -->
+      <path d="M96,144 L96,42 L54,28" fill="none" stroke="#0284c7" stroke-width="4"/>
+      <!-- Red straw above water -->
+      <path d="M108,88 L108,38 L124,38" fill="none" stroke="#dc2626" stroke-width="4"/>
+      <!-- Boy head -->
+      <circle cx="38" cy="28" r="16" fill="#fed7aa" stroke="#c2410c" stroke-width="1.4"/>
+      <rect x="122" y="34" width="26" height="8" rx="4" fill="#fed7aa" stroke="#ea580c"/><text x="154" y="42" font-size="10.5" font-weight="700" fill="#dc2626">Parmakla kapalı</text>
+      <text x="102" y="178" text-anchor="middle" font-size="12" font-weight="700">İkinci durum (İçemiyor)</text>
+    </g>
+  </g>
+</svg>

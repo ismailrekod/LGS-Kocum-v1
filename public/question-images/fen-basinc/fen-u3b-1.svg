@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <text x="54" y="26" font-size="13" font-weight="700" fill="#1e293b">Basınç</text>
+    <line x1="76" y1="36" x2="76" y2="180" stroke="#475569" stroke-width="2"/>
+    <polygon points="76,30 71,40 81,40" fill="#475569"/>
+    <line x1="76" y1="180" x2="296" y2="180" stroke="#475569" stroke-width="2"/>
+    <polygon points="304,180 294,175 294,185" fill="#475569"/>
+    <text x="312" y="184" font-size="13" font-weight="700" fill="#1e293b">Sıvı</text>
+    <!-- A bar -->
+    <rect x="112" y="60" width="44" height="119" rx="4" fill="#86efac" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="134" y="198" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">A sıvısı</text>
+    <!-- B bar -->
+    <rect x="196" y="128" width="44" height="51" rx="4" fill="#fca5a5" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="218" y="198" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">B sıvısı</text>
+  </g>
+</svg>

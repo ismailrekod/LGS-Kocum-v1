@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 490" width="600" height="490">
+  <rect width="600" height="490" rx="14" fill="#ffffff"/>
+  <g transform="translate(14,12)">
+<rect width="572" height="122" fill="#ffffff" stroke="#9ca3af"/>
+<rect x="0" y="0" width="572" height="24" fill="#d9e2b3" stroke="#9ca3af"/>
+<text x="16" y="17" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">A MARKA</text>
+<text x="234" y="17" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">fiyatı</text>
+<text x="320" y="17" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">yakıt tüketimi</text>
+<text x="414" y="17" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">lt/fiyat TL</text>
+<text x="516" y="17" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">km maliyet</text>
+<rect x="0" y="24.0" width="572" height="24.5" fill="#d7e8d6" stroke="#9ca3af"/>
+<text x="10" y="41.0" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">1.4 litre benzinli motor</text>
+<text x="234" y="41.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">57.900</text>
+<text x="320" y="41.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">5,7</text>
+<text x="414" y="41.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">5,12</text>
+<text x="516" y="41.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">0,29184</text>
+<rect x="0" y="48.5" width="572" height="24.5" fill="#e4f0e3" stroke="#9ca3af"/>
+<text x="10" y="65.5" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">1.3 litre dizel motor</text>
+<text x="234" y="65.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">71.900</text>
+<text x="320" y="65.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">4,1</text>
+<text x="414" y="65.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">4,49</text>
+<text x="516" y="65.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">0,18409</text>
+<rect x="0" y="73.0" width="572" height="24.5" fill="#f7d7d4" stroke="#9ca3af"/>
+<text x="10" y="90.0" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">Fark</text>
+<text x="234" y="90.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">14.000</text>
+<text x="414" y="90.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">fark</text>
+<text x="516" y="90.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">0,10775</text>
+<rect x="0" y="97.5" width="572" height="24.5" fill="#f9e3e1" stroke="#9ca3af"/>
+<text x="10" y="114.5" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">Kaç km’de maliyet farkı kapanır.</text>
+<text x="320" y="114.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">129.930 km</text>
+<line x1="194" y1="0" x2="194" y2="98" stroke="#9ca3af"/>
+<line x1="274" y1="0" x2="274" y2="98" stroke="#9ca3af"/>
+<line x1="368" y1="0" x2="368" y2="98" stroke="#9ca3af"/>
+<line x1="460" y1="0" x2="460" y2="98" stroke="#9ca3af"/>
+</g>
+
+  <g transform="translate(14,144)">
+<rect width="572" height="122" fill="#ffffff" stroke="#9ca3af"/>
+<rect x="0" y="0" width="572" height="24" fill="#d9e2b3" stroke="#9ca3af"/>
+<text x="16" y="17" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">B MARKA</text>
+<text x="234" y="17" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">fiyatı</text>
+<text x="320" y="17" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">yakıt tüketimi</text>
+<text x="414" y="17" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">lt/fiyat TL</text>
+<text x="516" y="17" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">km maliyet</text>
+<rect x="0" y="24.0" width="572" height="24.5" fill="#d7e8d6" stroke="#9ca3af"/>
+<text x="10" y="41.0" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">1.6 litre benzinli motor</text>
+<text x="234" y="41.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">172.600</text>
+<text x="320" y="41.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">5,9</text>
+<text x="414" y="41.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">5,12</text>
+<text x="516" y="41.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">0,30208</text>
+<rect x="0" y="48.5" width="572" height="24.5" fill="#e4f0e3" stroke="#9ca3af"/>
+<text x="10" y="65.5" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">1.6 litre dizel motor</text>
+<text x="234" y="65.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">195.000</text>
+<text x="320" y="65.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">4,6</text>
+<text x="414" y="65.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">4,49</text>
+<text x="516" y="65.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">0,20654</text>
+<rect x="0" y="73.0" width="572" height="24.5" fill="#f7d7d4" stroke="#9ca3af"/>
+<text x="10" y="90.0" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">Fark</text>
+<text x="234" y="90.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">22.000</text>
+<text x="414" y="90.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">fark</text>
+<text x="516" y="90.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">0,09554</text>
+<rect x="0" y="97.5" width="572" height="24.5" fill="#f9e3e1" stroke="#9ca3af"/>
+<text x="10" y="114.5" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">Kaç km’de maliyet farkı kapanır.</text>
+<text x="320" y="114.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">234.457 km</text>
+<line x1="194" y1="0" x2="194" y2="98" stroke="#9ca3af"/>
+<line x1="274" y1="0" x2="274" y2="98" stroke="#9ca3af"/>
+<line x1="368" y1="0" x2="368" y2="98" stroke="#9ca3af"/>
+<line x1="460" y1="0" x2="460" y2="98" stroke="#9ca3af"/>
+</g>
+
+  <g transform="translate(14,276)">
+<rect width="572" height="122" fill="#ffffff" stroke="#9ca3af"/>
+<rect x="0" y="0" width="572" height="24" fill="#d9e2b3" stroke="#9ca3af"/>
+<text x="16" y="17" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">C MARKA</text>
+<text x="234" y="17" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">fiyatı</text>
+<text x="320" y="17" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">yakıt tüketimi</text>
+<text x="414" y="17" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">lt/fiyat TL</text>
+<text x="516" y="17" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">km maliyet</text>
+<rect x="0" y="24.0" width="572" height="24.5" fill="#d7e8d6" stroke="#9ca3af"/>
+<text x="10" y="41.0" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">1.2 litre benzinli motor</text>
+<text x="234" y="41.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">55.250</text>
+<text x="320" y="41.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">5,5</text>
+<text x="414" y="41.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">5,12</text>
+<text x="516" y="41.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">0,2816</text>
+<rect x="0" y="48.5" width="572" height="24.5" fill="#e4f0e3" stroke="#9ca3af"/>
+<text x="10" y="65.5" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">1.5 litre dizel motor</text>
+<text x="234" y="65.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">68.700</text>
+<text x="320" y="65.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">3,6</text>
+<text x="414" y="65.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">4,49</text>
+<text x="516" y="65.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">0,16164</text>
+<rect x="0" y="73.0" width="572" height="24.5" fill="#f7d7d4" stroke="#9ca3af"/>
+<text x="10" y="90.0" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">Fark</text>
+<text x="234" y="90.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">13.450</text>
+<text x="414" y="90.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">fark</text>
+<text x="516" y="90.0" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">0,11996</text>
+<rect x="0" y="97.5" width="572" height="24.5" fill="#f9e3e1" stroke="#9ca3af"/>
+<text x="10" y="114.5" text-anchor="start" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">Kaç km’de maliyet farkı kapanır.</text>
+<text x="320" y="114.5" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#0f172a">112.121 km</text>
+<line x1="194" y1="0" x2="194" y2="98" stroke="#9ca3af"/>
+<line x1="274" y1="0" x2="274" y2="98" stroke="#9ca3af"/>
+<line x1="368" y1="0" x2="368" y2="98" stroke="#9ca3af"/>
+<line x1="460" y1="0" x2="460" y2="98" stroke="#9ca3af"/>
+</g>
+
+  <g transform="translate(14,408)">
+    <rect width="300" height="72" rx="8" fill="#fef9c3" stroke="#eab308"/>
+    <text x="20" y="42" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" transform="rotate(-90 20 42)">DİZEL</text>
+    <rect x="34" y="10" width="32" height="54" rx="4" fill="#38bdf8" stroke="#0284c7"/>
+    <rect x="40" y="16" width="20" height="14" fill="#e0f2fe"/>
+    <rect x="120" y="28" width="60" height="30" rx="6" fill="#94a3b8" stroke="#475569"/>
+    <rect x="128" y="18" width="44" height="16" rx="4" fill="#cbd5e1" stroke="#475569"/>
+    <rect x="125" y="56" width="10" height="8" rx="2" fill="#1e293b"/>
+    <rect x="165" y="56" width="10" height="8" rx="2" fill="#1e293b"/>
+    <path d="M66,34 C90,55 95,55 120,44" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+    <path d="M234,34 C205,55 200,55 180,44" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+    <rect x="234" y="10" width="32" height="54" rx="4" fill="#22c55e" stroke="#15803d"/>
+    <rect x="240" y="16" width="20" height="14" fill="#dcfce7"/>
+    <text x="282" y="44" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" transform="rotate(-90 282 44)">BENZİN</text>
+  </g>
+  <g transform="translate(332,414)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1e293b">
+    <circle cx="8" cy="10" r="4" fill="#ef4444"/>
+    <text x="20" y="14">Türkiye’nin sınıfında en çok</text>
+    <text x="20" y="32">satılan otomobillerinin baz</text>
+    <text x="20" y="50">fiyatları dikkate alınmıştır.</text>
+  </g>
+</svg>

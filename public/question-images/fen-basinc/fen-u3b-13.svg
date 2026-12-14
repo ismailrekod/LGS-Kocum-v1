@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 175" width="600" height="175">
+  <rect width="600" height="175" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <g transform="translate(24, 18)">
+      <rect x="0" y="109" width="110" height="10" fill="#cbd5e1"/>
+      
+      <rect x="20" y="60" width="10" height="49" fill="#9a3412"/>
+      <rect x="80" y="60" width="10" height="49" fill="#9a3412"/>
+      <rect x="8" y="44" width="94" height="16" rx="2" fill="#b45309" stroke="#78350f" stroke-width="1.2"/>
+      <text x="2" y="59" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">5 cm</text>
+      <text x="55" y="136" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">Başlangıç</text>
+    </g>
+    <text x="146" y="92" font-size="16" font-weight="800" fill="#dc2626">→</text>
+    <g transform="translate(172, 18)">
+      <rect x="0" y="109" width="110" height="10" fill="#cbd5e1"/>
+      <rect x="14" y="102" width="22" height="7" fill="#d97706" stroke="#78350f"/><rect x="74" y="102" width="22" height="7" fill="#d97706" stroke="#78350f"/>
+      <rect x="20" y="60" width="10" height="42" fill="#9a3412"/>
+      <rect x="80" y="60" width="10" height="42" fill="#9a3412"/>
+      <rect x="8" y="44" width="94" height="16" rx="2" fill="#b45309" stroke="#78350f" stroke-width="1.2"/>
+      <text x="2" y="59" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">5 cm</text>
+      <text x="55" y="136" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">1. İşlem</text>
+    </g>
+    <text x="294" y="92" font-size="16" font-weight="800" fill="#dc2626">→</text>
+    <g transform="translate(320, 18)">
+      <rect x="0" y="109" width="110" height="10" fill="#cbd5e1"/>
+      <rect x="14" y="102" width="22" height="7" fill="#d97706" stroke="#78350f"/><rect x="74" y="102" width="22" height="7" fill="#d97706" stroke="#78350f"/>
+      <rect x="20" y="60" width="10" height="42" fill="#9a3412"/>
+      <rect x="80" y="60" width="10" height="42" fill="#9a3412"/>
+      <rect x="8" y="52" width="94" height="8" rx="2" fill="#b45309" stroke="#78350f" stroke-width="1.2"/>
+      <text x="2" y="59" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">3 cm</text>
+      <text x="55" y="136" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">2. İşlem</text>
+    </g>
+    <text x="442" y="92" font-size="16" font-weight="800" fill="#dc2626">→</text>
+    <g transform="translate(468, 18)">
+      <rect x="0" y="109" width="110" height="10" fill="#cbd5e1"/>
+      
+      <rect x="20" y="60" width="10" height="49" fill="#9a3412"/>
+      <rect x="80" y="60" width="10" height="49" fill="#9a3412"/>
+      <rect x="8" y="52" width="94" height="8" rx="2" fill="#b45309" stroke="#78350f" stroke-width="1.2"/>
+      <text x="2" y="59" text-anchor="end" font-size="10.5" font-weight="700" fill="#334155">3 cm</text>
+      <text x="55" y="136" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">3. İşlem</text>
+    </g>
+  </g>
+</svg>

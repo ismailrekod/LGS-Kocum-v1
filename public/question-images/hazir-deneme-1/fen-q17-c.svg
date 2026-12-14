@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" width="220" height="150">
+  <rect width="220" height="150" rx="12" fill="#ffffff"/>
+  <rect x="10" y="10" width="200" height="130" rx="8" fill="#94a3b8"/>
+  <rect x="10" y="106" width="200" height="34" rx="6" fill="#475569"/>
+  <!-- Rain streaks -->
+  <line x1="26" y1="16" x2="20" y2="34" stroke="#e0f2fe" stroke-width="1.6"/><line x1="44" y1="28" x2="38" y2="46" stroke="#e0f2fe" stroke-width="1.6"/><line x1="62" y1="40" x2="56" y2="58" stroke="#e0f2fe" stroke-width="1.6"/><line x1="80" y1="16" x2="74" y2="34" stroke="#e0f2fe" stroke-width="1.6"/><line x1="98" y1="28" x2="92" y2="46" stroke="#e0f2fe" stroke-width="1.6"/><line x1="116" y1="40" x2="110" y2="58" stroke="#e0f2fe" stroke-width="1.6"/><line x1="134" y1="16" x2="128" y2="34" stroke="#e0f2fe" stroke-width="1.6"/><line x1="152" y1="28" x2="146" y2="46" stroke="#e0f2fe" stroke-width="1.6"/><line x1="170" y1="40" x2="164" y2="58" stroke="#e0f2fe" stroke-width="1.6"/><line x1="188" y1="16" x2="182" y2="34" stroke="#e0f2fe" stroke-width="1.6"/>
+  <!-- Umbrella & person -->
+  <path d="M74,72 A38,32 0 0,1 146,72 Z" fill="#ef4444"/>
+  <line x1="110" y1="72" x2="110" y2="112" stroke="#1e293b" stroke-width="2.5"/>
+  <rect x="98" y="88" width="22" height="34" rx="4" fill="#1d4ed8"/>
+</svg>

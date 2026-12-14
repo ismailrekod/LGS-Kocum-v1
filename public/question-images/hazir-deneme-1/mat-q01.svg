@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 360" width="460" height="360">
+  <rect width="460" height="360" rx="14" fill="#ffffff"/>
+  <rect x="64" y="24" width="332" height="312" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <rect x="44" y="16" width="372" height="24" rx="12" fill="#e2b96f" stroke="#b45309"/>
+  <rect x="44" y="320" width="372" height="24" rx="12" fill="#e2b96f" stroke="#b45309"/>
+  <text x="230" y="68" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#15803d">3 EKİM DÜNYA YÜRÜYÜŞ GÜNÜ</text>
+  <text x="230" y="92" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800" fill="#166534">HEDEF GÜNLÜK 10 000 ADIM</text>
+  <!-- Shoe footprints -->
+  <g fill="#1e293b" opacity="0.75">
+    <ellipse cx="105" cy="116" rx="7" ry="12" transform="rotate(-15 105 116)"/>
+    <ellipse cx="355" cy="116" rx="7" ry="12" transform="rotate(15 355 116)"/>
+    <ellipse cx="180" cy="300" rx="6" ry="11" transform="rotate(-10 180 300)"/>
+    <ellipse cx="280" cy="300" rx="6" ry="11" transform="rotate(10 280 300)"/>
+  </g>
+  <text x="230" y="136" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="800" fill="#b91c1c">İLK ADIMI BİZİMLE ATMAK İSTER MİSİN?</text>
+  <text x="230" y="168" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">Etkinlik Programı</text>
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1e293b">
+    <polygon points="88,194 98,199 88,204" fill="#dc2626"/>
+    <text x="106" y="203">İlk gün 256 adım atarak başlıyoruz.</text>
+    <polygon points="88,224 98,229 88,234" fill="#dc2626"/>
+    <text x="106" y="233">Daha sonraki her gün önceki günün</text>
+    <text x="106" y="251">2 katı kadar adım atıyoruz.</text>
+    <polygon points="88,272 98,277 88,282" fill="#dc2626"/>
+    <text x="106" y="281">Başlama tarihimiz 3 Ekim 2020</text>
+  </g>
+</svg>

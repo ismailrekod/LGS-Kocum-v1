@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" width="640" height="170">
+  <rect width="640" height="170" rx="14" fill="#ffffff"/>
+  <rect x="16" y="16" width="608" height="138" rx="18" fill="#fed7aa" stroke="#f97316" stroke-width="2"/>
+  <circle cx="80" cy="76" r="38" fill="#ffffff" stroke="#fb923c" stroke-width="2"/>
+  <circle cx="80" cy="68" r="14" fill="#fed7aa"/><path d="M58,100 C58,82 102,82 102,100 Z" fill="#0284c7"/>
+  <rect x="50" y="118" width="60" height="20" rx="4" fill="#ffedd5"/><text x="80" y="132" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#7c2d12">Owen</text>
+  <rect x="136" y="28" width="470" height="114" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="152" y="52" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#0f172a">Hi! I want to give you some information about my best friend.</text>
+  <text x="152" y="72" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#0f172a">His name is Sam. I have a good relationship with him. We share</text>
+  <text x="152" y="92" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#0f172a">the same interests. On weekdays, we always play tennis after</text>
+  <text x="152" y="112" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#0f172a">school. We also meet and go to the shopping mall together at</text>
+  <text x="152" y="132" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#0f172a">the weekend.</text>
+</svg>

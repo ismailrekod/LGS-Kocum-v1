@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="360" height="190">
+  <rect width="360" height="190" rx="14" fill="#ffffff"/>
+  <rect x="46" y="34" width="268" height="122" fill="#fdf2f8" stroke="#db2777" stroke-width="2"/>
+  <text x="34" y="26" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">D</text>
+  <text x="316" y="26" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">C</text>
+  <text x="34" y="176" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">A</text>
+  <text x="316" y="176" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">B</text>
+</svg>

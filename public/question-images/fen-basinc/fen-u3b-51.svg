@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 460" width="540" height="460">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="540" height="460" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- Graph at top -->
+  <line x1="150" y1="155" x2="150" y2="25" stroke="#334155" stroke-width="2"/>
+  <polygon points="146,28 150,18 154,28" fill="#334155"/>
+  <line x1="150" y1="155" x2="415" y2="155" stroke="#334155" stroke-width="2"/>
+  <polygon points="412,151 422,155 412,159" fill="#334155"/>
+  <text x="150" y="15" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Basınç</text>
+  <text x="428" y="159" font-size="12" font-weight="700" fill="#0f172a">Zaman</text>
+  <!-- Y labels -->
+  <text x="142" y="45" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">3P</text>
+  <text x="142" y="82" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">2P</text>
+  <text x="142" y="120" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">P</text>
+  <!-- Dashed helpers -->
+  <line x1="150" y1="78" x2="225" y2="78" stroke="#94a3b8" stroke-dasharray="3,3"/>
+  <line x1="150" y1="116" x2="300" y2="116" stroke="#94a3b8" stroke-dasharray="3,3"/>
+  <line x1="300" y1="116" x2="300" y2="155" stroke="#94a3b8" stroke-dasharray="3,3"/>
+  <!-- Curve: (150,40) -> (300,116) -> (375,116) -->
+  <polyline points="150,40 300,116 375,116" fill="none" stroke="#0284c7" stroke-width="2.5"/>
+  <!-- X ticks -->
+  <text x="175" y="170" text-anchor="middle" font-size="11" fill="#334155">t</text>
+  <text x="200" y="170" text-anchor="middle" font-size="11" fill="#334155">2t</text>
+  <text x="225" y="170" text-anchor="middle" font-size="11" fill="#334155">3t</text>
+  <text x="250" y="170" text-anchor="middle" font-size="11" fill="#334155">4t</text>
+  <text x="275" y="170" text-anchor="middle" font-size="11" fill="#334155">5t</text>
+  <text x="300" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">6t</text>
+  <text x="325" y="170" text-anchor="middle" font-size="11" fill="#334155">7t</text>
+  <text x="350" y="170" text-anchor="middle" font-size="11" fill="#334155">8t</text>
+  <text x="375" y="170" text-anchor="middle" font-size="11" fill="#334155">9t</text>
+  <g transform="translate(35,195)"><text x="0" y="18" font-size="14" font-weight="700" fill="#0f172a">A)</text><polyline points="22,8 22,92 130,92 130,8" fill="none" stroke="#334155" stroke-width="2"/><line x1="22" y1="8" x2="130" y2="8" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="22" y1="36" x2="130" y2="36" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="22" y1="64" x2="130" y2="64" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="58" y1="8" x2="58" y2="92" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="94" y1="8" x2="94" y2="92" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="58" y1="92" x2="58" y2="64" stroke="#dc2626" stroke-width="3"/><line x1="94" y1="92" x2="94" y2="36" stroke="#dc2626" stroke-width="3"/><text x="76" y="110" text-anchor="middle" font-size="10" fill="#475569">engel</text><path d="M 130 84 L 148 84 L 148 92" fill="none" stroke="#0284c7" stroke-width="5" stroke-linecap="round"/><rect x="137" y="75" width="12" height="3" fill="#0284c7"/><text x="134" y="68" font-size="10" font-weight="600" fill="#0f172a">Musluk</text><circle cx="143" cy="90" r="2.8" fill="#dc2626"/><text x="143" y="105" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">K</text></g><g transform="translate(295,195)"><text x="0" y="18" font-size="14" font-weight="700" fill="#0f172a">B)</text><polyline points="22,8 22,92 130,92 130,8" fill="none" stroke="#334155" stroke-width="2"/><line x1="22" y1="8" x2="130" y2="8" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="22" y1="36" x2="130" y2="36" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="22" y1="64" x2="130" y2="64" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="58" y1="92" x2="58" y2="36" stroke="#dc2626" stroke-width="3"/><line x1="94" y1="92" x2="94" y2="64" stroke="#dc2626" stroke-width="3"/><text x="76" y="110" text-anchor="middle" font-size="10" fill="#475569">engel</text><path d="M 130 84 L 148 84 L 148 92" fill="none" stroke="#0284c7" stroke-width="5" stroke-linecap="round"/><rect x="137" y="75" width="12" height="3" fill="#0284c7"/><text x="134" y="68" font-size="10" font-weight="600" fill="#0f172a">Musluk</text><circle cx="331" cy="90" r="2.8" fill="#dc2626"/><text x="331" y="105" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">K</text></g><g transform="translate(35,330)"><text x="0" y="18" font-size="14" font-weight="700" fill="#0f172a">C)</text><polyline points="22,8 22,92 130,92 130,8" fill="none" stroke="#334155" stroke-width="2"/><line x1="22" y1="8" x2="130" y2="8" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="22" y1="36" x2="130" y2="36" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="22" y1="64" x2="130" y2="64" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="58" y1="8" x2="58" y2="92" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="94" y1="8" x2="94" y2="92" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="58" y1="92" x2="58" y2="64" stroke="#dc2626" stroke-width="3"/><line x1="94" y1="92" x2="94" y2="64" stroke="#dc2626" stroke-width="3"/><text x="76" y="110" text-anchor="middle" font-size="10" fill="#475569">engel</text><path d="M 130 84 L 148 84 L 148 92" fill="none" stroke="#0284c7" stroke-width="5" stroke-linecap="round"/><rect x="137" y="75" width="12" height="3" fill="#0284c7"/><text x="134" y="68" font-size="10" font-weight="600" fill="#0f172a">Musluk</text><circle cx="143" cy="90" r="2.8" fill="#dc2626"/><text x="143" y="105" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">K</text></g><g transform="translate(295,330)"><text x="0" y="18" font-size="14" font-weight="700" fill="#0f172a">D)</text><polyline points="22,8 22,92 130,92 130,8" fill="none" stroke="#334155" stroke-width="2"/><line x1="22" y1="8" x2="130" y2="8" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="22" y1="36" x2="130" y2="36" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="22" y1="64" x2="130" y2="64" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/><line x1="58" y1="92" x2="58" y2="64" stroke="#dc2626" stroke-width="3"/><line x1="94" y1="92" x2="94" y2="64" stroke="#dc2626" stroke-width="3"/><text x="76" y="110" text-anchor="middle" font-size="10" fill="#475569">engel</text><path d="M 130 84 L 148 84 L 148 92" fill="none" stroke="#0284c7" stroke-width="5" stroke-linecap="round"/><rect x="137" y="75" width="12" height="3" fill="#0284c7"/><text x="134" y="68" font-size="10" font-weight="600" fill="#0f172a">Musluk</text><circle cx="331" cy="90" r="2.8" fill="#dc2626"/><text x="331" y="105" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">K</text></g>
+
+</svg>

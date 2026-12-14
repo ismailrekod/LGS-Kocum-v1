@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" width="540" height="270">
+  <rect width="540" height="270" rx="14" fill="#ffffff"/>
+  <!-- Biscuit drawing -->
+  <g transform="translate(115,18)">
+    <rect x="0" y="34" width="124" height="16" fill="#92400e"/>
+    <ellipse cx="62" cy="50" rx="62" ry="12" fill="#78350f"/>
+    <rect x="0" y="24" width="124" height="12" fill="#f8fafc" stroke="#cbd5e1"/>
+    <ellipse cx="62" cy="36" rx="62" ry="11" fill="#f1f5f9"/>
+    <rect x="0" y="12" width="124" height="14" fill="#fde68a" stroke="#d97706"/>
+    <ellipse cx="62" cy="12" rx="62" ry="12" fill="#fcd34d" stroke="#d97706"/>
+    <!-- labels -->
+    <line x1="126" y1="12" x2="176" y2="10" stroke="#0f172a" stroke-width="1.5"/>
+    <text x="184" y="14" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#0f172a">sade bisküvi</text>
+    <line x1="126" y1="30" x2="176" y2="30" stroke="#0f172a" stroke-width="1.5"/>
+    <text x="184" y="34" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#0f172a">krema</text>
+    <line x1="126" y1="48" x2="176" y2="52" stroke="#0f172a" stroke-width="1.5"/>
+    <text x="184" y="55" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#0f172a">kakaolu bisküvi</text>
+  </g>
+  <text x="270" y="102" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a">Tablo: Bisküvinin Katlarının Kalınlığı</text>
+  <rect x="80" y="114" width="380" height="140" fill="#ffffff" stroke="#db2777" stroke-width="1.6"/>
+  <line x1="260" y1="114" x2="260" y2="254" stroke="#db2777" stroke-width="1.6"/>
+  <line x1="80" y1="149" x2="460" y2="149" stroke="#db2777" stroke-width="1.6"/>
+  <line x1="80" y1="184" x2="460" y2="184" stroke="#db2777" stroke-width="1.6"/>
+  <line x1="80" y1="219" x2="460" y2="219" stroke="#db2777" stroke-width="1.6"/>
+  <text x="170" y="137" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Türü</text>
+  <text x="360" y="137" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Kalınlığı (mikron)</text>
+  <text x="170" y="172" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1e293b">Sade Bisküvi</text>
+  <text x="360" y="172" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#0f172a">10<tspan dy="-6" font-size="10.5">−5</tspan></text>
+  <text x="170" y="207" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1e293b">Kakaolu Bisküvi</text>
+  <text x="360" y="207" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#0f172a">1,2·10<tspan dy="-6" font-size="10.5">−4</tspan></text>
+  <text x="170" y="242" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1e293b">Krema</text>
+  <text x="360" y="242" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#0f172a">25·10<tspan dy="-6" font-size="10.5">−6</tspan></text>
+</svg>

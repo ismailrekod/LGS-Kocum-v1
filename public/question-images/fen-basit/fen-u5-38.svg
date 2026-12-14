@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="280" height="220" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <line x1="70" y1="22" x2="205" y2="22" stroke="#0f172a" stroke-width="3"/>
+  <line x1="158" y1="22" x2="158" y2="54" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="158" cy="54" r="16" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="180" y="42" font-size="13" font-weight="700">K</text>
+  <circle cx="122" cy="124" r="16" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="106" y1="22" x2="106" y2="124" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="138" y1="124" x2="142" y2="54" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="174" y1="54" x2="174" y2="92" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr)"/>
+  <text x="184" y="92" font-size="13" font-weight="700">F</text>
+  <line x1="122" y1="124" x2="122" y2="162" stroke="#0f172a" stroke-width="2"/>
+  <rect x="104" y="162" width="36" height="32" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="122" y="183" text-anchor="middle" font-size="14" font-weight="700">X</text>
+
+</svg>

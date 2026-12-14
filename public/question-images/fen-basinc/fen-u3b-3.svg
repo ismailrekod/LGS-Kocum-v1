@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="580" height="210">
+  <rect width="580" height="210" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <g transform="translate(10, 14)">
+      <!-- Base plate -->
+      <rect x="44" y="148" width="122" height="12" rx="3" fill="#475569"/>
+      <rect x="58" y="140" width="94" height="8" rx="2" fill="#94a3b8"/>
+      <!-- Tube & pump -->
+      <rect x="28" y="138" width="46" height="8" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+      <rect x="8" y="134" width="22" height="16" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+      
+      <!-- Balloon -->
+      <ellipse cx="105" cy="110" rx="19.68" ry="24" fill="#38bdf8" stroke="#0284c7" stroke-width="1.6"/>
+      <line x1="105" y1="134" x2="105" y2="140" stroke="#0369a1" stroke-width="1.5"/>
+      <!-- Glass bell jar -->
+      <path d="M62,140 L62,56 C62,24 148,24 148,56 L148,140 Z" fill="#e0f2fe" fill-opacity="0.32" stroke="#64748b" stroke-width="2"/>
+      <circle cx="105" cy="26" r="6" fill="#e0f2fe" stroke="#64748b" stroke-width="1.8"/>
+      <text x="105" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">1. Durum</text>
+    </g>
+    <g transform="translate(196, 14)">
+      <!-- Base plate -->
+      <rect x="44" y="148" width="122" height="12" rx="3" fill="#475569"/>
+      <rect x="58" y="140" width="94" height="8" rx="2" fill="#94a3b8"/>
+      <!-- Tube & pump -->
+      <rect x="28" y="138" width="46" height="8" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+      <rect x="8" y="134" width="22" height="16" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+      <line x1="26" y1="126" x2="6" y2="126" stroke="#dc2626" stroke-width="2.5"/><polygon points="2,126 10,121 10,131" fill="#dc2626"/>
+      <!-- Balloon -->
+      <ellipse cx="105" cy="98" rx="29.52" ry="36" fill="#38bdf8" stroke="#0284c7" stroke-width="1.6"/>
+      <line x1="105" y1="134" x2="105" y2="140" stroke="#0369a1" stroke-width="1.5"/>
+      <!-- Glass bell jar -->
+      <path d="M62,140 L62,56 C62,24 148,24 148,56 L148,140 Z" fill="#e0f2fe" fill-opacity="0.32" stroke="#64748b" stroke-width="2"/>
+      <circle cx="105" cy="26" r="6" fill="#e0f2fe" stroke="#64748b" stroke-width="1.8"/>
+      <text x="105" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">2. Durum</text>
+    </g>
+    <g transform="translate(382, 14)">
+      <!-- Base plate -->
+      <rect x="44" y="148" width="122" height="12" rx="3" fill="#475569"/>
+      <rect x="58" y="140" width="94" height="8" rx="2" fill="#94a3b8"/>
+      <!-- Tube & pump -->
+      <rect x="28" y="138" width="46" height="8" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+      <rect x="8" y="134" width="22" height="16" rx="3" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+      <line x1="6" y1="126" x2="26" y2="126" stroke="#16a34a" stroke-width="2.5"/><polygon points="30,126 22,121 22,131" fill="#16a34a"/>
+      <!-- Balloon -->
+      <ellipse cx="105" cy="120" rx="11.479999999999999" ry="14" fill="#38bdf8" stroke="#0284c7" stroke-width="1.6"/>
+      <line x1="105" y1="134" x2="105" y2="140" stroke="#0369a1" stroke-width="1.5"/>
+      <!-- Glass bell jar -->
+      <path d="M62,140 L62,56 C62,24 148,24 148,56 L148,140 Z" fill="#e0f2fe" fill-opacity="0.32" stroke="#64748b" stroke-width="2"/>
+      <circle cx="105" cy="26" r="6" fill="#e0f2fe" stroke="#64748b" stroke-width="1.8"/>
+      <text x="105" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">3. Durum</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="560" height="200" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g transform="translate(14,12)">
+      <rect x="0" y="0" width="168" height="175" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <!-- Beaker -->
+      <polyline points="16,58 16,142 64,142 64,58" fill="none" stroke="#334155" stroke-width="1.8"/>
+      <rect x="17" y="75" width="46" height="66" fill="#bae6fd"/>
+      <!-- Funnel at 5 cm depth -->
+      <polygon points="33,118 47,118 42,108 38,108" fill="#fb923c" stroke="#c2410c" stroke-width="1.2"/>
+      <line x1="10" y1="75" x2="10" y2="118" stroke="#dc2626" stroke-width="1.2"/>
+      <text x="6" y="100" text-anchor="middle" font-size="9" font-weight="700" fill="#dc2626">5cm</text>
+      <!-- Hose to U-tube -->
+      <path d="M 40 108 L 40 32 Q 40 18 55 18 L 88 18 Q 100 18 100 32 L 100 68" fill="none" stroke="#f59e0b" stroke-width="3.5"/>
+      <!-- U-tube -->
+      <path d="M 100 68 L 100 132 Q 100 142 110 142 L 126 142 Q 136 142 136 132 L 136 52" fill="none" stroke="#334155" stroke-width="2"/>
+      <path d="M 102 117 L 102 132 Q 102 140 110 140 L 126 140 Q 134 140 134 132 L 134 93" fill="none" stroke="#ea580c" stroke-width="6"/>
+      <!-- Height label -->
+      <line x1="145" y1="117" x2="145" y2="93" stroke="#0f172a" stroke-width="1.2"/>
+      <text x="148" y="109" font-size="11" font-weight="700" fill="#dc2626">5 cm</text>
+      <text x="40" y="156" text-anchor="middle" font-size="10" font-weight="600" fill="#0369a1">Saf su</text>
+      <text x="84" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">1. Düzenek</text>
+    </g><g transform="translate(196,12)">
+      <rect x="0" y="0" width="168" height="175" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <!-- Beaker -->
+      <polyline points="16,58 16,142 64,142 64,58" fill="none" stroke="#334155" stroke-width="1.8"/>
+      <rect x="17" y="75" width="46" height="66" fill="#bae6fd"/>
+      <!-- Funnel at 5 cm depth -->
+      <polygon points="33,118 47,118 42,108 38,108" fill="#fb923c" stroke="#c2410c" stroke-width="1.2"/>
+      <line x1="10" y1="75" x2="10" y2="118" stroke="#dc2626" stroke-width="1.2"/>
+      <text x="6" y="100" text-anchor="middle" font-size="9" font-weight="700" fill="#dc2626">5cm</text>
+      <!-- Hose to U-tube -->
+      <path d="M 40 108 L 40 32 Q 40 18 55 18 L 88 18 Q 100 18 100 32 L 100 68" fill="none" stroke="#f59e0b" stroke-width="3.5"/>
+      <!-- U-tube -->
+      <path d="M 100 68 L 100 132 Q 100 142 110 142 L 126 142 Q 136 142 136 132 L 136 52" fill="none" stroke="#334155" stroke-width="2"/>
+      <path d="M 102 122 L 102 132 Q 102 140 110 140 L 126 140 Q 134 140 134 132 L 134 88" fill="none" stroke="#ea580c" stroke-width="6"/>
+      <!-- Height label -->
+      <line x1="145" y1="122" x2="145" y2="88" stroke="#0f172a" stroke-width="1.2"/>
+      <text x="148" y="109" font-size="11" font-weight="700" fill="#dc2626">6 cm</text>
+      <text x="40" y="156" text-anchor="middle" font-size="10" font-weight="600" fill="#0369a1">2 kaşık tuz</text>
+      <text x="84" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">2. Düzenek</text>
+    </g><g transform="translate(378,12)">
+      <rect x="0" y="0" width="168" height="175" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <!-- Beaker -->
+      <polyline points="16,58 16,142 64,142 64,58" fill="none" stroke="#334155" stroke-width="1.8"/>
+      <rect x="17" y="75" width="46" height="66" fill="#bae6fd"/>
+      <!-- Funnel at 5 cm depth -->
+      <polygon points="33,118 47,118 42,108 38,108" fill="#fb923c" stroke="#c2410c" stroke-width="1.2"/>
+      <line x1="10" y1="75" x2="10" y2="118" stroke="#dc2626" stroke-width="1.2"/>
+      <text x="6" y="100" text-anchor="middle" font-size="9" font-weight="700" fill="#dc2626">5cm</text>
+      <!-- Hose to U-tube -->
+      <path d="M 40 108 L 40 32 Q 40 18 55 18 L 88 18 Q 100 18 100 32 L 100 68" fill="none" stroke="#f59e0b" stroke-width="3.5"/>
+      <!-- U-tube -->
+      <path d="M 100 68 L 100 132 Q 100 142 110 142 L 126 142 Q 136 142 136 132 L 136 52" fill="none" stroke="#334155" stroke-width="2"/>
+      <path d="M 102 127 L 102 132 Q 102 140 110 140 L 126 140 Q 134 140 134 132 L 134 83" fill="none" stroke="#ea580c" stroke-width="6"/>
+      <!-- Height label -->
+      <line x1="145" y1="127" x2="145" y2="83" stroke="#0f172a" stroke-width="1.2"/>
+      <text x="148" y="109" font-size="11" font-weight="700" fill="#dc2626">7 cm</text>
+      <text x="40" y="156" text-anchor="middle" font-size="10" font-weight="600" fill="#0369a1">4 kaşık tuz</text>
+      <text x="84" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">3. Düzenek</text>
+    </g>
+</svg>

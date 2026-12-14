@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410">
+  <rect width="760" height="410" rx="14" fill="#ffffff"/>
+  <rect x="16" y="14" width="728" height="382" rx="10" fill="#eef0f3" stroke="#d1d5db" stroke-width="1.5"/>
+  <!-- word & speaker -->
+  <text x="40" y="54" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#1e293b">artist</text>
+  <g transform="translate(106,30)">
+    <polygon points="0,12 10,12 20,2 20,28 10,18 0,18" fill="#1d4ed8"/>
+    <path d="M24,9 C28,12 28,18 24,21" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M28,4 C34,10 34,20 28,26" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <text x="40" y="84" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-style="italic" fill="#ea580c">Fransızca artiste</text>
+  <text x="40" y="112" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1e293b"><tspan font-weight="700">1.</tspan> <tspan font-style="italic" fill="#ea580c">İsim</tspan> Güzel sanatlardan birini meslek edinen kimse, sanatçı, sanatkâr:</text>
+  <text x="58" y="132" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-style="italic" fill="#334155">“Tiyatro sahnesine ilk kez çıkan genç artist, duruşu ve rolündeki başarısıyla</text>
+  <text x="58" y="150" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-style="italic" fill="#334155">izleyenlerin büyük beğenisini kazandı.”</text>
+  <text x="40" y="176" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1e293b"><tspan font-weight="700">2.</tspan> <tspan font-style="italic" fill="#ea580c">İsim, halk ağzında</tspan> Eğlence yerlerinde gösteri yapan kimse.</text>
+  <text x="40" y="202" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1e293b"><tspan font-weight="700">3.</tspan> <tspan font-style="italic" fill="#ea580c">İsim, mecaz</tspan> Olduğundan başka türlü görünen, yapmacık ve abartılı davranan kimse.</text>
+
+  <!-- Green badge -->
+  <rect x="40" y="218" width="320" height="32" rx="4" fill="#43a047"/>
+  <text x="56" y="239" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Atasözleri, Deyimler veya Birleşik Fiiller</text>
+  <rect x="40" y="260" width="118" height="28" fill="#ffffff" stroke="#9ca3af"/>
+  <text x="54" y="279" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#1d4ed8">artist gibi</text>
+
+  <text x="40" y="310" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1e293b">Türk İşaret Dili Parmak Alfabesiyle Gösterilişi</text>
+  <g transform="translate(50,320)">
+    <rect width="88" height="66" rx="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.4"/>
+    <path d="M56,22 C58,12 66,12 68,22 L70,40 L74,45 L62,48 L50,42 Z" fill="#f6c79c" stroke="#5c3b1e" stroke-width="1.4"/>
+       <path d="M12,48 L36,38 L58,41 L58,47 L36,48 L18,56 Z" fill="#f6c79c" stroke="#5c3b1e" stroke-width="1.4"/>
+       <path d="M36,48 L48,54 L45,58 L32,52" fill="#f6c79c" stroke="#5c3b1e" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(162,320)">
+    <rect width="88" height="66" rx="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.4"/>
+    <path d="M12,18 L24,14 L38,34 L32,42 L14,30 Z" fill="#f6c79c" stroke="#5c3b1e" stroke-width="1.4"/>
+       <path d="M36,34 L54,48 L48,54 L30,42 Z" fill="#f6c79c" stroke="#5c3b1e" stroke-width="1.4"/>
+       <path d="M56,56 L72,62 L76,52 L54,36 L44,40 Z" fill="#f6c79c" stroke="#5c3b1e" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(274,320)">
+    <rect width="88" height="66" rx="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.4"/>
+    <path d="M12,26 L38,20 L56,23 L56,28 L34,29 L16,35 Z" fill="#f6c79c" stroke="#5c3b1e" stroke-width="1.4"/>
+       <path d="M54,60 L42,32 L49,29 L62,48 L72,60 Z" fill="#f6c79c" stroke="#5c3b1e" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(386,320)">
+    <rect width="88" height="66" rx="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.4"/>
+    <path d="M20,56 C18,40 24,34 32,34 L42,38 L44,56 Z" fill="#f6c79c" stroke="#5c3b1e" stroke-width="1.4"/>
+       <path d="M34,22 C44,16 58,18 68,30 L74,38 L66,42 L52,28 L38,28 Z" fill="#f6c79c" stroke="#5c3b1e" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(498,320)">
+    <rect width="88" height="66" rx="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.4"/>
+    <path d="M18,22 C28,14 48,14 52,24 L42,28 C34,24 26,26 20,28 Z" fill="#f6c79c" stroke="#5c3b1e" stroke-width="1.4"/>
+       <path d="M48,56 C44,44 48,32 58,34 L68,54 L56,62 Z" fill="#f6c79c" stroke="#5c3b1e" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(610,320)">
+    <rect width="88" height="66" rx="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.4"/>
+    <path d="M12,24 L38,18 L58,22 L58,27 L35,28 L16,34 Z" fill="#f6c79c" stroke="#5c3b1e" stroke-width="1.4"/>
+       <path d="M55,60 L44,30 L51,28 L64,48 L74,60 Z" fill="#f6c79c" stroke="#5c3b1e" stroke-width="1.4"/>
+  </g>
+</svg>

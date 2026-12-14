@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 100" width="520" height="100">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="520" height="100" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <polygon points="24,28 122,28 138,50 122,72 24,72 38,50" fill="#dc2626"/>
+  <text x="82" y="55" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Ot</text>
+
+  <polygon points="144,28 242,28 258,50 242,72 144,72 158,50" fill="#16a34a"/>
+  <text x="202" y="55" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Tırtıl</text>
+
+  <polygon points="264,28 362,28 378,50 362,72 264,72 278,50" fill="#7c3aed"/>
+  <text x="322" y="55" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Serçe</text>
+
+  <polygon points="384,28 482,28 498,50 482,72 384,72 398,50" fill="#0284c7"/>
+  <text x="442" y="55" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Baykuş</text>
+
+</svg>

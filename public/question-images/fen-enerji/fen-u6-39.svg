@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 195" width="520" height="195">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="520" height="195" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Ayşe -->
+  <circle cx="52" cy="38" r="18" fill="#fde68a" stroke="#ca8a04" stroke-width="1.5"/>
+  <path d="M34 36 Q37 18 52 19 Q67 18 70 36 Q60 27 52 27 Q44 27 34 36Z" fill="#eab308"/>
+  <circle cx="46" cy="39" r="2" fill="#1e293b"/><circle cx="58" cy="39" r="2" fill="#1e293b"/>
+  <text x="52" y="70" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Ayşe</text>
+  <rect x="86" y="20" width="414" height="36" rx="14" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+  <text x="104" y="43" font-size="13.5" fill="#0f172a">Bitkiler azot ihtiyaçlarını topraktan karşılar.</text>
+
+  <!-- Kerim -->
+  <circle cx="468" cy="98" r="18" fill="#d97706" stroke="#78350f" stroke-width="1.5"/>
+  <circle cx="462" cy="98" r="2" fill="#ffffff"/><circle cx="474" cy="98" r="2" fill="#ffffff"/>
+  <text x="468" y="130" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Kerim</text>
+  <rect x="20" y="78" width="414" height="44" rx="14" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+  <text x="38" y="97" font-size="13" fill="#0f172a">Yıldırım ve şimşek gibi doğa olayları azot</text>
+  <text x="38" y="114" font-size="13" fill="#0f172a">döngüsünde rol oynar.</text>
+
+  <!-- Selim -->
+  <circle cx="52" cy="158" r="18" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5"/>
+  <path d="M35 152 Q40 137 52 138 Q64 137 69 152 Q61 145 52 145 Q43 145 35 152Z" fill="#7c2d12"/>
+  <circle cx="46" cy="159" r="2" fill="#1e293b"/><circle cx="58" cy="159" r="2" fill="#1e293b"/>
+  <text x="52" y="189" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Selim</text>
+  <rect x="86" y="138" width="414" height="44" rx="14" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+  <text x="104" y="157" font-size="13" fill="#0f172a">Azotun atmosfer ile toprak arasında yaptığı</text>
+  <text x="104" y="174" font-size="13" fill="#0f172a">dolaşıma azot döngüsü adı verilir.</text>
+
+</svg>

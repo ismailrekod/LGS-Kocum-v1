@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 285" width="580" height="285">
+  <rect width="580" height="285" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- Reference blocks K & L -->
+    <g transform="translate(20, 14)">
+      <rect x="0" y="0" width="52" height="26" fill="#f472b6" stroke="#9d174d" stroke-width="1.4"/>
+      <text x="26" y="17" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">K (2S)</text>
+      <text x="26" y="40" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">10 N · S×2S</text>
+      <rect x="76" y="0" width="52" height="26" fill="#84cc16" stroke="#3f6212" stroke-width="1.4"/>
+      <text x="102" y="17" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">L (2S)</text>
+      <text x="102" y="40" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">10 N · S×2S</text>
+    </g>
+    <!-- 4 states on sand -->
+    <g transform="translate(20, 68)">
+      <!-- Sekil 1: K flat -->
+      <rect x="0" y="54" width="90" height="22" fill="#fde047" stroke="#ca8a04" stroke-width="1.2"/>
+      <rect x="23" y="34" width="44" height="22" fill="#f472b6" stroke="#9d174d" stroke-width="1.3"/>
+      <text x="45" y="49" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">K</text>
+      <text x="45" y="92" text-anchor="middle" font-size="11.5" font-weight="700">Şekil-1</text>
+      <text x="108" y="46" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">1.İşlem→</text>
+      <!-- Sekil 2: L vertical, K flat on top -->
+      <rect x="130" y="54" width="90" height="22" fill="#fde047" stroke="#ca8a04" stroke-width="1.2"/>
+      <rect x="164" y="18" width="22" height="44" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/>
+      <rect x="153" y="-4" width="44" height="22" fill="#f472b6" stroke="#9d174d" stroke-width="1.3"/>
+      <text x="175" y="44" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">L</text>
+      <text x="175" y="11" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">K</text>
+      <text x="175" y="92" text-anchor="middle" font-size="11.5" font-weight="700">Şekil-2</text>
+      <text x="238" y="46" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">2.İşlem→</text>
+      <!-- Sekil 3: K vertical, L vertical on top -->
+      <rect x="260" y="54" width="90" height="22" fill="#fde047" stroke="#ca8a04" stroke-width="1.2"/>
+      <rect x="294" y="18" width="22" height="44" fill="#f472b6" stroke="#9d174d" stroke-width="1.3"/>
+      <rect x="294" y="-26" width="22" height="44" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/>
+      <text x="305" y="44" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">K</text>
+      <text x="305" y="0" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">L</text>
+      <text x="305" y="92" text-anchor="middle" font-size="11.5" font-weight="700">Şekil-3</text>
+      <text x="368" y="46" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">3.İşlem→</text>
+      <!-- Sekil 4: K flat, L flat on top -->
+      <rect x="390" y="54" width="90" height="22" fill="#fde047" stroke="#ca8a04" stroke-width="1.2"/>
+      <rect x="413" y="34" width="44" height="22" fill="#f472b6" stroke="#9d174d" stroke-width="1.3"/>
+      <rect x="413" y="12" width="44" height="22" fill="#84cc16" stroke="#3f6212" stroke-width="1.3"/>
+      <text x="435" y="49" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">K</text>
+      <text x="435" y="27" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">L</text>
+      <text x="435" y="92" text-anchor="middle" font-size="11.5" font-weight="700">Şekil-4</text>
+    </g>
+    <!-- Option graphs -->
+    <g transform="translate(24, 168)">
+      <text x="2" y="14" font-size="12.5" font-weight="800" fill="#1e293b">A)</text>
+      <line x1="22" y1="18" x2="22" y2="94" stroke="#475569" stroke-width="1.5"/>
+      <line x1="22" y1="94" x2="108" y2="94" stroke="#475569" stroke-width="1.5"/>
+      <text x="18" y="78" text-anchor="end" font-size="9" fill="#475569">2</text>
+      <text x="18" y="60" text-anchor="end" font-size="9" fill="#475569">4</text>
+      <text x="18" y="42" text-anchor="end" font-size="9" fill="#475569">6</text>
+      <text x="18" y="24" text-anchor="end" font-size="9" fill="#475569">8</text>
+      <polyline points="22,76 46,58 70,58 94,76" fill="none" stroke="#16a34a" stroke-width="2.2"/>
+      <text x="46" y="106" text-anchor="middle" font-size="8.5" fill="#475569">1.</text>
+      <text x="70" y="106" text-anchor="middle" font-size="8.5" fill="#475569">2.</text>
+      <text x="94" y="106" text-anchor="middle" font-size="8.5" fill="#475569">3.</text>
+    </g>
+    <g transform="translate(158, 168)">
+      <text x="2" y="14" font-size="12.5" font-weight="800" fill="#1e293b">B)</text>
+      <line x1="22" y1="18" x2="22" y2="94" stroke="#475569" stroke-width="1.5"/>
+      <line x1="22" y1="94" x2="108" y2="94" stroke="#475569" stroke-width="1.5"/>
+      <text x="18" y="78" text-anchor="end" font-size="9" fill="#475569">2</text>
+      <text x="18" y="60" text-anchor="end" font-size="9" fill="#475569">4</text>
+      <text x="18" y="42" text-anchor="end" font-size="9" fill="#475569">6</text>
+      <text x="18" y="24" text-anchor="end" font-size="9" fill="#475569">8</text>
+      <polyline points="22,94 46,22 70,22 94,76" fill="none" stroke="#16a34a" stroke-width="2.2"/>
+      <text x="46" y="106" text-anchor="middle" font-size="8.5" fill="#475569">1.</text>
+      <text x="70" y="106" text-anchor="middle" font-size="8.5" fill="#475569">2.</text>
+      <text x="94" y="106" text-anchor="middle" font-size="8.5" fill="#475569">3.</text>
+    </g>
+    <g transform="translate(292, 168)">
+      <text x="2" y="14" font-size="12.5" font-weight="800" fill="#1e293b">C)</text>
+      <line x1="22" y1="18" x2="22" y2="94" stroke="#475569" stroke-width="1.5"/>
+      <line x1="22" y1="94" x2="108" y2="94" stroke="#475569" stroke-width="1.5"/>
+      <text x="18" y="78" text-anchor="end" font-size="9" fill="#475569">2</text>
+      <text x="18" y="60" text-anchor="end" font-size="9" fill="#475569">4</text>
+      <text x="18" y="42" text-anchor="end" font-size="9" fill="#475569">6</text>
+      <text x="18" y="24" text-anchor="end" font-size="9" fill="#475569">8</text>
+      <polyline points="22,76 46,22 70,22 94,58" fill="none" stroke="#16a34a" stroke-width="2.2"/>
+      <text x="46" y="106" text-anchor="middle" font-size="8.5" fill="#475569">1.</text>
+      <text x="70" y="106" text-anchor="middle" font-size="8.5" fill="#475569">2.</text>
+      <text x="94" y="106" text-anchor="middle" font-size="8.5" fill="#475569">3.</text>
+    </g>
+    <g transform="translate(426, 168)">
+      <text x="2" y="14" font-size="12.5" font-weight="800" fill="#1e293b">D)</text>
+      <line x1="22" y1="18" x2="22" y2="94" stroke="#475569" stroke-width="1.5"/>
+      <line x1="22" y1="94" x2="108" y2="94" stroke="#475569" stroke-width="1.5"/>
+      <text x="18" y="78" text-anchor="end" font-size="9" fill="#475569">2</text>
+      <text x="18" y="60" text-anchor="end" font-size="9" fill="#475569">4</text>
+      <text x="18" y="42" text-anchor="end" font-size="9" fill="#475569">6</text>
+      <text x="18" y="24" text-anchor="end" font-size="9" fill="#475569">8</text>
+      <polyline points="22,94 46,58 70,58 94,76" fill="none" stroke="#16a34a" stroke-width="2.2"/>
+      <text x="46" y="106" text-anchor="middle" font-size="8.5" fill="#475569">1.</text>
+      <text x="70" y="106" text-anchor="middle" font-size="8.5" fill="#475569">2.</text>
+      <text x="94" y="106" text-anchor="middle" font-size="8.5" fill="#475569">3.</text>
+    </g>
+  </g>
+</svg>

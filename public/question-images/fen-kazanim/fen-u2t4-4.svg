@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 130" width="340" height="130">
+  <rect width="340" height="130" fill="#ffffff" rx="12"/>
+  <g transform="translate(20,16)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- Pea pod -->
+    <path d="M24,62 Q90,94 172,56 Q100,44 24,62 Z" fill="#16a34a" stroke="#15803d" stroke-width="2"/>
+    <circle cx="62" cy="63" r="10" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+    <circle cx="88" cy="67" r="10" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+    <circle cx="114" cy="66" r="10" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+    <circle cx="140" cy="61" r="10" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+    <!-- Contrasting flower traits -->
+    <g transform="translate(226,46)">
+      <circle cx="0" cy="-10" r="10" fill="#9333ea"/>
+      <circle cx="-10" cy="2" r="9" fill="#a855f7"/>
+      <circle cx="10" cy="2" r="9" fill="#a855f7"/>
+      <circle cx="0" cy="0" r="5" fill="#fde047"/>
+    </g>
+    <g transform="translate(274,46)">
+      <circle cx="0" cy="-10" r="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+      <circle cx="-10" cy="2" r="9" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+      <circle cx="10" cy="2" r="9" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="5" fill="#fde047"/>
+    </g>
+    <text x="150" y="102" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">Bezelye Bitkisi (Tohum &amp; Çiçek Karakterleri)</text>
+  </g>
+</svg>

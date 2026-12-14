@@ -59,7 +59,7 @@ export default defineConfig(() => {
         },
         workbox: {
           maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
-          globPatterns: ['**/*.{js,css,html,ico,png,svg,jpg,jpeg,webp,woff,woff2}'],
+          globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2}'],
           runtimeCaching: [
             {
               urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
@@ -112,6 +112,24 @@ export default defineConfig(() => {
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
+          // Rule: Never ship uploaded raw PDFs or raster source images (only custom .svg diagrams & PWA icons).
+          const distAistudio = path.resolve(distDir, 'assets/aistudio');
+          if (fs.existsSync(distAistudio)) {
+            fs.rmSync(distAistudio, {recursive: true, force: true});
+          }
+          const blockedExts = new Set(['.pdf', '.jpg', '.jpeg', '.webp']);
+          const stripRawMedia = (dir: string) => {
+            if (!fs.existsSync(dir)) return;
+            for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
+              const full = path.join(dir, entry.name);
+              if (entry.isDirectory()) {
+                stripRawMedia(full);
+              } else if (blockedExts.has(path.extname(entry.name).toLowerCase())) {
+                fs.rmSync(full, {force: true});
+              }
+            }
+          };
+          stripRawMedia(distDir);
         },
       },
     ],

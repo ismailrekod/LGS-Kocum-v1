@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" width="520" height="290">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="520" height="290" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <defs>
+    <marker id="arrTree" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <!-- Root -->
+  <rect x="115" y="16" width="290" height="44" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <text x="260" y="34" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">Oksijen, azot ve su gibi maddelerin</text>
+  <text x="260" y="51" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">doğadaki miktarları değişmez, sabittir.</text>
+
+  <!-- Branches from root -->
+  <polyline points="200,60 200,76 130,76 130,90" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#arrTree)"/>
+  <polyline points="320,60 320,76 390,76 390,90" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#arrTree)"/>
+
+  <rect x="112" y="96" width="36" height="26" rx="6" fill="#ffffff" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="130" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">D</text>
+
+  <rect x="372" y="96" width="36" height="26" rx="6" fill="#ffffff" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="390" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">Y</text>
+
+  <line x1="130" y1="122" x2="130" y2="140" stroke="#0284c7" stroke-width="2" marker-end="url(#arrTree)"/>
+  <line x1="390" y1="122" x2="390" y2="140" stroke="#0284c7" stroke-width="2" marker-end="url(#arrTree)"/>
+
+  <!-- Level 2 boxes -->
+  <rect x="26" y="146" width="208" height="44" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <text x="130" y="164" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">Sera etkisi atmosferin</text>
+  <text x="130" y="181" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">ısınmasına neden olur.</text>
+
+  <rect x="286" y="146" width="208" height="44" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <text x="390" y="164" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">Küresel ısınma iklim</text>
+  <text x="390" y="181" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">değişikliğine neden olabilir.</text>
+
+  <!-- Branches to D/Y -->
+  <polyline points="105,190 105,202 68,202 68,214" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#arrTree)"/>
+  <polyline points="155,190 155,202 192,202 192,214" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#arrTree)"/>
+  <polyline points="365,190 365,202 328,202 328,214" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#arrTree)"/>
+  <polyline points="415,190 415,202 452,202 452,214" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#arrTree)"/>
+
+  <rect x="52" y="218" width="32" height="22" rx="5" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="68" y="234" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">D</text>
+  <rect x="176" y="218" width="32" height="22" rx="5" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="192" y="234" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">Y</text>
+  <rect x="312" y="218" width="32" height="22" rx="5" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="328" y="234" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">D</text>
+  <rect x="436" y="218" width="32" height="22" rx="5" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="452" y="234" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">Y</text>
+
+  <line x1="68" y1="240" x2="68" y2="250" stroke="#0284c7" stroke-width="2" marker-end="url(#arrTree)"/>
+  <line x1="192" y1="240" x2="192" y2="250" stroke="#0284c7" stroke-width="2" marker-end="url(#arrTree)"/>
+  <line x1="328" y1="240" x2="328" y2="250" stroke="#0284c7" stroke-width="2" marker-end="url(#arrTree)"/>
+  <line x1="452" y1="240" x2="452" y2="250" stroke="#0284c7" stroke-width="2" marker-end="url(#arrTree)"/>
+
+  <!-- Exit circles 1, 2, 3, 4 -->
+  <circle cx="68" cy="268" r="14" fill="#ffffff" stroke="#dc2626" stroke-width="2"/><text x="68" y="273" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">1</text>
+  <circle cx="192" cy="268" r="14" fill="#ffffff" stroke="#dc2626" stroke-width="2"/><text x="192" y="273" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">2</text>
+  <circle cx="328" cy="268" r="14" fill="#ffffff" stroke="#dc2626" stroke-width="2"/><text x="328" y="273" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">3</text>
+  <circle cx="452" cy="268" r="14" fill="#ffffff" stroke="#dc2626" stroke-width="2"/><text x="452" y="273" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">4</text>
+
+</svg>

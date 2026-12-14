@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 240" width="740" height="240">
+  <rect width="740" height="240" rx="14" fill="#ffffff"/>
+  <rect x="16" y="28" width="708" height="196" rx="18" fill="#be185d"/>
+  <rect x="38" y="38" width="664" height="176" rx="6" fill="#ffffff"/>
+  <!-- Spiral rings -->
+  <circle cx="90" cy="44" r="6" fill="#334155"/><rect x="86" y="12" width="8" height="34" rx="4" fill="#94a3b8"/><circle cx="182" cy="44" r="6" fill="#334155"/><rect x="178" y="12" width="8" height="34" rx="4" fill="#94a3b8"/><circle cx="274" cy="44" r="6" fill="#334155"/><rect x="270" y="12" width="8" height="34" rx="4" fill="#94a3b8"/><circle cx="366" cy="44" r="6" fill="#334155"/><rect x="362" y="12" width="8" height="34" rx="4" fill="#94a3b8"/><circle cx="458" cy="44" r="6" fill="#334155"/><rect x="454" y="12" width="8" height="34" rx="4" fill="#94a3b8"/><circle cx="550" cy="44" r="6" fill="#334155"/><rect x="546" y="12" width="8" height="34" rx="4" fill="#94a3b8"/><circle cx="642" cy="44" r="6" fill="#334155"/><rect x="638" y="12" width="8" height="34" rx="4" fill="#94a3b8"/>
+
+    <circle cx="121" cy="92" r="24" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+    <circle cx="121" cy="87" r="9" fill="#fed7aa"/>
+    <path d="M107,110 C107,98 135,98 135,110 Z" fill="#dc2626"/>
+    <rect x="85" y="120" width="72" height="20" rx="4" fill="#f1f5f9"/>
+    <text x="121" y="135" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">Emma</text>
+    <line x1="49" y1="146" x2="193" y2="146" stroke="#f59e0b" stroke-dasharray="3,2"/>
+    <text x="121" y="165" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1e293b">She has a good</text>
+    <text x="121" y="182" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1e293b">relationship with</text>
+    <text x="121" y="199" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1e293b">me.</text>
+    <line x1="204" y1="54" x2="204" y2="204" stroke="#f59e0b" stroke-width="1.5"/>
+    <circle cx="287" cy="92" r="24" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+    <circle cx="287" cy="87" r="9" fill="#fed7aa"/>
+    <path d="M273,110 C273,98 301,98 301,110 Z" fill="#0284c7"/>
+    <rect x="251" y="120" width="72" height="20" rx="4" fill="#f1f5f9"/>
+    <text x="287" y="135" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">John</text>
+    <line x1="215" y1="146" x2="359" y2="146" stroke="#f59e0b" stroke-dasharray="3,2"/>
+    <text x="287" y="165" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1e293b">She tells the truth</text>
+    <text x="287" y="182" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1e293b">all the time, so I</text>
+    <text x="287" y="199" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1e293b">trust her.</text>
+    <line x1="370" y1="54" x2="370" y2="204" stroke="#f59e0b" stroke-width="1.5"/>
+    <circle cx="453" cy="92" r="24" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+    <circle cx="453" cy="87" r="9" fill="#fed7aa"/>
+    <path d="M439,110 C439,98 467,98 467,110 Z" fill="#7c3aed"/>
+    <rect x="417" y="120" width="72" height="20" rx="4" fill="#f1f5f9"/>
+    <text x="453" y="135" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">Gina</text>
+    <line x1="381" y1="146" x2="525" y2="146" stroke="#f59e0b" stroke-dasharray="3,2"/>
+    <text x="453" y="165" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1e293b">She supports her</text>
+    <text x="453" y="182" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1e293b">friends when they</text>
+    <text x="453" y="199" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1e293b">need her.</text>
+    <line x1="536" y1="54" x2="536" y2="204" stroke="#f59e0b" stroke-width="1.5"/>
+    <circle cx="619" cy="92" r="24" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+    <circle cx="619" cy="87" r="9" fill="#fed7aa"/>
+    <path d="M605,110 C605,98 633,98 633,110 Z" fill="#059669"/>
+    <rect x="583" y="120" width="72" height="20" rx="4" fill="#f1f5f9"/>
+    <text x="619" y="135" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">Dave</text>
+    <line x1="547" y1="146" x2="691" y2="146" stroke="#f59e0b" stroke-dasharray="3,2"/>
+    <text x="619" y="165" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1e293b">She never shares</text>
+    <text x="619" y="182" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1e293b">my secrets with</text>
+    <text x="619" y="199" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#1e293b">others.</text>
+    </svg>

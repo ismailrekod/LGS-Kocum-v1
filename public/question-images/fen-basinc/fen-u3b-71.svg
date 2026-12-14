@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 315" width="560" height="315">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="560" height="315" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+    <!-- Bottles -->
+    <rect x="135" y="38" width="68" height="108" rx="10" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+    <rect x="157" y="24" width="24" height="14" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+    <rect x="335" y="38" width="68" height="108" rx="10" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+    <rect x="357" y="24" width="24" height="14" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+    <!-- Connecting pipe -->
+    <rect x="203" y="128" width="132" height="10" fill="#9a3412" stroke="#431407" stroke-width="1.2"/>
+    <text x="269" y="122" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">Plastik Boru</text>
+    <!-- Hole A (higher) -->
+    <circle cx="135" cy="95" r="3.5" fill="#dc2626"/>
+    <text x="122" y="92" font-size="12" font-weight="700" fill="#dc2626">A</text>
+    <path d="M 135 95 Q 88 108 62 146" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,2"/>
+    <line x1="62" y1="146" x2="135" y2="146" stroke="#334155" stroke-width="1.2"/>
+    <text x="98" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">X</text>
+    <!-- Hole B (lower) -->
+    <circle cx="403" cy="128" r="3.5" fill="#0284c7"/>
+    <text x="415" y="124" font-size="12" font-weight="700" fill="#0284c7">B</text>
+    <path d="M 403 128 Q 456 132 496 146" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="4,2"/>
+    <line x1="403" y1="146" x2="496" y2="146" stroke="#334155" stroke-width="1.2"/>
+    <text x="450" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#0284c7">Y</text>
+    <text x="280" y="176" text-anchor="middle" font-size="11" fill="#475569">Kırmızı: X uzaklığı · Mavi: Y uzaklığı</text>
+    <g transform="translate(15,192)">
+      <text x="0" y="12" font-size="13" font-weight="700" fill="#0f172a">A)</text>
+      <line x1="25" y1="95" x2="25" y2="15" stroke="#334155" stroke-width="1.6"/>
+      <line x1="25" y1="95" x2="115" y2="95" stroke="#334155" stroke-width="1.6"/>
+      <text x="25" y="10" font-size="9" fill="#475569">Uzaklık</text>
+      <text x="92" y="107" font-size="9" fill="#475569">Zaman</text>
+      <polyline points="25,52 95,95" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+      <polyline points="25,25 95,95" fill="none" stroke="#0284c7" stroke-width="2.2"/>
+    </g><g transform="translate(150,192)">
+      <text x="0" y="12" font-size="13" font-weight="700" fill="#0f172a">B)</text>
+      <line x1="25" y1="95" x2="25" y2="15" stroke="#334155" stroke-width="1.6"/>
+      <line x1="25" y1="95" x2="115" y2="95" stroke="#334155" stroke-width="1.6"/>
+      <text x="25" y="10" font-size="9" fill="#475569">Uzaklık</text>
+      <text x="92" y="107" font-size="9" fill="#475569">Zaman</text>
+      <polyline points="25,25 95,95" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+      <polyline points="25,52 95,95" fill="none" stroke="#0284c7" stroke-width="2.2"/>
+    </g><g transform="translate(285,192)">
+      <text x="0" y="12" font-size="13" font-weight="700" fill="#0f172a">C)</text>
+      <line x1="25" y1="95" x2="25" y2="15" stroke="#334155" stroke-width="1.6"/>
+      <line x1="25" y1="95" x2="115" y2="95" stroke="#334155" stroke-width="1.6"/>
+      <text x="25" y="10" font-size="9" fill="#475569">Uzaklık</text>
+      <text x="92" y="107" font-size="9" fill="#475569">Zaman</text>
+      <polyline points="25,52 72,95" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+      <polyline points="25,25 102,95" fill="none" stroke="#0284c7" stroke-width="2.2"/>
+    </g><g transform="translate(420,192)">
+      <text x="0" y="12" font-size="13" font-weight="700" fill="#0f172a">D)</text>
+      <line x1="25" y1="95" x2="25" y2="15" stroke="#334155" stroke-width="1.6"/>
+      <line x1="25" y1="95" x2="115" y2="95" stroke="#334155" stroke-width="1.6"/>
+      <text x="25" y="10" font-size="9" fill="#475569">Uzaklık</text>
+      <text x="92" y="107" font-size="9" fill="#475569">Zaman</text>
+      <polyline points="25,70 65,70 100,95" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+      <polyline points="25,25 65,70 100,95" fill="none" stroke="#0284c7" stroke-width="2.2"/>
+    </g>
+</svg>

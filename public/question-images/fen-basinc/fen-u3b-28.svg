@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 180" width="420" height="180">
+  <rect width="420" height="180" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- Bottle faces diagram -->
+    <g transform="translate(36, 20)">
+      <rect x="34" y="20" width="16" height="12" fill="#94a3b8" stroke="#334155"/>
+      <path d="M34,32 L20,52 L20,126 L64,126 L64,52 L50,32 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+      <rect x="21" y="82" width="42" height="43" fill="#38bdf8"/>
+      <text x="42" y="14" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">1 (Kapak)</text>
+      <text x="42" y="144" text-anchor="middle" font-size="12" font-weight="800" fill="#dc2626">2 (Taban)</text>
+      <text x="72" y="86" font-size="12" font-weight="800" fill="#dc2626">3 (Yan yüzey)</text>
+    </g>
+    <!-- Sand box -->
+    <g transform="translate(196, 24)">
+      <rect x="10" y="96" width="184" height="44" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+      <path d="M90,26 L76,46 L76,112 L120,112 L120,46 L106,26 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+      <rect x="86" y="14" width="24" height="12" fill="#94a3b8" stroke="#334155"/>
+      <rect x="77" y="72" width="42" height="39" fill="#38bdf8"/>
+      <text x="102" y="158" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">Kum havuzu (5 cm)</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210" width="480" height="210">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="480" height="210" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <rect x="20" y="14" width="210" height="162" rx="8" fill="#fef3c7" stroke="#94a3b8"/>
+  <rect x="36" y="28" width="66" height="114" fill="#fed7aa" stroke="#78350f" stroke-width="1.8"/>
+  <line x1="69" y1="28" x2="69" y2="142" stroke="#78350f"/>
+  <rect x="112" y="138" width="16" height="14" fill="#92400e"/>
+  <line x1="88" y1="144" x2="188" y2="122" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>
+  <line x1="176" y1="100" x2="176" y2="124" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="125" y="196" text-anchor="middle" font-size="12" font-weight="700">Şekil I (Kutu destek ortada)</text>
+
+  <rect x="250" y="14" width="210" height="162" rx="8" fill="#fef3c7" stroke="#94a3b8"/>
+  <rect x="266" y="72" width="70" height="70" fill="#fed7aa" stroke="#78350f" stroke-width="1.8"/>
+  <line x1="301" y1="72" x2="301" y2="142" stroke="#78350f"/>
+  <line x1="312" y1="150" x2="424" y2="120" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>
+  <line x1="414" y1="140" x2="414" y2="112" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="355" y="196" text-anchor="middle" font-size="12" font-weight="700">Şekil II (Yük ortada, destek uçta)</text>
+
+</svg>

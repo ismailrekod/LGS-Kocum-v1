@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 145" width="520" height="145">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="520" height="145" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <circle cx="62" cy="60" r="28" fill="#fde68a" stroke="#b45309" stroke-width="1.8"/>
+  <path d="M35 55 Q45 25 65 28 Q88 26 90 56 Q80 42 62 44 Q46 42 35 55Z" fill="#78350f"/>
+  <circle cx="53" cy="62" r="2.8" fill="#1e293b"/>
+  <circle cx="71" cy="62" r="2.8" fill="#1e293b"/>
+  <path d="M55 73 Q62 79 69 73" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+  <text x="62" y="108" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Ece</text>
+  <rect x="115" y="18" width="385" height="106" rx="12" fill="#f0fdf4" stroke="#22c55e" stroke-width="2"/>
+  <polygon points="115,58 100,64 115,72" fill="#f0fdf4" stroke="#22c55e" stroke-width="2"/>
+  <line x1="115" y1="59" x2="115" y2="71" stroke="#f0fdf4" stroke-width="3"/>
+  <text x="135" y="48" font-size="13.5" fill="#1e293b">Yeşil yapraklı bir bitkiyi karanlık bir ortama</text>
+  <text x="135" y="70" font-size="13.5" fill="#1e293b">koydum solar gibi oldu; ışık alan bir ortama</text>
+  <text x="135" y="92" font-size="13.5" fill="#1e293b">koydum tekrar yeşillenmeye, yeşermeye başladı.</text>
+
+</svg>

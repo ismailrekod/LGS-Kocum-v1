@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 270" width="440" height="270">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="440" height="270" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <circle cx="105" cy="84" r="32" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="105" y1="84" x2="137" y2="84" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="121" y="78" text-anchor="middle" font-size="12" font-weight="700">2r</text>
+  <text x="64" y="106" font-size="13" font-weight="700">K</text>
+  <path d="M68 58 A44 44 0 0 1 105 40" fill="none" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <circle cx="290" cy="84" r="64" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="290" cy="84" r="16" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="290" y1="84" x2="354" y2="84" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="298" y="78" font-size="11" font-weight="700">r</text>
+  <text x="328" y="78" font-size="12" font-weight="700">3r</text>
+  <text x="346" y="34" font-size="13" font-weight="700">L</text>
+  <text x="290" y="62" text-anchor="middle" font-size="12" font-weight="700">M</text>
+
+  <circle cx="290" cy="212" r="32" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="290" y1="212" x2="322" y2="212" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="306" y="206" text-anchor="middle" font-size="12" font-weight="700">2r</text>
+  <text x="328" y="192" font-size="13" font-weight="700">N</text>
+
+  <!-- Open belt K-L -->
+  <line x1="105" y1="52" x2="290" y2="20" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="105" y1="116" x2="290" y2="148" stroke="#0f172a" stroke-width="1.6"/>
+  <!-- Crossed belt M-N -->
+  <line x1="274" y1="84" x2="322" y2="212" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="306" y1="84" x2="258" y2="212" stroke="#0f172a" stroke-width="1.6"/>
+
+  <!-- Direction arrows 1 & 2 under N -->
+  <path d="M290 254 A44 44 0 0 1 262 248" fill="none" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr)"/>
+  <path d="M290 254 A44 44 0 0 0 318 248" fill="none" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr)"/>
+  <text x="250" y="256" font-size="12" font-weight="700">1</text>
+  <text x="326" y="256" font-size="12" font-weight="700">2</text>
+
+</svg>

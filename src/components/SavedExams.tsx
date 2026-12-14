@@ -1,11 +1,12 @@
 import { useMemo, useState } from 'react';
-import { Calculator, FileText, Trash2 } from 'lucide-react';
+import { Calculator, ClipboardList, FileText, Trash2 } from 'lucide-react';
 import type { ExamRecord, SubjectKey } from '../types/lgs';
 
 interface SavedExamsProps {
   exams: ExamRecord[];
   onDeleteExam: (id: number) => void;
   onGoToQuiz: () => void;
+  onGoToReadyExams: () => void;
   onGoToCalculator: () => void;
 }
 
@@ -13,6 +14,7 @@ export function SavedExams({
   exams,
   onDeleteExam,
   onGoToQuiz,
+  onGoToReadyExams,
   onGoToCalculator,
 }: SavedExamsProps) {
   const [hoveredId, setHoveredId] = useState<number | null>(null);
@@ -144,7 +146,7 @@ export function SavedExams({
 
         {sortedExams.length === 0 ? (
           <div className="h-[190px] flex items-center justify-center text-center text-sm text-slate-500 dark:text-slate-400 px-4">
-            Grafik oluşturmak için Deneme Yap veya Puan Hesap modülünden ilk denemeni kaydet.
+            Grafik oluşturmak için Deneme Yap, Hazır Deneme Çöz veya Puan Hesap modülünden ilk denemeni kaydet.
           </div>
         ) : (
           <div className="w-full overflow-x-auto">
@@ -244,7 +246,15 @@ export function SavedExams({
           <h3 className="text-base font-bold text-slate-900 dark:text-slate-100">
             Deneme Sonuç Tablosu
           </h3>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={onGoToReadyExams}
+              className="h-9 px-3.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold inline-flex items-center gap-1.5 whitespace-nowrap"
+            >
+              <ClipboardList className="w-3.5 h-3.5" />
+              Hazır Deneme Çöz
+            </button>
             <button
               type="button"
               onClick={onGoToQuiz}
@@ -267,7 +277,7 @@ export function SavedExams({
         {sortedExams.length === 0 ? (
           <div className="rounded-xl border border-dashed border-slate-300 dark:border-slate-700 p-8 text-center space-y-2">
             <p className="text-sm text-slate-600 dark:text-slate-400 max-w-lg mx-auto">
-              Henüz kayıtlı deneme bulunmuyor. Deneme Yap sekmesinden soru çözdüğünde veya
+              Henüz kayıtlı deneme bulunmuyor. Hazır Deneme Çöz, Deneme Yap veya
               Puan modülünden sonuç eklediğinde tüm netlerin burada listelenir.
             </p>
           </div>

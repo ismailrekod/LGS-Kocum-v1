@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 290" width="500" height="290">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="500" height="290" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- Top row: blocks X, Y, Z with areas -->
+  <rect x="115" y="18" width="42" height="32" fill="#fef08a" stroke="#334155" stroke-width="1.8"/>
+  <text x="136" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">X</text>
+  <text x="136" y="65" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">S</text>
+
+  <rect x="200" y="18" width="76" height="32" fill="#bae6fd" stroke="#334155" stroke-width="1.8"/>
+  <text x="238" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Y</text>
+  <text x="238" y="65" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">2S</text>
+
+  <rect x="320" y="18" width="105" height="32" fill="#d9f99d" stroke="#334155" stroke-width="1.8"/>
+  <text x="372" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Z</text>
+  <text x="372" y="65" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">3S</text>
+
+  <!-- Middle row: Sand box with 3 experiments -->
+  <rect x="55" y="140" width="390" height="45" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+  <text x="65" y="178" font-size="12" font-weight="700" fill="#92400e">Kum</text>
+  <!-- 1: X sinks 1cm -->
+  <rect x="95" y="118" width="42" height="32" fill="#fef08a" stroke="#334155" stroke-width="1.8"/>
+  <text x="116" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">X</text>
+  <text x="145" y="152" font-size="12" font-weight="700" fill="#dc2626">1 cm</text>
+  <!-- 2: Y+X sinks 3cm -->
+  <rect x="202" y="128" width="42" height="32" fill="#fef08a" stroke="#334155" stroke-width="1.8"/>
+  <text x="223" y="148" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">X</text>
+  <rect x="185" y="96" width="76" height="32" fill="#bae6fd" stroke="#334155" stroke-width="1.8"/>
+  <text x="223" y="116" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Y</text>
+  <text x="255" y="155" font-size="12" font-weight="700" fill="#dc2626">3 cm</text>
+  <!-- 3: Z+Y+X sinks 6cm -->
+  <rect x="336" y="142" width="42" height="32" fill="#fef08a" stroke="#334155" stroke-width="1.8"/>
+  <text x="357" y="162" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">X</text>
+  <rect x="319" y="110" width="76" height="32" fill="#bae6fd" stroke="#334155" stroke-width="1.8"/>
+  <text x="357" y="130" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Y</text>
+  <rect x="304" y="78" width="105" height="32" fill="#d9f99d" stroke="#334155" stroke-width="1.8"/>
+  <text x="357" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Z</text>
+  <text x="392" y="162" font-size="12" font-weight="700" fill="#dc2626">6 cm</text>
+
+  <!-- Bottom row: Y and Z alone on sand -->
+  <rect x="95" y="232" width="310" height="42" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+  <text x="105" y="268" font-size="12" font-weight="700" fill="#92400e">Kum</text>
+  <rect x="145" y="210" width="76" height="32" fill="#bae6fd" stroke="#334155" stroke-width="1.8"/>
+  <text x="183" y="230" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Y</text>
+  <text x="230" y="246" font-size="13" font-weight="700" fill="#dc2626">hᵧ</text>
+  <rect x="275" y="210" width="105" height="32" fill="#d9f99d" stroke="#334155" stroke-width="1.8"/>
+  <text x="327" y="230" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Z</text>
+  <text x="388" y="246" font-size="13" font-weight="700" fill="#dc2626">h_z</text>
+
+</svg>

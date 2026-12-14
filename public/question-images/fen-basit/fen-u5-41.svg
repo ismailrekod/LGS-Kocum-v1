@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="420" height="260" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <circle cx="80" cy="115" r="26" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="80" y1="115" x2="106" y2="115" stroke="#0f172a"/><text x="92" y="109" font-size="11" font-weight="700">2r</text>
+  <text x="54" y="152" font-size="13" font-weight="700">K</text>
+  <path d="M46 92 A38 38 0 0 1 76 76" fill="none" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <circle cx="275" cy="85" r="64" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <circle cx="275" cy="85" r="24" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="275" y1="85" x2="339" y2="85" stroke="#0f172a"/>
+  <text x="284" y="78" font-size="11" font-weight="700">r</text><text x="312" y="78" font-size="11" font-weight="700">3r</text>
+  <text x="336" y="34" font-size="13" font-weight="700">M</text><text x="292" y="56" font-size="13" font-weight="700">L</text>
+
+  <circle cx="275" cy="212" r="36" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="275" y1="212" x2="311" y2="212" stroke="#0f172a"/><text x="290" y="206" font-size="11" font-weight="700">3r</text>
+  <text x="316" y="182" font-size="13" font-weight="700">N</text>
+
+  <line x1="80" y1="89" x2="275" y2="61" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="80" y1="141" x2="275" y2="109" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="235" y1="135" x2="311" y2="212" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="315" y1="135" x2="239" y2="212" stroke="#0f172a" stroke-width="1.5"/>
+
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" width="520" height="290">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="520" height="290" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <defs>
+    <marker id="arrRed" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <!-- Level 1 (base) -->
+  <polygon points="45,260 365,260 325,204 85,204" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="205" y="236" text-anchor="middle" font-size="13" font-weight="700" fill="#14532d">Otlar, Bitkiler (Üreticiler)</text>
+
+  <!-- Level 2 -->
+  <polygon points="85,200 325,200 285,144 125,144" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+  <text x="205" y="176" text-anchor="middle" font-size="12.5" font-weight="700" fill="#831843">Çekirge, Fare, Tavşan</text>
+
+  <!-- Level 3 -->
+  <polygon points="125,140 285,140 245,84 165,84" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="205" y="116" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0c4a6e">Tilki, Yılan</text>
+
+  <!-- Level 4 (top) -->
+  <polygon points="165,80 245,80 205,22" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="205" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#78350f">Kartal</text>
+
+  <!-- Arrows & Blue Number Boxes -->
+  <line x1="226" y1="56" x2="395" y2="56" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrRed)"/>
+  <rect x="408" y="40" width="38" height="32" rx="6" fill="#0284c7"/>
+  <text x="427" y="61" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">4</text>
+
+  <line x1="264" y1="112" x2="395" y2="112" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrRed)"/>
+  <rect x="408" y="96" width="38" height="32" rx="6" fill="#0284c7"/>
+  <text x="427" y="117" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">3</text>
+
+  <line x1="305" y1="172" x2="395" y2="172" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrRed)"/>
+  <rect x="408" y="156" width="38" height="32" rx="6" fill="#0284c7"/>
+  <text x="427" y="177" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">2</text>
+
+  <line x1="345" y1="232" x2="395" y2="232" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrRed)"/>
+  <rect x="408" y="216" width="38" height="32" rx="6" fill="#0284c7"/>
+  <text x="427" y="237" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">1</text>
+
+</svg>

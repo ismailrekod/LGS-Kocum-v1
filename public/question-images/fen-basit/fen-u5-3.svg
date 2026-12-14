@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="480" height="220">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrRed" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="480" height="220" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <rect x="18" y="14" width="444" height="192" rx="10" fill="#bae6fd"/>
+  <!-- Mountains & River -->
+  <polygon points="18,206 18,90 120,175 190,206" fill="#22c55e"/>
+  <polygon points="270,206 370,115 462,48 462,206" fill="#16a34a"/>
+  <path d="M160 206 Q230 165 300 206 Z" fill="#0284c7"/>
+  <!-- Poles & Fixed Pulley -->
+  <rect x="46" y="75" width="8" height="65" fill="#475569"/>
+  <rect x="424" y="34" width="8" height="46" fill="#475569"/>
+  <circle cx="428" cy="36" r="14" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+  <circle cx="428" cy="36" r="4" fill="#334155"/>
+  <!-- Cable -->
+  <line x1="50" y1="78" x2="424" y2="24" stroke="#1e293b" stroke-width="2"/>
+  <line x1="50" y1="88" x2="424" y2="48" stroke="#1e293b" stroke-width="2"/>
+  <!-- Cable Car -->
+  <line x1="210" y1="68" x2="210" y2="108" stroke="#334155" stroke-width="2.5"/>
+  <line x1="240" y1="64" x2="240" y2="108" stroke="#334155" stroke-width="2.5"/>
+  <rect x="165" y="108" width="120" height="44" rx="8" fill="#ef4444" stroke="#991b1b" stroke-width="2"/>
+  <rect x="176" y="114" width="98" height="18" rx="4" fill="#e0f2fe"/>
+
+</svg>

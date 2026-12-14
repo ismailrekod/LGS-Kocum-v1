@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 185" width="560" height="185">
+  <rect width="560" height="185" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <g transform="translate(18, 14)">
+      <rect x="10" y="16" width="96" height="136" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
+      <!-- Liquid above piston -->
+      
+      <!-- Sealed piston -->
+      <rect x="11" y="56" width="94" height="7" fill="#475569"/>
+      <!-- Two syringes -->
+      <rect x="34" y="63" width="12" height="85" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+      <rect x="70" y="63" width="12" height="85" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+      <text x="58" y="42" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Boş piston</text>
+      <text x="26" y="105" text-anchor="end" font-size="10.5" font-weight="700" fill="#1e293b">15 cm</text>
+    </g>
+    <g transform="translate(150, 14)">
+      <rect x="10" y="16" width="96" height="136" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
+      <!-- Liquid above piston -->
+      <rect x="12" y="50" width="92" height="24" fill="#7dd3fc"/>
+      <!-- Sealed piston -->
+      <rect x="11" y="68" width="94" height="7" fill="#475569"/>
+      <!-- Two syringes -->
+      <rect x="34" y="75" width="12" height="73" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+      <rect x="70" y="75" width="12" height="73" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+      <text x="58" y="42" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">4 cm su</text>
+      <text x="26" y="111" text-anchor="end" font-size="10.5" font-weight="700" fill="#1e293b">13 cm</text>
+    </g>
+    <g transform="translate(282, 14)">
+      <rect x="10" y="16" width="96" height="136" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
+      <!-- Liquid above piston -->
+      <rect x="12" y="40" width="92" height="46" fill="#7dd3fc"/>
+      <!-- Sealed piston -->
+      <rect x="11" y="80" width="94" height="7" fill="#475569"/>
+      <!-- Two syringes -->
+      <rect x="34" y="87" width="12" height="61" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+      <rect x="70" y="87" width="12" height="61" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+      <text x="58" y="42" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">8 cm su</text>
+      <text x="26" y="117" text-anchor="end" font-size="10.5" font-weight="700" fill="#1e293b">11 cm</text>
+    </g>
+    <g transform="translate(414, 14)">
+      <rect x="10" y="16" width="96" height="136" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
+      <!-- Liquid above piston -->
+      <rect x="12" y="34" width="92" height="46" fill="#fde047"/>
+      <!-- Sealed piston -->
+      <rect x="11" y="74" width="94" height="7" fill="#475569"/>
+      <!-- Two syringes -->
+      <rect x="34" y="81" width="12" height="67" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+      <rect x="70" y="81" width="12" height="67" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+      <text x="58" y="42" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">8 cm yağ</text>
+      <text x="26" y="114" text-anchor="end" font-size="10.5" font-weight="700" fill="#1e293b">12 cm</text>
+    </g>
+  </g>
+</svg>

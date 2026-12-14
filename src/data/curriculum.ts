@@ -83,4 +83,6 @@ export const STORAGE_KEYS = {
   studentName: 'lgs_kocum_student_name_v1',
   studentClientId: 'lgs_kocum_client_id_v1',
   seenQuestions: 'lgs_kocum_seen_questions_v1',
+  readyExamDraft: 'lgs_kocum_ready_exam_draft_v1',
+  readyExamHistory: 'lgs_kocum_ready_exam_history_v1',
 } as const;

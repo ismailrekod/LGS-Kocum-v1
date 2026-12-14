@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="320" height="240" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <ellipse cx="160" cy="40" rx="55" ry="16" fill="#cbd5e1" stroke="#334155" stroke-width="1.8"/>
+  <line x1="120" y1="32" x2="200" y2="48" stroke="#334155" stroke-width="2"/>
+  <line x1="120" y1="48" x2="200" y2="32" stroke="#334155" stroke-width="2"/>
+  <polygon points="105,40 215,40 174,80 146,80" fill="#94a3b8" stroke="#334155" stroke-width="1.8"/>
+  <polygon points="146,80 174,80 174,175 160,192 146,175" fill="#e2e8f0" stroke="#334155" stroke-width="1.8"/>
+<line x1="142" y1="90" x2="178" y2="96" stroke="#334155" stroke-width="3"/><line x1="142" y1="112" x2="178" y2="118" stroke="#334155" stroke-width="3"/><line x1="142" y1="134" x2="178" y2="140" stroke="#334155" stroke-width="3"/><line x1="142" y1="156" x2="178" y2="162" stroke="#334155" stroke-width="3"/>
+  <path d="M182 93 Q190 93 190 104 Q190 115 182 115" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="196" y="109" font-size="13" font-weight="700">4 mm</text>
+  <rect x="85" y="192" width="150" height="32" fill="#94a3b8" stroke="#334155" stroke-width="1.8"/>
+  <text x="160" y="213" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Tahta</text>
+
+</svg>

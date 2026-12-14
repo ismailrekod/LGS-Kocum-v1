@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 240" width="380" height="240">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrRed" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="380" height="240" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <path d="M120 155 Q120 218 190 218 Q260 218 260 155 Z" fill="#fef9c3" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M105 142 Q105 224 190 224 Q275 224 275 142" fill="none" stroke="#64748b" stroke-width="3"/>
+  <!-- Beaters -->
+  <ellipse cx="165" cy="175" rx="16" ry="26" fill="none" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="215" cy="175" rx="16" ry="26" fill="none" stroke="#475569" stroke-width="2"/>
+  <line x1="165" y1="105" x2="165" y2="195" stroke="#475569" stroke-width="2.5"/>
+  <line x1="215" y1="105" x2="215" y2="195" stroke="#475569" stroke-width="2.5"/>
+  <!-- Gears & Handle -->
+  <circle cx="190" cy="86" r="24" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+  <circle cx="190" cy="86" r="14" fill="none" stroke="#334155" stroke-dasharray="4,3" stroke-width="2"/>
+  <rect x="178" y="20" width="24" height="44" rx="8" fill="#1e293b"/>
+  <!-- Crank -->
+  <polyline points="190,86 242,86 242,60 264,60" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="260" y="54" width="16" height="12" rx="4" fill="#ef4444"/>
+
+</svg>

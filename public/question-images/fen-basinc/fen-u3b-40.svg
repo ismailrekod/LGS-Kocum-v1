@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 175" width="460" height="175">
+  <rect width="460" height="175" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <rect x="36" y="126" width="388" height="22" rx="4" fill="#d97706" opacity="0.35" stroke="#92400e"/>
+    <!-- I. hourglass -->
+    <path d="M68,36 Q80,80 68,126 L108,126 Q96,80 108,36 Z" fill="#e0f2fe" stroke="#475569" stroke-width="1.8"/>
+    <path d="M74,64 Q80,95 69,125 L107,125 Q96,95 102,64 Z" fill="#7dd3fc"/>
+    <text x="88" y="24" text-anchor="middle" font-size="11.5" font-weight="700">I. kap</text>
+    <text x="88" y="142" text-anchor="middle" font-size="11" font-weight="700">2S</text>
+    <!-- II. S-curve -->
+    <path d="M168,36 Q180,68 156,92 Q148,108 154,126 L194,126 Q188,108 196,92 Q216,68 208,36 Z" fill="#e0f2fe" stroke="#475569" stroke-width="1.8"/>
+    <path d="M166,64 Q168,78 156,92 Q148,108 155,125 L193,125 Q188,108 196,92 Q208,78 206,64 Z" fill="#7dd3fc"/>
+    <text x="186" y="24" text-anchor="middle" font-size="11.5" font-weight="700">II. kap</text>
+    <text x="174" y="142" text-anchor="middle" font-size="11" font-weight="700">2S</text>
+    <!-- III. tilted -->
+    <polygon points="262,36 302,36 278,126 238,126" fill="#e0f2fe" stroke="#475569" stroke-width="1.8"/>
+    <polygon points="255,64 295,64 277,125 239,125" fill="#7dd3fc"/>
+    <text x="278" y="24" text-anchor="middle" font-size="11.5" font-weight="700">III. kap</text>
+    <text x="258" y="142" text-anchor="middle" font-size="11" font-weight="700">2S</text>
+    <!-- IV. upright -->
+    <rect x="344" y="36" width="40" height="90" fill="#e0f2fe" stroke="#475569" stroke-width="1.8"/>
+    <rect x="345" y="64" width="38" height="61" fill="#7dd3fc"/>
+    <text x="364" y="24" text-anchor="middle" font-size="11.5" font-weight="700">IV. kap</text>
+    <text x="364" y="142" text-anchor="middle" font-size="11" font-weight="700">2S</text>
+    <!-- Level h -->
+    <line x1="60" y1="64" x2="396" y2="64" stroke="#db2777" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <line x1="406" y1="64" x2="406" y2="126" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="414" y="98" font-size="12" font-weight="800">h</text>
+  </g>
+</svg>

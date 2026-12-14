@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 340" width="540" height="340">
+  <rect width="540" height="340" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <rect x="52" y="14" width="440" height="28" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <line x1="280" y1="14" x2="280" y2="42" stroke="#cbd5e1"/>
+    <text x="166" y="33" text-anchor="middle" font-size="12" font-weight="800" fill="#1e293b">Damperin kaldırılması</text>
+    <text x="386" y="33" text-anchor="middle" font-size="12" font-weight="800" fill="#1e293b">Tekerlek sayısının fazla olması</text>
+    <g>
+      <rect x="52" y="42" width="440" height="72" fill="#ffffff" stroke="#cbd5e1"/>
+      <line x1="280" y1="42" x2="280" y2="114" stroke="#cbd5e1"/>
+      <text x="32" y="82" font-size="13" font-weight="800" fill="#1e293b">A)</text>
+      <g transform="translate(148, 50)">
+          <rect x="14" y="6" width="28" height="44" fill="#bae6fd" stroke="#0284c7" stroke-width="1.4"/>
+          <path d="M42,20 Q56,22 58,48 M42,32 Q62,34 68,48 M42,42 Q68,44 76,48" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+        </g><g transform="translate(306, 52)">
+      <rect x="6" y="46" width="136" height="8" fill="#94a3b8"/>
+      <rect x="26" y="24" width="24" height="22" fill="#78350f" stroke="#451a03"/>
+      <rect x="26" y="2" width="24" height="22" fill="#92400e" stroke="#451a03"/>
+      <rect x="96" y="24" width="24" height="22" fill="#78350f" stroke="#451a03"/>
+    </g>
+    </g>
+    <g>
+      <rect x="52" y="114" width="440" height="72" fill="#ffffff" stroke="#cbd5e1"/>
+      <line x1="280" y1="114" x2="280" y2="186" stroke="#cbd5e1"/>
+      <text x="32" y="154" font-size="13" font-weight="800" fill="#1e293b">B)</text>
+      <g transform="translate(152, 120)">
+          <rect x="26" y="4" width="12" height="18" fill="#cbd5e1" stroke="#475569"/>
+          <circle cx="32" cy="36" r="12" fill="#3b82f6" stroke="#1d4ed8"/>
+          <line x1="32" y1="48" x2="32" y2="58" stroke="#0284c7" stroke-width="1.6"/>
+          <line x1="20" y1="36" x2="10" y2="36" stroke="#0284c7" stroke-width="1.6"/>
+          <line x1="44" y1="36" x2="54" y2="36" stroke="#0284c7" stroke-width="1.6"/>
+          <line x1="23" y1="45" x2="15" y2="53" stroke="#0284c7" stroke-width="1.6"/>
+          <line x1="41" y1="45" x2="49" y2="53" stroke="#0284c7" stroke-width="1.6"/>
+        </g><g transform="translate(306, 124)">
+      <rect x="6" y="46" width="136" height="8" fill="#94a3b8"/>
+      <rect x="26" y="24" width="24" height="22" fill="#78350f" stroke="#451a03"/>
+      <rect x="26" y="2" width="24" height="22" fill="#92400e" stroke="#451a03"/>
+      <rect x="86" y="28" width="44" height="18" fill="#78350f" stroke="#451a03"/><rect x="96" y="12" width="24" height="16" fill="#92400e" stroke="#451a03"/>
+    </g>
+    </g>
+    <g>
+      <rect x="52" y="186" width="440" height="72" fill="#ffffff" stroke="#cbd5e1"/>
+      <line x1="280" y1="186" x2="280" y2="258" stroke="#cbd5e1"/>
+      <text x="32" y="226" font-size="13" font-weight="800" fill="#1e293b">C)</text>
+      <g transform="translate(148, 194)">
+          <rect x="14" y="6" width="28" height="44" fill="#bae6fd" stroke="#0284c7" stroke-width="1.4"/>
+          <path d="M42,20 Q56,22 58,48 M42,32 Q62,34 68,48 M42,42 Q68,44 76,48" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+        </g><g transform="translate(306, 196)">
+      <rect x="6" y="46" width="136" height="8" fill="#94a3b8"/>
+      <rect x="26" y="24" width="24" height="22" fill="#78350f" stroke="#451a03"/>
+      <rect x="26" y="2" width="24" height="22" fill="#92400e" stroke="#451a03"/>
+      <rect x="86" y="28" width="44" height="18" fill="#78350f" stroke="#451a03"/><rect x="96" y="12" width="24" height="16" fill="#92400e" stroke="#451a03"/>
+    </g>
+    </g>
+    <g>
+      <rect x="52" y="258" width="440" height="72" fill="#ffffff" stroke="#cbd5e1"/>
+      <line x1="280" y1="258" x2="280" y2="330" stroke="#cbd5e1"/>
+      <text x="32" y="298" font-size="13" font-weight="800" fill="#1e293b">D)</text>
+      <g transform="translate(152, 264)">
+          <rect x="26" y="4" width="12" height="18" fill="#cbd5e1" stroke="#475569"/>
+          <circle cx="32" cy="36" r="12" fill="#3b82f6" stroke="#1d4ed8"/>
+          <line x1="32" y1="48" x2="32" y2="58" stroke="#0284c7" stroke-width="1.6"/>
+          <line x1="20" y1="36" x2="10" y2="36" stroke="#0284c7" stroke-width="1.6"/>
+          <line x1="44" y1="36" x2="54" y2="36" stroke="#0284c7" stroke-width="1.6"/>
+          <line x1="23" y1="45" x2="15" y2="53" stroke="#0284c7" stroke-width="1.6"/>
+          <line x1="41" y1="45" x2="49" y2="53" stroke="#0284c7" stroke-width="1.6"/>
+        </g><g transform="translate(306, 268)">
+      <rect x="6" y="46" width="136" height="8" fill="#94a3b8"/>
+      <rect x="26" y="24" width="24" height="22" fill="#78350f" stroke="#451a03"/>
+      <rect x="26" y="2" width="24" height="22" fill="#92400e" stroke="#451a03"/>
+      <rect x="96" y="24" width="24" height="22" fill="#78350f" stroke="#451a03"/>
+    </g>
+    </g>
+  </g>
+</svg>

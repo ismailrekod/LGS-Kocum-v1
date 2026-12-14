@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 235" width="540" height="235">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="540" height="235" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g transform="translate(15,15)">
+      <rect x="0" y="0" width="248" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <polyline points="55,65 55,155 125,155 125,65" fill="none" stroke="#334155" stroke-width="2"/>
+      <rect x="57" y="85" width="66" height="68" fill="#bae6fd"/>
+      <!-- A and B level lines -->
+      <line x1="48" y1="108" x2="132" y2="108" stroke="#334155" stroke-dasharray="4,3"/>
+      <text x="45" y="112" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">A</text>
+      <line x1="48" y1="136" x2="132" y2="136" stroke="#334155" stroke-dasharray="4,3"/>
+      <text x="45" y="140" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">B</text>
+      <!-- Funnel -->
+      <polygon points="82,115 98,115 93,102 87,102" fill="#fb7185" stroke="#be123c" stroke-width="1.4"/>
+      <path d="M 90 102 L 90 32 Q 90 20 105 20 L 148 20 Q 160 20 160 32 L 160 72" fill="none" stroke="#f59e0b" stroke-width="3.5"/>
+      <text x="125" y="14" text-anchor="middle" font-size="10" fill="#b45309" font-weight="600">Hortum</text>
+      <!-- U-tube -->
+      <path d="M 160 72 L 160 142 Q 160 152 170 152 L 194 152 Q 204 152 204 142 L 204 52" fill="none" stroke="#334155" stroke-width="2"/>
+      <path d="M 162 129 L 162 142 Q 162 150 170 150 L 194 150 Q 202 150 202 142 L 202 95" fill="none" stroke="#ea580c" stroke-width="6"/>
+      <text x="210" y="95" font-size="10" font-weight="700" fill="#dc2626">Yükseklik</text>
+      <text x="90" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Su</text>
+      <text x="124" y="192" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">1. Düzenek</text>
+    </g><g transform="translate(277,15)">
+      <rect x="0" y="0" width="248" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <polyline points="55,65 55,155 125,155 125,65" fill="none" stroke="#334155" stroke-width="2"/>
+      <rect x="57" y="85" width="66" height="68" fill="#fef08a"/>
+      <!-- A and B level lines -->
+      <line x1="48" y1="108" x2="132" y2="108" stroke="#334155" stroke-dasharray="4,3"/>
+      <text x="45" y="112" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">A</text>
+      <line x1="48" y1="136" x2="132" y2="136" stroke="#334155" stroke-dasharray="4,3"/>
+      <text x="45" y="140" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">B</text>
+      <!-- Funnel -->
+      <polygon points="82,115 98,115 93,102 87,102" fill="#fb7185" stroke="#be123c" stroke-width="1.4"/>
+      <path d="M 90 102 L 90 32 Q 90 20 105 20 L 148 20 Q 160 20 160 32 L 160 72" fill="none" stroke="#f59e0b" stroke-width="3.5"/>
+      <text x="125" y="14" text-anchor="middle" font-size="10" fill="#b45309" font-weight="600">Hortum</text>
+      <!-- U-tube -->
+      <path d="M 160 72 L 160 142 Q 160 152 170 152 L 194 152 Q 204 152 204 142 L 204 52" fill="none" stroke="#334155" stroke-width="2"/>
+      <path d="M 162 124 L 162 142 Q 162 150 170 150 L 194 150 Q 202 150 202 142 L 202 100" fill="none" stroke="#ea580c" stroke-width="6"/>
+      <text x="210" y="95" font-size="10" font-weight="700" fill="#dc2626">Yükseklik</text>
+      <text x="90" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Zeytinyağı</text>
+      <text x="124" y="192" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">2. Düzenek</text>
+    </g>
+</svg>

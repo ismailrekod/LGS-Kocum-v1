@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <rect width="480" height="280" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- İlkbahar -->
+    <g transform="translate(18,14)">
+      <rect width="212" height="106" rx="10" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5"/>
+      <rect y="74" width="212" height="32" rx="0" fill="#86efac"/>
+      <circle cx="176" cy="28" r="13" fill="#fde047"/>
+      <rect x="98" y="48" width="14" height="34" rx="3" fill="#78350f"/>
+      <circle cx="105" cy="40" r="24" fill="#4ade80"/>
+      <circle cx="86" cy="48" r="15" fill="#22c55e"/>
+      <circle cx="124" cy="48" r="15" fill="#22c55e"/>
+      <circle cx="96" cy="36" r="3" fill="#f472b6"/>
+      <circle cx="114" cy="42" r="3" fill="#f472b6"/>
+      <circle cx="104" cy="28" r="3" fill="#fb7185"/>
+      <text x="106" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">İlkbahar</text>
+    </g>
+    <!-- Yaz -->
+    <g transform="translate(250,14)">
+      <rect width="212" height="106" rx="10" fill="#fefce8" stroke="#fde68a" stroke-width="1.5"/>
+      <rect y="74" width="212" height="32" fill="#4ade80"/>
+      <circle cx="176" cy="26" r="15" fill="#f59e0b"/>
+      <rect x="98" y="48" width="14" height="34" rx="3" fill="#78350f"/>
+      <circle cx="105" cy="38" r="26" fill="#16a34a"/>
+      <circle cx="84" cy="47" r="16" fill="#15803d"/>
+      <circle cx="126" cy="47" r="16" fill="#15803d"/>
+      <text x="106" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Yaz</text>
+    </g>
+    <!-- Sonbahar -->
+    <g transform="translate(18,148)">
+      <rect width="212" height="106" rx="10" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+      <rect y="74" width="212" height="32" fill="#fdba74"/>
+      <rect x="98" y="48" width="14" height="34" rx="3" fill="#78350f"/>
+      <circle cx="105" cy="38" r="24" fill="#ea580c"/>
+      <circle cx="85" cy="47" r="15" fill="#f97316"/>
+      <circle cx="125" cy="47" r="15" fill="#d97706"/>
+      <ellipse cx="64" cy="88" rx="5" ry="2.5" fill="#c2410c"/>
+      <ellipse cx="144" cy="91" rx="5" ry="2.5" fill="#b45309"/>
+      <text x="106" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Sonbahar</text>
+    </g>
+    <!-- Kış -->
+    <g transform="translate(250,148)">
+      <rect width="212" height="106" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+      <rect y="74" width="212" height="32" fill="#e2e8f0"/>
+      <rect x="100" y="44" width="10" height="38" rx="2" fill="#64748b"/>
+      <path d="M105,54 L84,38 M105,48 L126,34 M105,45 L94,26" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="46" cy="28" r="2.5" fill="#94a3b8"/>
+      <circle cx="72" cy="44" r="2.5" fill="#94a3b8"/>
+      <circle cx="152" cy="30" r="2.5" fill="#94a3b8"/>
+      <circle cx="174" cy="52" r="2.5" fill="#94a3b8"/>
+      <text x="106" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Kış</text>
+    </g>
+  </g>
+</svg>

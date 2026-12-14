@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230" width="300" height="230">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="300" height="230" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <line x1="65" y1="22" x2="215" y2="22" stroke="#0f172a" stroke-width="3"/>
+  <line x1="168" y1="22" x2="168" y2="52" stroke="#0f172a" stroke-width="2"/>
+  <circle cx="168" cy="52" r="14" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="136" cy="96" r="14" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="112" cy="152" r="14" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+  <!-- Ropes -->
+  <line x1="182" y1="52" x2="182" y2="96" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr)"/>
+  <text x="192" y="104" font-size="13" font-weight="700">20 N</text>
+  <line x1="154" y1="52" x2="150" y2="96" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="122" y1="96" x2="122" y2="22" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="136" y1="96" x2="126" y2="152" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="98" y1="152" x2="98" y2="22" stroke="#0f172a" stroke-width="1.8"/>
+  <!-- Load X -->
+  <line x1="112" y1="152" x2="112" y2="184" stroke="#0f172a" stroke-width="2"/>
+  <rect x="94" y="184" width="36" height="30" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="112" y="204" text-anchor="middle" font-size="14" font-weight="700">X</text>
+
+</svg>

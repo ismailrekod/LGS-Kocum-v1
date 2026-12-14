@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 175" width="420" height="175">
+  <rect width="420" height="175" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- Baran -->
+    <g transform="translate(36, 14)">
+      <rect x="20" y="96" width="120" height="42" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+      <rect x="52" y="26" width="52" height="82" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+      <polygon points="52,26 78,12 104,26" fill="#bae6fd" stroke="#0284c7" stroke-width="1.4"/>
+      <text x="114" y="108" font-size="11.5" font-weight="800" fill="#dc2626">2 cm</text>
+      <text x="80" y="154" text-anchor="middle" font-size="12" font-weight="700">Baran'ın deneyi</text>
+    </g>
+    <!-- Burak -->
+    <g transform="translate(226, 14)">
+      <rect x="20" y="96" width="120" height="42" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+      <rect x="52" y="34" width="52" height="82" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+      <polygon points="52,34 78,20 104,34" fill="#bae6fd" stroke="#0284c7" stroke-width="1.4"/>
+      <text x="114" y="114" font-size="11.5" font-weight="800" fill="#dc2626">3 cm</text>
+      <text x="80" y="154" text-anchor="middle" font-size="12" font-weight="700">Burak'ın deneyi</text>
+    </g>
+  </g>
+</svg>

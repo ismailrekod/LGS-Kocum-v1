@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 190" width="740" height="190">
+  <rect width="740" height="190" rx="14" fill="#ffffff"/>
+  <rect x="12" y="12" width="716" height="166" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="10,6"/>
+  <!-- Scene 1: Friends in cafe -->
+  <g transform="translate(24,24)">
+    <rect width="164" height="142" rx="8" fill="#fde68a"/>
+    <rect x="28" y="88" width="108" height="10" rx="3" fill="#92400e"/>
+    <rect x="44" y="98" width="8" height="36" fill="#78350f"/>
+    <rect x="112" y="98" width="8" height="36" fill="#78350f"/>
+    <circle cx="48" cy="54" r="14" fill="#fca5a5"/><rect x="34" y="70" width="28" height="22" rx="6" fill="#ef4444"/>
+    <circle cx="82" cy="50" r="14" fill="#fcd34d"/><rect x="68" y="66" width="28" height="24" rx="6" fill="#3b82f6"/>
+    <circle cx="116" cy="54" r="14" fill="#fdba74"/><rect x="102" y="70" width="28" height="22" rx="6" fill="#10b981"/>
+    <rect x="64" y="76" width="12" height="12" rx="2" fill="#ffffff"/>
+    <rect x="88" y="76" width="12" height="12" rx="2" fill="#ef4444"/>
+  </g>
+  <!-- Scene 2: Camping -->
+  <g transform="translate(200,24)">
+    <rect width="164" height="142" rx="8" fill="#7dd3fc"/>
+    <polygon points="10,110 55,55 100,110" fill="#64748b"/><polygon points="75,110 120,60 160,110" fill="#94a3b8"/>
+    <rect x="0" y="105" width="164" height="37" rx="4" fill="#22c55e"/>
+    <polygon points="72,115 112,68 148,115" fill="#f97316" stroke="#c2410c" stroke-width="2"/>
+    <polygon points="96,115 112,84 128,115" fill="#7c2d12"/>
+    <polygon points="48,125 56,105 64,125" fill="#ef4444"/>
+    <circle cx="30" cy="108" r="9" fill="#fed7aa"/><circle cx="138" cy="108" r="9" fill="#fed7aa"/>
+  </g>
+  <!-- Scene 3: Rock concert -->
+  <g transform="translate(376,24)">
+    <rect width="164" height="142" rx="8" fill="#1e1b4b"/>
+    <polygon points="20,0 50,110 10,110" fill="#6366f1" opacity="0.35"/>
+    <polygon points="144,0 110,110 150,110" fill="#ec4899" opacity="0.35"/>
+    <!-- Band silhouettes -->
+    <circle cx="44" cy="54" r="9" fill="#f43f5e"/><rect x="37" y="64" width="14" height="30" fill="#f43f5e"/>
+    <circle cx="84" cy="48" r="9" fill="#38bdf8"/><rect x="70" y="72" width="28" height="22" rx="6" fill="#eab308"/>
+    <circle cx="122" cy="54" r="9" fill="#a855f7"/><rect x="115" y="64" width="14" height="30" fill="#a855f7"/>
+    <!-- Crowd -->
+    <path d="M0,142 L0,116 Q20,104 40,118 Q60,104 82,118 Q104,104 124,118 Q144,104 164,116 L164,142 Z" fill="#0f172a"/>
+  </g>
+  <!-- Scene 4: Riding a bike -->
+  <g transform="translate(552,24)">
+    <rect width="164" height="142" rx="8" fill="#e0f2fe"/>
+    <rect x="0" y="108" width="164" height="34" rx="4" fill="#86efac"/>
+    <circle cx="48" cy="104" r="22" fill="none" stroke="#334155" stroke-width="3.5"/>
+    <circle cx="116" cy="104" r="22" fill="none" stroke="#334155" stroke-width="3.5"/>
+    <polyline points="48,104 78,76 116,104 82,104 48,104" fill="none" stroke="#ef4444" stroke-width="3.5"/>
+    <line x1="108" y1="68" x2="116" y2="104" stroke="#334155" stroke-width="3"/>
+    <circle cx="80" cy="42" r="12" fill="#fed7aa"/>
+    <rect x="70" y="54" width="20" height="24" rx="5" fill="#16a34a"/>
+  </g>
+</svg>

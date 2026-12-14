@@ -4,6 +4,7 @@ import { AdminDashboard } from './components/AdminDashboard';
 import { CountdownStrip } from './components/CountdownStrip';
 import { OfflineBanner, PWAInstallButton } from './components/PWAInstallButton';
 import { PracticeQuiz, type QuizLaunchRequest } from './components/PracticeQuiz';
+import { ReadyExams } from './components/ReadyExams';
 import { SavedExams } from './components/SavedExams';
 import { ScoreCalculator } from './components/ScoreCalculator';
 import { StudyTimer } from './components/StudyTimer';
@@ -16,6 +17,7 @@ const NAV_ITEMS: Array<{ id: TabId; label: string }> = [
   { id: 'sayac', label: 'Sayaç' },
   { id: 'deneme-yap', label: 'Deneme Yap' },
   { id: 'deneme', label: 'Denemeler' },
+  { id: 'hazir-deneme', label: 'Hazır Deneme Çöz' },
   { id: 'konular', label: 'Konular' },
 ];
 
@@ -55,6 +57,7 @@ export default function App() {
     readInitialTopicProgress
   );
   const [quizLaunch, setQuizLaunch] = useState<QuizLaunchRequest | null>(null);
+  const [readyExamFocused, setReadyExamFocused] = useState(false);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
 
   const toastTimerRef = useRef<number | null>(null);
@@ -165,7 +168,7 @@ export default function App() {
 
           <nav
             aria-label="Ana menü"
-            className="hidden md:flex items-center gap-6 overflow-x-auto"
+            className="hidden md:flex items-center gap-4 lg:gap-6 overflow-x-auto"
           >
             {NAV_ITEMS.map((item) => {
               const active = activeTab === item.id;
@@ -239,7 +242,9 @@ export default function App() {
       </header>
 
       <main className="max-w-6xl mx-auto px-4 sm:px-6 py-5 sm:py-6 space-y-6">
-        {activeTab !== 'yonetim' && <CountdownStrip />}
+        {activeTab !== 'yonetim' && !(activeTab === 'hazir-deneme' && readyExamFocused) && (
+          <CountdownStrip />
+        )}
 
         <section className={activeTab === 'puan' ? 'block' : 'hidden'}>
           <ScoreCalculator
@@ -268,7 +273,20 @@ export default function App() {
             exams={exams}
             onDeleteExam={handleDeleteExam}
             onGoToQuiz={() => setActiveTab('deneme-yap')}
+            onGoToReadyExams={() => setActiveTab('hazir-deneme')}
             onGoToCalculator={() => setActiveTab('puan')}
+          />
+        </section>
+
+        <section className={activeTab === 'hazir-deneme' ? 'block' : 'hidden'}>
+          <ReadyExams
+            isTabActive={activeTab === 'hazir-deneme'}
+            onSaveExam={handleSaveExam}
+            onFlagTopicReview={handleFlagTopicReview}
+            onGoToExams={() => setActiveTab('deneme')}
+            onGoToRandomExam={() => setActiveTab('deneme-yap')}
+            onFocusModeChange={setReadyExamFocused}
+            onNotify={notify}
           />
         </section>
 

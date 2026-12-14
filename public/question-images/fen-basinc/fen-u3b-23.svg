@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190">
+  <rect width="460" height="190" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- Carpet -->
+    <ellipse cx="230" cy="154" rx="195" ry="22" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="392" y="158" font-size="11.5" font-weight="700" fill="#334155">Halı</text>
+    <!-- Jar lids under sofa legs -->
+    <ellipse cx="116" cy="148" rx="18" ry="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.4"/>
+    <ellipse cx="344" cy="148" rx="18" ry="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.4"/>
+    <text x="176" y="178" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">Kavanoz kapağı</text>
+    <line x1="142" y1="168" x2="122" y2="152" stroke="#475569" stroke-width="1.2"/>
+    <!-- Sofa legs -->
+    <rect x="110" y="122" width="12" height="25" fill="#78350f"/>
+    <rect x="338" y="122" width="12" height="25" fill="#78350f"/>
+    <!-- Sofa body -->
+    <rect x="86" y="54" width="288" height="68" rx="14" fill="#38bdf8" stroke="#0284c7" stroke-width="1.8"/>
+    <rect x="108" y="88" width="122" height="26" rx="6" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.3"/>
+    <rect x="230" y="88" width="122" height="26" rx="6" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.3"/>
+    <rect x="78" y="76" width="28" height="46" rx="8" fill="#0ea5e9" stroke="#0369a1" stroke-width="1.5"/>
+    <rect x="354" y="76" width="28" height="46" rx="8" fill="#0ea5e9" stroke="#0369a1" stroke-width="1.5"/>
+  </g>
+</svg>

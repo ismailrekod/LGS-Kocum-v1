@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" width="520" height="280">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="520" height="280" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- Ali'nin Modeli -->
+  <g transform="translate(20,10)">
+    <polygon points="30,235 65,205 185,205 150,235" fill="#86efac" stroke="#16a34a" stroke-width="1.5"/>
+    <!-- Bottom U upright (legs) -->
+    <polygon points="65,220 82,220 82,188 128,188 128,220 145,220 145,170 65,170" fill="#fdba74" stroke="#c2410c" stroke-width="1.6"/>
+    <!-- Middle 2 U inverted (arms) -->
+    <polygon points="45,170 62,170 62,148 105,148 105,132 45,132" fill="#fdba74" stroke="#c2410c" stroke-width="1.6"/>
+    <polygon points="105,148 148,148 148,170 165,170 165,132 105,132" fill="#fdba74" stroke="#c2410c" stroke-width="1.6"/>
+    <!-- Head U opening UP -->
+    <polygon points="75,70 92,70 92,114 118,114 118,70 135,70 135,132 75,132" fill="#fdba74" stroke="#c2410c" stroke-width="1.6"/>
+    <circle cx="84" cy="92" r="4" fill="#0f172a"/>
+    <circle cx="126" cy="92" r="4" fill="#0f172a"/>
+    <!-- Labels A1, A2, A3 -->
+    <text x="170" y="232" font-size="13" font-weight="700" fill="#0f172a">A₁</text>
+    <text x="20" y="185" font-size="13" font-weight="700" fill="#0f172a">A₂</text>
+    <text x="172" y="138" font-size="13" font-weight="700" fill="#0f172a">A₃</text>
+    <line x1="145" y1="220" x2="167" y2="226" stroke="#334155" stroke-width="1.2"/>
+    <line x1="65" y1="170" x2="36" y2="178" stroke="#334155" stroke-width="1.2"/>
+    <line x1="135" y1="132" x2="169" y2="132" stroke="#334155" stroke-width="1.2"/>
+    <text x="105" y="258" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Ali'nin Modeli</text>
+  </g>
+
+  <!-- Yiğit'in Modeli -->
+  <g transform="translate(275,10)">
+    <polygon points="30,235 65,205 185,205 150,235" fill="#86efac" stroke="#16a34a" stroke-width="1.5"/>
+    <!-- Bottom U upright (legs) -->
+    <polygon points="65,220 82,220 82,188 128,188 128,220 145,220 145,170 65,170" fill="#fdba74" stroke="#c2410c" stroke-width="1.6"/>
+    <!-- Middle 2 U -->
+    <polygon points="45,170 62,170 62,148 105,148 105,132 45,132" fill="#fdba74" stroke="#c2410c" stroke-width="1.6"/>
+    <polygon points="105,148 148,148 148,170 165,170 165,132 105,132" fill="#fdba74" stroke="#c2410c" stroke-width="1.6"/>
+    <!-- Head U opening DOWN -->
+    <polygon points="75,70 135,70 135,132 118,132 118,88 92,88 92,132 75,132" fill="#fdba74" stroke="#c2410c" stroke-width="1.6"/>
+    <circle cx="84" cy="80" r="4" fill="#0f172a"/>
+    <circle cx="126" cy="80" r="4" fill="#0f172a"/>
+    <text x="170" y="232" font-size="13" font-weight="700" fill="#0f172a">A₁</text>
+    <text x="20" y="185" font-size="13" font-weight="700" fill="#0f172a">A₂</text>
+    <text x="172" y="138" font-size="13" font-weight="700" fill="#0f172a">A₃</text>
+    <line x1="145" y1="220" x2="167" y2="226" stroke="#334155" stroke-width="1.2"/>
+    <line x1="65" y1="170" x2="36" y2="178" stroke="#334155" stroke-width="1.2"/>
+    <line x1="118" y1="132" x2="169" y2="132" stroke="#334155" stroke-width="1.2"/>
+    <text x="105" y="258" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Yiğit'in Modeli</text>
+  </g>
+
+</svg>

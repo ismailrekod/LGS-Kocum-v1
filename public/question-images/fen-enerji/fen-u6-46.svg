@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 260" width="500" height="260">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="500" height="260" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- A: Kâğıt -->
+  <text x="30" y="34" font-size="14" font-weight="700" fill="#0f172a">A)</text>
+  <rect x="65" y="24" width="130" height="12" rx="4" fill="#15803d"/>
+  <rect x="72" y="36" width="116" height="76" rx="6" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+  <circle cx="80" cy="108" r="7" fill="#1e293b"/>
+  <text x="130" y="79" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Kâğıt</text>
+
+  <!-- B: Organik Atık -->
+  <text x="270" y="34" font-size="14" font-weight="700" fill="#0f172a">B)</text>
+  <rect x="305" y="24" width="130" height="12" rx="4" fill="#15803d"/>
+  <rect x="312" y="36" width="116" height="76" rx="6" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+  <circle cx="320" cy="108" r="7" fill="#1e293b"/>
+  <text x="370" y="70" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">Organik</text>
+  <text x="370" y="90" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">Atık</text>
+
+  <!-- C: Plastik -->
+  <text x="30" y="154" font-size="14" font-weight="700" fill="#0f172a">C)</text>
+  <rect x="65" y="144" width="130" height="12" rx="4" fill="#15803d"/>
+  <rect x="72" y="156" width="116" height="76" rx="6" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+  <circle cx="80" cy="228" r="7" fill="#1e293b"/>
+  <text x="130" y="199" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Plastik</text>
+
+  <!-- D: Metal -->
+  <text x="270" y="154" font-size="14" font-weight="700" fill="#0f172a">D)</text>
+  <rect x="305" y="144" width="130" height="12" rx="4" fill="#15803d"/>
+  <rect x="312" y="156" width="116" height="76" rx="6" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+  <circle cx="320" cy="228" r="7" fill="#1e293b"/>
+  <text x="370" y="199" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Metal</text>
+
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 215" width="360" height="215">
+  <rect width="360" height="215" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- Support frame -->
+    <rect x="44" y="180" width="272" height="12" rx="3" fill="#78350f"/>
+    <rect x="66" y="24" width="12" height="156" fill="#78350f"/>
+    <rect x="66" y="24" width="144" height="12" fill="#78350f"/>
+    <!-- Top hook -->
+    <line x1="180" y1="36" x2="180" y2="54" stroke="#334155" stroke-width="3"/>
+    <!-- Evacuated Metal Hemispheres -->
+    <path d="M140,94 A40,40 0 0,1 220,94 Z" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+    <path d="M140,96 A40,40 0 0,0 220,96 Z" fill="#64748b" stroke="#334155" stroke-width="2"/>
+    <line x1="136" y1="95" x2="224" y2="95" stroke="#0f172a" stroke-width="2.5"/>
+    <!-- External atm arrows -->
+    <line x1="180" y1="42" x2="180" y2="52" stroke="#0284c7" stroke-width="2"/>
+    <line x1="114" y1="95" x2="134" y2="95" stroke="#0284c7" stroke-width="2"/><polygon points="138,95 131,91 131,99" fill="#0284c7"/>
+    <line x1="246" y1="95" x2="226" y2="95" stroke="#0284c7" stroke-width="2"/><polygon points="222,95 229,91 229,99" fill="#0284c7"/>
+    <!-- Hanging tray & weights -->
+    <line x1="180" y1="136" x2="180" y2="156" stroke="#334155" stroke-width="2.5"/>
+    <rect x="144" y="156" width="72" height="8" rx="2" fill="#475569"/>
+    <rect x="154" y="140" width="14" height="16" fill="#cbd5e1" stroke="#334155"/>
+    <rect x="173" y="138" width="14" height="18" fill="#cbd5e1" stroke="#334155"/>
+    <rect x="192" y="140" width="14" height="16" fill="#cbd5e1" stroke="#334155"/>
+    <text x="242" y="72" font-size="11.5" font-weight="700" fill="#1e293b">1500 m rakım</text>
+    <text x="242" y="88" font-size="11" fill="#475569">Hava boşaltılmış</text>
+    <text x="242" y="102" font-size="11" fill="#475569">metal yarım küreler</text>
+  </g>
+</svg>

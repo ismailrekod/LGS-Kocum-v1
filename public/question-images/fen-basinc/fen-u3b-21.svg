@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 265" width="580" height="265">
+  <rect width="580" height="265" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- Stage 1 -->
+    <g transform="translate(24, 14)">
+      <rect x="18" y="26" width="54" height="72" rx="10" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.6"/>
+      <rect x="37" y="16" width="16" height="10" fill="#38bdf8" stroke="#0284c7"/>
+      <text x="45" y="114" text-anchor="middle" font-size="10.5" font-weight="700">1) Ağzı açık</text>
+    </g>
+    <text x="128" y="64" font-size="16" font-weight="800" fill="#475569">→</text>
+    <!-- Stage 2 -->
+    <g transform="translate(154, 14)">
+      <rect x="18" y="26" width="54" height="72" rx="10" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.6"/>
+      <rect x="37" y="16" width="16" height="10" fill="#38bdf8" stroke="#0284c7"/>
+      <ellipse cx="45" cy="70" rx="5" ry="9" fill="#f97316"/>
+      <text x="45" y="114" text-anchor="middle" font-size="10.5" font-weight="700">2) Kibrit yanıyor</text>
+    </g>
+    <text x="266" y="64" font-size="16" font-weight="800" fill="#475569">→</text>
+    <!-- Stage 3 crumpled -->
+    <g transform="translate(292, 14)">
+      <polygon points="18,26 72,26 56,62 72,98 18,98 34,62" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.6"/>
+      <rect x="34" y="14" width="22" height="8" rx="3" fill="#fed7aa" stroke="#ea580c"/>
+      <text x="45" y="114" text-anchor="middle" font-size="10.5" font-weight="700">3) El kapalı (büzüldü)</text>
+    </g>
+    <text x="406" y="64" font-size="16" font-weight="800" fill="#475569">→</text>
+    <!-- Stage 4 -->
+    <g transform="translate(432, 14)">
+      <rect x="18" y="26" width="54" height="72" rx="10" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.6"/>
+      <rect x="37" y="16" width="16" height="10" fill="#38bdf8" stroke="#0284c7"/>
+      <text x="45" y="114" text-anchor="middle" font-size="10.5" font-weight="700">4) El çekildi</text>
+    </g>
+    <!-- Option graphs -->
+    <g transform="translate(22, 148)">
+      <text x="2" y="14" font-size="12.5" font-weight="800" fill="#1e293b">A)</text>
+      <line x1="22" y1="16" x2="22" y2="82" stroke="#475569" stroke-width="1.5"/>
+      <line x1="22" y1="82" x2="116" y2="82" stroke="#475569" stroke-width="1.5"/>
+      <polyline points="22,46 44,46 66,64 88,46 110,46" fill="none" stroke="#ef4444" stroke-width="2.2"/>
+      <text x="22" y="95" text-anchor="middle" font-size="9">1</text>
+      <text x="44" y="95" text-anchor="middle" font-size="9">2</text>
+      <text x="66" y="95" text-anchor="middle" font-size="9">3</text>
+      <text x="88" y="95" text-anchor="middle" font-size="9">4</text>
+    </g>
+    <g transform="translate(160, 148)">
+      <text x="2" y="14" font-size="12.5" font-weight="800" fill="#1e293b">B)</text>
+      <line x1="22" y1="16" x2="22" y2="82" stroke="#475569" stroke-width="1.5"/>
+      <line x1="22" y1="82" x2="116" y2="82" stroke="#475569" stroke-width="1.5"/>
+      <polyline points="22,46 44,46 66,46 88,46 110,46" fill="none" stroke="#ef4444" stroke-width="2.2"/>
+      <text x="22" y="95" text-anchor="middle" font-size="9">1</text>
+      <text x="44" y="95" text-anchor="middle" font-size="9">2</text>
+      <text x="66" y="95" text-anchor="middle" font-size="9">3</text>
+      <text x="88" y="95" text-anchor="middle" font-size="9">4</text>
+    </g>
+    <g transform="translate(298, 148)">
+      <text x="2" y="14" font-size="12.5" font-weight="800" fill="#1e293b">C)</text>
+      <line x1="22" y1="16" x2="22" y2="82" stroke="#475569" stroke-width="1.5"/>
+      <line x1="22" y1="82" x2="116" y2="82" stroke="#475569" stroke-width="1.5"/>
+      <polyline points="22,46 44,46 66,46 88,28 110,46" fill="none" stroke="#ef4444" stroke-width="2.2"/>
+      <text x="22" y="95" text-anchor="middle" font-size="9">1</text>
+      <text x="44" y="95" text-anchor="middle" font-size="9">2</text>
+      <text x="66" y="95" text-anchor="middle" font-size="9">3</text>
+      <text x="88" y="95" text-anchor="middle" font-size="9">4</text>
+    </g>
+    <g transform="translate(436, 148)">
+      <text x="2" y="14" font-size="12.5" font-weight="800" fill="#1e293b">D)</text>
+      <line x1="22" y1="16" x2="22" y2="82" stroke="#475569" stroke-width="1.5"/>
+      <line x1="22" y1="82" x2="116" y2="82" stroke="#475569" stroke-width="1.5"/>
+      <polyline points="22,46 44,46 66,46 88,64 110,46" fill="none" stroke="#ef4444" stroke-width="2.2"/>
+      <text x="22" y="95" text-anchor="middle" font-size="9">1</text>
+      <text x="44" y="95" text-anchor="middle" font-size="9">2</text>
+      <text x="66" y="95" text-anchor="middle" font-size="9">3</text>
+      <text x="88" y="95" text-anchor="middle" font-size="9">4</text>
+    </g>
+  </g>
+</svg>

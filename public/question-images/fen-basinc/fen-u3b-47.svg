@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="360" height="260" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- Ground hatching -->
+  <line x1="75" y1="225" x2="285" y2="225" stroke="#475569" stroke-width="2"/>
+  <!-- Tank -->
+  <rect x="95" y="85" width="170" height="140" fill="#f8fafc" stroke="#334155" stroke-width="2.2"/>
+  <ellipse cx="180" cy="85" rx="85" ry="12" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <!-- Divider -->
+  <line x1="180" y1="125" x2="180" y2="225" stroke="#dc2626" stroke-width="3"/>
+  <!-- Tap X -->
+  <rect x="115" y="42" width="22" height="8" rx="2" fill="#64748b"/>
+  <rect x="123" y="32" width="6" height="12" fill="#64748b"/>
+  <rect x="116" y="30" width="20" height="4" rx="2" fill="#475569"/>
+  <path d="M 137 46 L 146 46 L 146 58" fill="none" stroke="#64748b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 146 60 Q 142 68 146 72 Q 150 68 146 60 Z" fill="#38bdf8"/>
+  <text x="95" y="42" font-size="16" font-weight="700" fill="#0f172a">X</text>
+  <!-- Labels K, L, M, N -->
+  <text x="135" y="150" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">K</text>
+  <text x="225" y="150" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">L</text>
+  <circle cx="135" cy="216" r="4" fill="#1d4ed8"/>
+  <text x="135" y="205" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">M</text>
+  <circle cx="225" cy="216" r="4" fill="#1d4ed8"/>
+  <text x="225" y="205" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">N</text>
+
+</svg>

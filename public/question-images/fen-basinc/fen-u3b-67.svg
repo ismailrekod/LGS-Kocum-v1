@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 290" width="540" height="290">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="540" height="290" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- Graph 1: Yoğunluk vs Sıcaklık -->
+  <line x1="55" y1="110" x2="55" y2="25" stroke="#334155" stroke-width="1.8"/>
+  <line x1="55" y1="110" x2="195" y2="110" stroke="#334155" stroke-width="1.8"/>
+  <text x="55" y="18" font-size="11" font-weight="700" fill="#0f172a">Yoğunluk (g/cm³)</text>
+  <text x="200" y="114" font-size="10" font-weight="600" fill="#475569">Sıcaklık (°C)</text>
+  <path d="M 55 62 Q 115 26 175 62" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="115" y1="44" x2="115" y2="110" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  <line x1="175" y1="62" x2="175" y2="110" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  <line x1="55" y1="44" x2="115" y2="44" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  <text x="48" y="48" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a">1</text>
+  <text x="55" y="124" text-anchor="middle" font-size="10" fill="#334155">0</text>
+  <text x="115" y="124" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">+4</text>
+  <text x="175" y="124" text-anchor="middle" font-size="10" fill="#334155">+8</text>
+
+  <!-- Graph 2: Hacim vs Sıcaklık -->
+  <line x1="305" y1="110" x2="305" y2="25" stroke="#334155" stroke-width="1.8"/>
+  <line x1="305" y1="110" x2="445" y2="110" stroke="#334155" stroke-width="1.8"/>
+  <text x="305" y="18" font-size="11" font-weight="700" fill="#0f172a">Hacim (cm³)</text>
+  <text x="450" y="114" font-size="10" font-weight="600" fill="#475569">Sıcaklık (°C)</text>
+  <path d="M 305 46 Q 365 82 425 46" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="365" y1="64" x2="365" y2="110" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  <line x1="425" y1="46" x2="425" y2="110" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  <text x="305" y="124" text-anchor="middle" font-size="10" fill="#334155">0</text>
+  <text x="365" y="124" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">+4</text>
+  <text x="425" y="124" text-anchor="middle" font-size="10" fill="#334155">+8</text>
+
+  <!-- 4 tanks -->
+  <g transform="translate(30,155)">
+    <rect x="0" y="25" width="80" height="75" fill="#bae6fd" stroke="#334155" stroke-width="1.8"/>
+    <text x="40" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">0 °C</text>
+    <circle cx="40" cy="60" r="0" fill="none"/>
+    <circle cx="40" cy="96" r="3" fill="#dc2626"/>
+    <text x="90" y="62" font-size="12" font-weight="700" fill="#dc2626">2h</text>
+    <text x="40" y="120" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">I</text>
+  </g>
+  <g transform="translate(155,155)">
+    <rect x="0" y="25" width="80" height="75" fill="#bae6fd" stroke="#334155" stroke-width="1.8"/>
+    <text x="40" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">+4 °C</text>
+    <circle cx="40" cy="96" r="3" fill="#dc2626"/>
+    <text x="90" y="62" font-size="12" font-weight="700" fill="#dc2626">2h</text>
+    <text x="40" y="120" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">II</text>
+  </g>
+  <g transform="translate(280,155)">
+    <rect x="0" y="0" width="80" height="100" fill="#bae6fd" stroke="#334155" stroke-width="1.8"/>
+    <text x="40" y="55" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">+4 °C</text>
+    <circle cx="40" cy="96" r="3" fill="#dc2626"/>
+    <text x="90" y="52" font-size="12" font-weight="700" fill="#dc2626">4h</text>
+    <text x="40" y="120" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">III</text>
+  </g>
+  <g transform="translate(405,155)">
+    <rect x="0" y="25" width="80" height="75" fill="#bae6fd" stroke="#334155" stroke-width="1.8"/>
+    <text x="40" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">+8 °C</text>
+    <circle cx="40" cy="96" r="3" fill="#dc2626"/>
+    <text x="90" y="62" font-size="12" font-weight="700" fill="#dc2626">2h</text>
+    <text x="40" y="120" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">IV</text>
+  </g>
+
+</svg>

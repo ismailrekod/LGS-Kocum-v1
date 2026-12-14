@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" width="520" height="190">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="520" height="190" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- Dotted water surface -->
+  <line x1="20" y1="125" x2="500" y2="125" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <!-- 1: Empty -->
+  <path d="M 35 112 Q 95 112 155 112 L 155 128 Q 95 128 35 128 Z" fill="#f9a8d4" stroke="#be185d" stroke-width="1.8"/>
+  <text x="95" y="45" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Boş Deniz Yatağı</text>
+  <text x="95" y="158" text-anchor="middle" font-size="12" fill="#475569">Batma yok</text>
+
+  <!-- 2: Lying -->
+  <path d="M 195 108 Q 260 128 325 108 L 325 124 Q 260 144 195 124 Z" fill="#f9a8d4" stroke="#be185d" stroke-width="1.8"/>
+  <circle cx="222" cy="100" r="9" fill="#334155"/>
+  <rect x="234" y="96" width="65" height="14" rx="6" fill="#334155"/>
+  <text x="260" y="45" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Yatarken</text>
+  <text x="260" y="158" text-anchor="middle" font-size="12" fill="#475569">Az batma</text>
+
+  <!-- 3: Standing -->
+  <path d="M 365 98 Q 425 148 485 98 L 485 114 Q 425 164 365 114 Z" fill="#f9a8d4" stroke="#be185d" stroke-width="1.8"/>
+  <circle cx="425" cy="48" r="9" fill="#334155"/>
+  <line x1="425" y1="57" x2="425" y2="95" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+  <line x1="425" y1="68" x2="405" y2="45" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <line x1="425" y1="68" x2="445" y2="45" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <line x1="425" y1="95" x2="418" y2="122" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <line x1="425" y1="95" x2="432" y2="122" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <text x="425" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Ayaktayken</text>
+  <text x="425" y="158" text-anchor="middle" font-size="12" fill="#475569">Fazla batma</text>
+
+</svg>

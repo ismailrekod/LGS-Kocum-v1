@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" width="520" height="270">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="520" height="270" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <defs>
+    <marker id="arrCycle" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0369a1"/>
+    </marker>
+  </defs>
+  <ellipse cx="260" cy="140" rx="220" ry="112" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="260" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#0c4a6e">SU DÖNGÜSÜ</text>
+  <!-- Mountain & Land & Sea -->
+  <polygon points="220,192 295,88 370,192" fill="#94a3b8"/>
+  <polygon points="274,118 295,88 316,118" fill="#ffffff"/>
+  <rect x="55" y="182" width="190" height="44" rx="8" fill="#0284c7"/>
+  <rect x="235" y="182" width="220" height="44" rx="8" fill="#16a34a"/>
+  <text x="150" y="208" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Deniz ve Göller</text>
+  <text x="355" y="208" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Yeraltı Suyu / Yüzey Akıntısı</text>
+
+  <!-- Sun & Clouds -->
+  <circle cx="95" cy="75" r="20" fill="#fde047" stroke="#eab308" stroke-width="1.8"/>
+  <g fill="#ffffff" stroke="#64748b" stroke-width="1.4">
+    <circle cx="195" cy="74" r="16"/><circle cx="218" cy="68" r="20"/><circle cx="242" cy="74" r="16"/>
+    <circle cx="348" cy="76" r="16"/><circle cx="372" cy="70" r="19"/><circle cx="394" cy="76" r="15"/>
+  </g>
+  <text x="218" y="72" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Yoğunlaşma</text>
+
+  <!-- Arrows -->
+  <line x1="150" y1="176" x2="150" y2="112" stroke="#0369a1" stroke-width="2.5" marker-end="url(#arrCycle)"/>
+  <text x="144" y="146" text-anchor="end" font-size="11" font-weight="700" fill="#0369a1">Buharlaşma</text>
+
+  <line x1="258" y1="68" x2="325" y2="70" stroke="#0369a1" stroke-width="2.2" marker-end="url(#arrCycle)"/>
+
+  <!-- Rain -->
+  <g stroke="#0284c7" stroke-width="2">
+    <line x1="358" y1="98" x2="353" y2="116"/><line x1="376" y1="98" x2="371" y2="116"/><line x1="392" y1="98" x2="387" y2="116"/>
+  </g>
+  <text x="415" y="114" font-size="11.5" font-weight="700" fill="#0369a1">Yağış</text>
+  <line x1="255" y1="204" x2="215" y2="204" stroke="#facc15" stroke-width="2.2" marker-end="url(#arrCycle)"/>
+
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 225" width="540" height="225">
+  <rect width="540" height="225" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <g transform="translate(18, 14)">
+      <!-- Dish -->
+      <rect x="24" y="120" width="136" height="58" rx="4" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/>
+      <rect x="26" y="142" width="132" height="34" fill="#bae6fd"/>
+      <!-- Inverted bottle -->
+      <rect x="64" y="22" width="56" height="114" rx="10" fill="#ffffff" fill-opacity="0.7" stroke="#334155" stroke-width="1.8"/>
+      <rect x="82" y="136" width="20" height="22" fill="#ffffff" fill-opacity="0.7" stroke="#334155" stroke-width="1.6"/>
+      <rect x="66" y="126" width="52" height="10" fill="#bae6fd"/>
+      <!-- Hose going inside -->
+      <path d="M92,152 Q92,172 132,162 L182,42" fill="none" stroke="#64748b" stroke-width="4"/>
+      <text x="192" y="160" font-size="11.5" font-weight="700" fill="#1e293b">30 cm</text>
+      <line x1="184" y1="142" x2="184" y2="176" stroke="#334155" stroke-width="1.4"/>
+      <text x="92" y="12" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0369a1">Hava azaltılıyor</text>
+      <text x="92" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">1. Kap</text>
+    </g>
+    <g transform="translate(280, 14)">
+      <!-- Dish -->
+      <rect x="24" y="120" width="136" height="58" rx="4" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/>
+      <rect x="26" y="142" width="132" height="34" fill="#bae6fd"/>
+      <!-- Inverted bottle -->
+      <rect x="64" y="22" width="56" height="114" rx="10" fill="#ffffff" fill-opacity="0.7" stroke="#334155" stroke-width="1.8"/>
+      <rect x="82" y="136" width="20" height="22" fill="#ffffff" fill-opacity="0.7" stroke="#334155" stroke-width="1.6"/>
+      <rect x="66" y="126" width="52" height="10" fill="#bae6fd"/>
+      <!-- Hose going inside -->
+      <path d="M92,152 Q92,172 132,162 L182,42" fill="none" stroke="#64748b" stroke-width="4"/>
+      <text x="192" y="160" font-size="11.5" font-weight="700" fill="#1e293b">30 cm</text>
+      <line x1="184" y1="142" x2="184" y2="176" stroke="#334155" stroke-width="1.4"/>
+      <text x="92" y="12" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0369a1">Hava ekleniyor</text>
+      <text x="92" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">2. Kap</text>
+    </g>
+  </g>
+</svg>

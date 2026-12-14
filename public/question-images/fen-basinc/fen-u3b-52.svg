@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 195" width="480" height="195">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="480" height="195" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <line x1="30" y1="150" x2="450" y2="150" stroke="#64748b" stroke-width="2"/>
+  <!-- K: 3 horizontal, rightmost green -->
+  <rect x="45" y="114" width="36" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <rect x="81" y="114" width="36" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <rect x="117" y="114" width="36" height="36" fill="#bef264" stroke="#334155" stroke-width="2"/>
+  <text x="99" y="175" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">K</text>
+  <!-- L: 2 on left col, 1 green on right col -->
+  <rect x="200" y="114" width="36" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <rect x="200" y="78" width="36" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <rect x="236" y="114" width="36" height="36" fill="#bef264" stroke="#334155" stroke-width="2"/>
+  <text x="236" y="175" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">L</text>
+  <!-- M: 2x3 grid, top-right green -->
+  <rect x="330" y="114" width="36" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <rect x="330" y="78" width="36" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <rect x="330" y="42" width="36" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <rect x="366" y="114" width="36" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <rect x="366" y="78" width="36" height="36" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <rect x="366" y="42" width="36" height="36" fill="#bef264" stroke="#334155" stroke-width="2"/>
+  <text x="366" y="175" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">M</text>
+
+</svg>

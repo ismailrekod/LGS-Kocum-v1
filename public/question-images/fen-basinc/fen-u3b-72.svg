@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 210" width="460" height="210">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="460" height="210" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- Upright glass -->
+  <polygon points="85,55 155,55 147,165 93,165" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+  <rect x="75" y="51" width="90" height="4" fill="#fef08a" stroke="#ca8a04" stroke-width="1"/>
+  <text x="35" y="55" font-size="12" font-weight="600" fill="#a16207">Kağıt</text>
+  <line x1="65" y1="53" x2="75" y2="53" stroke="#a16207" stroke-width="1.5"/>
+  <!-- L at h from top, K at 2h from top -->
+  <circle cx="145" cy="91" r="3.5" fill="#0f172a"/>
+  <text x="158" y="95" font-size="12" font-weight="700" fill="#0f172a">L</text>
+  <circle cx="143" cy="128" r="3.5" fill="#0f172a"/>
+  <text x="156" y="132" font-size="12" font-weight="700" fill="#0f172a">K</text>
+  <text x="120" y="76" text-anchor="middle" font-size="11" fill="#0369a1">h</text>
+  <text x="120" y="114" text-anchor="middle" font-size="11" fill="#0369a1">h</text>
+  <text x="120" y="152" text-anchor="middle" font-size="11" fill="#0369a1">h</text>
+
+  <!-- Arrow -->
+  <line x1="185" y1="110" x2="265" y2="110" stroke="#0f172a" stroke-width="2"/>
+  <polygon points="262,105 272,110 262,115" fill="#0f172a"/>
+  <text x="228" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Bardak ters</text>
+  <text x="228" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">çevriliyor</text>
+
+  <!-- Inverted glass -->
+  <polygon points="295,55 365,55 373,165 287,165" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+  <rect x="278" y="165" width="104" height="5" fill="#fef08a" stroke="#ca8a04" stroke-width="1"/>
+  <circle cx="297" cy="91" r="3.5" fill="#0f172a"/>
+  <text x="282" y="95" font-size="12" font-weight="700" fill="#0f172a">K</text>
+  <circle cx="295" cy="128" r="3.5" fill="#0f172a"/>
+  <text x="280" y="132" font-size="12" font-weight="700" fill="#0f172a">L</text>
+  <text x="330" y="76" text-anchor="middle" font-size="11" fill="#0369a1">h</text>
+  <text x="330" y="114" text-anchor="middle" font-size="11" fill="#0369a1">h</text>
+  <text x="330" y="152" text-anchor="middle" font-size="11" fill="#0369a1">h</text>
+  <text x="330" y="192" text-anchor="middle" font-size="11" font-weight="600" fill="#0369a1">Su dökülmez</text>
+
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" width="480" height="260">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="480" height="260" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <defs>
+    <clipPath id="boxClip27"><rect x="20" y="16" width="440" height="228" rx="12"/></clipPath>
+    <marker id="arrSun" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#facc15"/>
+    </marker>
+    <marker id="arrTrap" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#f97316"/>
+    </marker>
+  </defs>
+  <rect x="20" y="16" width="440" height="228" rx="12" fill="#0f172a"/>
+  <g clip-path="url(#boxClip27)">
+    <!-- Atmosphere Dome -->
+    <circle cx="315" cy="285" r="205" fill="#38bdf8" fill-opacity="0.22" stroke="#94a3b8" stroke-width="3"/>
+    <!-- Earth -->
+    <circle cx="315" cy="285" r="145" fill="#0284c7" stroke="#0369a1" stroke-width="2"/>
+    <path d="M235 178 Q265 162 292 184 Q306 205 275 224 Q245 230 220 208 Z" fill="#22c55e"/>
+    <path d="M315 154 Q362 150 385 182 Q368 212 325 204 Q305 186 315 154 Z" fill="#16a34a"/>
+    <path d="M265 232 Q315 215 352 246 L310 265 Z" fill="#22c55e"/>
+    <!-- Sun -->
+    <circle cx="90" cy="68" r="30" fill="#fde047" stroke="#eab308" stroke-width="2"/>
+    <!-- Incoming solar rays -->
+    <line x1="125" y1="86" x2="232" y2="168" stroke="#facc15" stroke-width="4" marker-end="url(#arrSun)"/>
+    <line x1="122" y1="62" x2="205" y2="75" stroke="#facc15" stroke-width="2.5" marker-end="url(#arrSun)"/>
+    <!-- Reflected & trapped rays in atmosphere -->
+    <polyline points="242,175 280,108 318,162 355,104 388,155" fill="none" stroke="#f97316" stroke-width="3.5" marker-end="url(#arrTrap)"/>
+    <text x="108" y="218" font-size="12" font-weight="700" fill="#e2e8f0">Atmosferdeki Gaz Tabakası</text>
+  </g>
+
+</svg>

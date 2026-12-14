@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="600" height="360" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- Setup 1 -->
+  <rect x="40" y="35" width="210" height="115" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <rect x="41" y="55" width="208" height="94" fill="#bae6fd"/>
+  <line x1="25" y1="150" x2="275" y2="150" stroke="#475569" stroke-width="2"/>
+  <text x="255" y="58" font-size="13" font-weight="700" fill="#0f172a">h</text>
+  <line x1="120" y1="150" x2="120" y2="122" stroke="#475569" stroke-width="1.5"/>
+  <ellipse cx="120" cy="110" rx="14" ry="16" fill="#fde047" stroke="#ca8a04" stroke-width="1.8"/>
+  <text x="52" y="142" font-size="12" font-weight="600" fill="#0369a1">Su</text>
+  <circle cx="195" cy="140" r="4" fill="#dc2626"/>
+  <text x="195" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">X noktası</text>
+  <text x="145" y="168" text-anchor="middle" font-size="12" fill="#475569" font-weight="600">1. Durum (Bağlı balon)</text>
+
+  <!-- Arrow between setups -->
+  <line x1="278" y1="95" x2="312" y2="95" stroke="#0f172a" stroke-width="2"/>
+  <polygon points="312,90 322,95 312,100" fill="#0f172a"/>
+
+  <!-- Setup 2 -->
+  <rect x="335" y="35" width="210" height="115" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <rect x="336" y="48" width="208" height="101" fill="#bae6fd"/>
+  <line x1="320" y1="150" x2="570" y2="150" stroke="#475569" stroke-width="2"/>
+  <text x="550" y="52" font-size="13" font-weight="700" fill="#0f172a">h (yükselmiş)</text>
+  <ellipse cx="415" cy="90" rx="17" ry="19" fill="#fde047" stroke="#ca8a04" stroke-width="1.8"/>
+  <line x1="415" y1="68" x2="415" y2="54" stroke="#0284c7" stroke-width="2"/>
+  <polygon points="411,58 415,50 419,58" fill="#0284c7"/>
+  <circle cx="490" cy="140" r="4" fill="#dc2626"/>
+  <text x="490" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">X noktası</text>
+  <text x="440" y="168" text-anchor="middle" font-size="12" fill="#475569" font-weight="600">2. Durum (İp kesilir)</text>
+
+  <!-- Graphs A, B, C, D -->
+  <!-- A -->
+  <g transform="translate(20,195)">
+    <text x="0" y="12" font-size="14" font-weight="700" fill="#0f172a">A)</text>
+    <line x1="25" y1="120" x2="25" y2="20" stroke="#334155" stroke-width="1.5"/>
+    <line x1="25" y1="120" x2="125" y2="120" stroke="#334155" stroke-width="1.5"/>
+    <text x="25" y="12" font-size="11" fill="#475569">Basınç</text>
+    <text x="95" y="135" font-size="11" fill="#475569">Zaman</text>
+    <line x1="25" y1="95" x2="105" y2="40" stroke="#dc2626" stroke-width="2"/>
+    <line x1="25" y1="108" x2="105" y2="52" stroke="#0284c7" stroke-width="2"/>
+    <text x="108" y="42" font-size="10" fill="#dc2626" font-weight="600">Zemin</text>
+    <text x="108" y="55" font-size="10" fill="#0284c7" font-weight="600">X</text>
+  </g>
+  <!-- B -->
+  <g transform="translate(165,195)">
+    <text x="0" y="12" font-size="14" font-weight="700" fill="#0f172a">B)</text>
+    <line x1="25" y1="120" x2="25" y2="20" stroke="#334155" stroke-width="1.5"/>
+    <line x1="25" y1="120" x2="125" y2="120" stroke="#334155" stroke-width="1.5"/>
+    <text x="25" y="12" font-size="11" fill="#475569">Basınç</text>
+    <text x="95" y="135" font-size="11" fill="#475569">Zaman</text>
+    <line x1="25" y1="75" x2="105" y2="75" stroke="#dc2626" stroke-width="2"/>
+    <line x1="25" y1="55" x2="105" y2="105" stroke="#0284c7" stroke-width="2"/>
+    <text x="108" y="78" font-size="10" fill="#dc2626" font-weight="600">Zemin</text>
+    <text x="108" y="108" font-size="10" fill="#0284c7" font-weight="600">X</text>
+  </g>
+  <!-- C -->
+  <g transform="translate(310,195)">
+    <text x="0" y="12" font-size="14" font-weight="700" fill="#0f172a">C)</text>
+    <line x1="25" y1="120" x2="25" y2="20" stroke="#334155" stroke-width="1.5"/>
+    <line x1="25" y1="120" x2="125" y2="120" stroke="#334155" stroke-width="1.5"/>
+    <text x="25" y="12" font-size="11" fill="#475569">Basınç</text>
+    <text x="95" y="135" font-size="11" fill="#475569">Zaman</text>
+    <line x1="25" y1="75" x2="105" y2="75" stroke="#dc2626" stroke-width="2"/>
+    <line x1="25" y1="100" x2="105" y2="45" stroke="#0284c7" stroke-width="2"/>
+    <text x="108" y="78" font-size="10" fill="#dc2626" font-weight="600">Zemin</text>
+    <text x="108" y="48" font-size="10" fill="#0284c7" font-weight="600">X</text>
+  </g>
+  <!-- D -->
+  <g transform="translate(455,195)">
+    <text x="0" y="12" font-size="14" font-weight="700" fill="#0f172a">D)</text>
+    <line x1="25" y1="120" x2="25" y2="20" stroke="#334155" stroke-width="1.5"/>
+    <line x1="25" y1="120" x2="125" y2="120" stroke="#334155" stroke-width="1.5"/>
+    <text x="25" y="12" font-size="11" fill="#475569">Basınç</text>
+    <text x="95" y="135" font-size="11" fill="#475569">Zaman</text>
+    <line x1="25" y1="68" x2="105" y2="68" stroke="#dc2626" stroke-width="2"/>
+    <line x1="25" y1="92" x2="105" y2="92" stroke="#0284c7" stroke-width="2"/>
+    <text x="108" y="71" font-size="10" fill="#dc2626" font-weight="600">Zemin</text>
+    <text x="108" y="95" font-size="10" fill="#0284c7" font-weight="600">X</text>
+  </g>
+
+</svg>

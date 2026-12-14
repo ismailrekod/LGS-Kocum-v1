@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160" width="520" height="160">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="520" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <circle cx="65" cy="82" r="32" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="65" y1="82" x2="97" y2="82" stroke="#0f172a"/><text x="78" y="76" font-size="11" font-weight="700">2r</text><text x="32" y="42" font-size="12" font-weight="700">K</text>
+  <path d="M44 42 A38 38 0 0 1 86 42" fill="none" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <circle cx="195" cy="82" r="32" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <circle cx="195" cy="82" r="16" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="195" y1="82" x2="227" y2="82" stroke="#0f172a"/>
+  <text x="199" y="77" font-size="10.5" font-weight="700">r</text><text x="215" y="77" font-size="10.5" font-weight="700">r</text>
+  <text x="158" y="46" font-size="12" font-weight="700">L</text><text x="195" y="61" text-anchor="middle" font-size="11" font-weight="700">M</text>
+
+  <circle cx="325" cy="82" r="32" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <circle cx="325" cy="82" r="16" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="325" y1="82" x2="357" y2="82" stroke="#0f172a"/>
+  <text x="329" y="77" font-size="10.5" font-weight="700">r</text><text x="345" y="77" font-size="10.5" font-weight="700">r</text>
+  <text x="288" y="46" font-size="12" font-weight="700">N</text><text x="325" y="61" text-anchor="middle" font-size="11" font-weight="700">P</text>
+
+  <circle cx="455" cy="82" r="16" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="455" y1="82" x2="471" y2="82" stroke="#0f172a"/><text x="459" y="77" font-size="10.5" font-weight="700">r</text>
+  <text x="455" y="54" text-anchor="middle" font-size="12" font-weight="700">R</text>
+
+  <!-- Belts: K->M open, L->P open, N->R crossed -->
+  <line x1="65" y1="50" x2="195" y2="66" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="65" y1="114" x2="195" y2="98" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="195" y1="50" x2="325" y2="66" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="195" y1="114" x2="325" y2="98" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="325" y1="50" x2="455" y2="98" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="325" y1="114" x2="455" y2="66" stroke="#0f172a" stroke-width="1.4"/>
+
+</svg>

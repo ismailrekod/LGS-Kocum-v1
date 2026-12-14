@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 230" width="510" height="230">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="510" height="230" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Ali -->
+  <circle cx="52" cy="40" r="18" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5"/>
+  <path d="M35 34 Q40 19 52 20 Q64 19 69 34 Q61 27 52 27 Q43 27 35 34Z" fill="#7c2d12"/>
+  <circle cx="46" cy="40" r="3.5" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+  <circle cx="58" cy="40" r="3.5" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="86" y="22" width="400" height="36" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="102" y="45" font-size="14" fill="#0f172a"><tspan font-weight="700">Ali:</tspan> Sütten yoğurt elde etmek</text>
+
+  <!-- Şule -->
+  <circle cx="52" cy="92" r="18" fill="#fde68a" stroke="#ca8a04" stroke-width="1.5"/>
+  <path d="M34 90 Q36 72 52 72 Q68 72 70 90 Q60 82 52 82 Q44 82 34 90Z" fill="#eab308"/>
+  <circle cx="46" cy="92" r="2" fill="#1e293b"/><circle cx="58" cy="92" r="2" fill="#1e293b"/>
+  <rect x="86" y="74" width="400" height="36" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="102" y="97" font-size="14" fill="#0f172a"><tspan font-weight="700">Şule:</tspan> Turşu yapımı</text>
+
+  <!-- Fırat -->
+  <circle cx="52" cy="144" r="18" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5"/>
+  <path d="M35 138 Q40 123 52 124 Q64 123 69 138 Q61 131 52 131 Q43 131 35 138Z" fill="#334155"/>
+  <circle cx="46" cy="144" r="2" fill="#1e293b"/><circle cx="58" cy="144" r="2" fill="#1e293b"/>
+  <rect x="86" y="126" width="400" height="36" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="102" y="149" font-size="14" fill="#0f172a"><tspan font-weight="700">Fırat:</tspan> Hamurun mayalanması</text>
+
+  <!-- Nisa -->
+  <circle cx="52" cy="196" r="18" fill="#fed7aa" stroke="#ea580c" stroke-width="1.5"/>
+  <path d="M33 196 Q35 176 52 176 Q69 176 71 196 Q61 186 52 186 Q43 186 33 196Z" fill="#c2410c"/>
+  <circle cx="46" cy="196" r="2" fill="#1e293b"/><circle cx="58" cy="196" r="2" fill="#1e293b"/>
+  <rect x="86" y="178" width="400" height="36" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="102" y="201" font-size="14" fill="#0f172a"><tspan font-weight="700">Nisa:</tspan> Ayran yapımı</text>
+
+</svg>

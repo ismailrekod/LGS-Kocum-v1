@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+  <rect width="240" height="220" rx="14" fill="#ffffff"/>
+  <circle cx="120" cy="110" r="92" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+  <circle cx="120" cy="110" r="64" fill="#d9f99d" stroke="#4d7c0f" stroke-width="2.5"/>
+  <circle cx="120" cy="110" r="34" fill="#fbcfe8" stroke="#db2777" stroke-width="2.5"/>
+  <text x="42" y="116" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">2</text>
+  <text x="71" y="116" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">4</text>
+  <text x="120" y="116" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">8</text>
+</svg>

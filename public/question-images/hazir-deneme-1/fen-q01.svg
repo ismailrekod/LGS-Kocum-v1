@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260">
+  <rect width="720" height="260" rx="14" fill="#ffffff"/>
+  <g transform="translate(218,130)">
+    <g transform="rotate(22)">
+      <line x1="0" y1="-92" x2="0" y2="92" stroke="#1e293b" stroke-width="2"/>
+      <circle cx="0" cy="0" r="74" fill="#0284c7" stroke="#0369a1" stroke-width="1.5"/>
+      <path d="M-40,-45 Q-10,-55 30,-35 Q45,-10 35,20 Q10,35 -10,15 Q-25,-10 -40,-45 Z" fill="#65a30d"/>
+      <path d="M-55,15 Q-30,10 -25,40 Q-45,55 -58,35 Z" fill="#84cc16"/>
+      <line x1="-67" y1="-30" x2="67" y2="-30" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="4,3"/>
+      <line x1="-74" y1="0" x2="74" y2="0" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,3"/>
+      <line x1="-67" y1="30" x2="67" y2="30" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="4,3"/>
+      <circle cx="14" cy="-46" r="4" fill="#ef4444"/><text x="22" y="-42" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff">K</text>
+      <circle cx="8" cy="-30" r="4" fill="#ef4444"/><text x="16" y="-16" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff">L</text>
+      <circle cx="-38" cy="14" r="4" fill="#ef4444"/><text x="-30" y="19" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff">M</text>
+      <circle cx="2" cy="30" r="4" fill="#ef4444"/><text x="10" y="45" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff">N</text>
+    </g>
+    <text x="18" y="-96" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Kuzey Kutup Noktası</text>
+    <text x="-84" y="-54" text-anchor="end" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#0f172a">Yengeç dönencesi</text>
+    <text x="-90" y="-26" text-anchor="end" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#dc2626">Ekvator</text>
+    <text x="-82" y="8" text-anchor="end" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#0f172a">Oğlak dönencesi</text>
+    <text x="-30" y="110" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Güney Kutup Noktası</text>
+  </g>
+  <g transform="translate(525,130)">
+    <ellipse cx="0" cy="0" rx="134" ry="62" fill="none" stroke="#ef4444" stroke-width="2"/>
+    <circle cx="15" cy="0" r="28" fill="#facc15" stroke="#f59e0b" stroke-width="3"/>
+    <g transform="translate(0,-62)"><circle r="15" fill="#0284c7"/><circle r="7" cx="2" cy="-2" fill="#65a30d"/><line x1="-6" y1="18" x2="6" y2="-18" stroke="#1e293b" stroke-width="1.5"/><text x="22" y="4" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">21 Mart</text></g>
+    <g transform="translate(-134,0)"><circle r="15" fill="#0284c7"/><circle r="7" cx="2" cy="-2" fill="#65a30d"/><line x1="-6" y1="18" x2="6" y2="-18" stroke="#1e293b" stroke-width="1.5"/><text x="0" y="34" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">21 Haziran</text></g>
+    <g transform="translate(0,62)"><circle r="15" fill="#0284c7"/><circle r="7" cx="2" cy="-2" fill="#65a30d"/><line x1="-6" y1="18" x2="6" y2="-18" stroke="#1e293b" stroke-width="1.5"/><text x="-24" y="8" text-anchor="end" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">23 Eylül</text></g>
+    <g transform="translate(134,0)"><circle r="15" fill="#0284c7"/><circle r="7" cx="2" cy="-2" fill="#65a30d"/><line x1="-6" y1="18" x2="6" y2="-18" stroke="#1e293b" stroke-width="1.5"/><text x="0" y="34" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">21 Aralık</text></g>
+  </g>
+</svg>

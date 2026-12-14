@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 175" width="560" height="175">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="560" height="175" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g transform="translate(8,20)">
+      <!-- Handle -->
+      <path d="M 28 50 C 6 50 6 95 30 95" fill="none" stroke="#64748b" stroke-width="6"/>
+      <!-- Body -->
+      <ellipse cx="62" cy="76" rx="34" ry="34" fill="#7dd3fc" stroke="#0369a1" stroke-width="2"/>
+      <!-- Lid & rim dotted line -->
+      <ellipse cx="62" cy="42" rx="18" ry="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+      <circle cx="62" cy="33" r="4" fill="#334155"/>
+      <line x1="18" y1="42" x2="128" y2="42" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <!-- Spout -->
+      <path d="M 92 86 L 122 64 L 114 64 L 88 68 Z" fill="#7dd3fc" stroke="#0369a1" stroke-width="1.8"/>
+      <!-- Base -->
+      <ellipse cx="62" cy="108" rx="22" ry="5" fill="#1e293b"/>
+      <text x="62" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">I</text>
+    </g><g transform="translate(146,20)">
+      <!-- Handle -->
+      <path d="M 28 50 C 6 50 6 95 30 95" fill="none" stroke="#64748b" stroke-width="6"/>
+      <!-- Body -->
+      <ellipse cx="62" cy="76" rx="34" ry="34" fill="#7dd3fc" stroke="#0369a1" stroke-width="2"/>
+      <!-- Lid & rim dotted line -->
+      <ellipse cx="62" cy="42" rx="18" ry="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+      <circle cx="62" cy="33" r="4" fill="#334155"/>
+      <line x1="18" y1="42" x2="128" y2="42" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <!-- Spout -->
+      <path d="M 92 86 L 122 36 L 114 36 L 88 68 Z" fill="#7dd3fc" stroke="#0369a1" stroke-width="1.8"/>
+      <!-- Base -->
+      <ellipse cx="62" cy="108" rx="22" ry="5" fill="#1e293b"/>
+      <text x="62" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">II</text>
+    </g><g transform="translate(284,20)">
+      <!-- Handle -->
+      <path d="M 28 50 C 6 50 6 95 30 95" fill="none" stroke="#64748b" stroke-width="6"/>
+      <!-- Body -->
+      <ellipse cx="62" cy="76" rx="34" ry="34" fill="#7dd3fc" stroke="#0369a1" stroke-width="2"/>
+      <!-- Lid & rim dotted line -->
+      <ellipse cx="62" cy="42" rx="18" ry="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+      <circle cx="62" cy="33" r="4" fill="#334155"/>
+      <line x1="18" y1="42" x2="128" y2="42" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <!-- Spout -->
+      <path d="M 92 86 L 122 64 L 114 64 L 88 68 Z" fill="#7dd3fc" stroke="#0369a1" stroke-width="1.8"/>
+      <!-- Base -->
+      <ellipse cx="62" cy="108" rx="22" ry="5" fill="#1e293b"/>
+      <text x="62" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">III</text>
+    </g><g transform="translate(422,20)">
+      <!-- Handle -->
+      <path d="M 28 50 C 6 50 6 95 30 95" fill="none" stroke="#64748b" stroke-width="6"/>
+      <!-- Body -->
+      <ellipse cx="62" cy="76" rx="34" ry="34" fill="#7dd3fc" stroke="#0369a1" stroke-width="2"/>
+      <!-- Lid & rim dotted line -->
+      <ellipse cx="62" cy="42" rx="18" ry="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+      <circle cx="62" cy="33" r="4" fill="#334155"/>
+      <line x1="18" y1="42" x2="128" y2="42" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <!-- Spout -->
+      <path d="M 92 86 L 122 36 L 114 36 L 88 68 Z" fill="#7dd3fc" stroke="#0369a1" stroke-width="1.8"/>
+      <!-- Base -->
+      <ellipse cx="62" cy="108" rx="22" ry="5" fill="#1e293b"/>
+      <text x="62" y="136" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">IV</text>
+    </g>
+</svg>

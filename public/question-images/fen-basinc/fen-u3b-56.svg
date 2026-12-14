@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 230" width="440" height="230">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="440" height="230" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <rect x="20" y="18" width="400" height="194" rx="16" fill="#ecfeff" stroke="#bae6fd" stroke-width="1.5"/>
+  <line x1="40" y1="185" x2="400" y2="185" stroke="#94a3b8" stroke-width="3"/>
+  <!-- Bicycle wheels -->
+  <circle cx="110" cy="150" r="34" fill="none" stroke="#1e293b" stroke-width="6"/>
+  <circle cx="110" cy="150" r="24" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="215" cy="150" r="34" fill="none" stroke="#1e293b" stroke-width="6"/>
+  <circle cx="215" cy="150" r="24" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- Bicycle frame -->
+  <polyline points="110,150 155,150 190,105 135,105 110,150" fill="none" stroke="#ea580c" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="155" y1="150" x2="130" y2="92" stroke="#ea580c" stroke-width="5"/>
+  <rect x="118" y="88" width="24" height="6" rx="3" fill="#334155"/>
+  <line x1="215" y1="150" x2="185" y2="90" stroke="#ea580c" stroke-width="5"/>
+  <path d="M 185 90 L 172 90" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <!-- Pump & hose -->
+  <path d="M 248 158 Q 275 182 325 182" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <rect x="315" y="176" width="38" height="9" rx="3" fill="#475569"/>
+  <rect x="328" y="96" width="12" height="82" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <rect x="332" y="64" width="4" height="32" fill="#64748b"/>
+  <rect x="315" y="58" width="38" height="8" rx="3" fill="#1e293b"/>
+  <text x="334" y="46" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Pompa</text>
+  <!-- Air arrow -->
+  <line x1="334" y1="70" x2="334" y2="92" stroke="#0284c7" stroke-width="2.5"/>
+  <polygon points="329,88 334,96 339,88" fill="#0284c7"/>
+
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 315" width="540" height="315">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="540" height="315" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+    <!-- 3 bottles -->
+    <rect x="95" y="38" width="58" height="122" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+    <rect x="97" y="55" width="54" height="103" fill="#7dd3fc"/>
+    <text x="124" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">1. şişe (3h)</text>
+
+    <rect x="235" y="38" width="58" height="122" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+    <rect x="237" y="124" width="54" height="34" fill="#7dd3fc"/>
+    <text x="264" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">2. şişe (h)</text>
+    <circle cx="272" cy="151" r="3.5" fill="#dc2626"/>
+    <text x="272" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">K</text>
+
+    <rect x="375" y="38" width="58" height="122" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+    <rect x="377" y="90" width="54" height="68" fill="#7dd3fc"/>
+    <text x="404" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">3. şişe (2h)</text>
+
+    <!-- Connecting pipes & valves -->
+    <rect x="153" y="142" width="82" height="8" fill="#fbbf24" stroke="#b45309"/>
+    <circle cx="194" cy="146" r="7" fill="#dc2626"/>
+    <text x="194" y="126" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">1. musluk</text>
+
+    <rect x="293" y="142" width="82" height="8" fill="#fbbf24" stroke="#b45309"/>
+    <circle cx="334" cy="146" r="7" fill="#dc2626"/>
+    <text x="334" y="126" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">2. musluk</text>
+    <g transform="translate(15,192)">
+      <text x="0" y="14" font-size="13" font-weight="700" fill="#0f172a">A)</text>
+      <line x1="22" y1="95" x2="22" y2="20" stroke="#334155" stroke-width="1.6"/>
+      <line x1="22" y1="95" x2="112" y2="95" stroke="#334155" stroke-width="1.6"/>
+      <text x="24" y="16" font-size="10" fill="#475569">Basınç</text>
+      <text x="86" y="108" font-size="10" fill="#475569">Zaman</text>
+      <polyline points="22,72 60,42 102,42" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+    </g><g transform="translate(145,192)">
+      <text x="0" y="14" font-size="13" font-weight="700" fill="#0f172a">B)</text>
+      <line x1="22" y1="95" x2="22" y2="20" stroke="#334155" stroke-width="1.6"/>
+      <line x1="22" y1="95" x2="112" y2="95" stroke="#334155" stroke-width="1.6"/>
+      <text x="24" y="16" font-size="10" fill="#475569">Basınç</text>
+      <text x="86" y="108" font-size="10" fill="#475569">Zaman</text>
+      <polyline points="22,72 60,42 102,30" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+    </g><g transform="translate(275,192)">
+      <text x="0" y="14" font-size="13" font-weight="700" fill="#0f172a">C)</text>
+      <line x1="22" y1="95" x2="22" y2="20" stroke="#334155" stroke-width="1.6"/>
+      <line x1="22" y1="95" x2="112" y2="95" stroke="#334155" stroke-width="1.6"/>
+      <text x="24" y="16" font-size="10" fill="#475569">Basınç</text>
+      <text x="86" y="108" font-size="10" fill="#475569">Zaman</text>
+      <polyline points="22,72 60,42 102,52" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+    </g><g transform="translate(405,192)">
+      <text x="0" y="14" font-size="13" font-weight="700" fill="#0f172a">D)</text>
+      <line x1="22" y1="95" x2="22" y2="20" stroke="#334155" stroke-width="1.6"/>
+      <line x1="22" y1="95" x2="112" y2="95" stroke="#334155" stroke-width="1.6"/>
+      <text x="24" y="16" font-size="10" fill="#475569">Basınç</text>
+      <text x="86" y="108" font-size="10" fill="#475569">Zaman</text>
+      <polyline points="22,72 60,52 98,24" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+    </g>
+</svg>

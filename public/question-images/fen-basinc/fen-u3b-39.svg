@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 205" width="460" height="205">
+  <rect width="460" height="205" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- Setup 1: 15 cm string, higher balloon -->
+    <g transform="translate(56, 16)">
+      <rect x="44" y="12" width="42" height="148" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
+      <rect x="46" y="34" width="38" height="124" fill="#bae6fd"/>
+      <rect x="36" y="160" width="58" height="8" rx="2" fill="#64748b"/>
+      <line x1="65" y1="160" x2="65" y2="76" stroke="#db2777" stroke-width="2"/>
+      <circle cx="65" cy="64" r="13" fill="#be185d"/>
+      <text x="12" y="102" text-anchor="end" font-size="11" font-weight="700">15 cm ip</text>
+      <text x="36" y="38" text-anchor="end" font-size="11" font-weight="700">Su</text>
+      <text x="65" y="182" text-anchor="middle" font-size="12" font-weight="700">I. düzenek</text>
+    </g>
+    <!-- Setup 2: 8 cm string, deeper smaller balloon -->
+    <g transform="translate(256, 16)">
+      <rect x="44" y="12" width="42" height="148" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
+      <rect x="46" y="34" width="38" height="124" fill="#bae6fd"/>
+      <rect x="36" y="160" width="58" height="8" rx="2" fill="#64748b"/>
+      <line x1="65" y1="160" x2="65" y2="114" stroke="#db2777" stroke-width="2"/>
+      <circle cx="65" cy="104" r="10" fill="#be185d"/>
+      <text x="94" y="122" font-size="11" font-weight="700">8 cm ip</text>
+      <text x="94" y="38" font-size="11" font-weight="700">Su</text>
+      <text x="65" y="182" text-anchor="middle" font-size="12" font-weight="700">II. düzenek</text>
+    </g>
+  </g>
+</svg>

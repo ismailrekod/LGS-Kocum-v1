@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 154" width="320" height="154">
+  <rect width="320" height="154" rx="14" fill="#ffffff"/>
+  <rect x="18" y="14" width="284" height="126" fill="#ffffff" stroke="#db2777" stroke-width="1.6"/>
+  <rect x="18" y="14" width="284" height="32" fill="#fce7f3" stroke="#db2777"/>
+  <line x1="106" y1="14" x2="106" y2="140" stroke="#db2777" stroke-width="1.6"/>
+  <text x="62" y="35" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Şehir</text>
+  <text x="204" y="35" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Gündüz süresi (saat)</text>
+  <line x1="18" y1="46" x2="302" y2="46" stroke="#db2777" stroke-width="1.4"/><text x="62" y="67" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">K</text><text x="204" y="67" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#0f172a">15</text><line x1="18" y1="77" x2="302" y2="77" stroke="#db2777" stroke-width="1.4"/><text x="62" y="98" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">L</text><text x="204" y="98" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#0f172a">8</text><line x1="18" y1="108" x2="302" y2="108" stroke="#db2777" stroke-width="1.4"/><text x="62" y="129" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">M</text><text x="204" y="129" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#0f172a">12</text>
+</svg>

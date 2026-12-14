@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 230" width="420" height="230">
+  <rect width="420" height="230" rx="14" fill="#ffffff"/>
+  <!-- Tilted globe on 21 Haziran: North tilted TOWARD Sun on right (top-right \ axis -> actually / tilted right!) -->
+  <g transform="translate(135,112) rotate(22)">
+    <circle r="70" fill="#0284c7" stroke="#0369a1" stroke-width="1.5"/>
+    <path d="M-25,-45 Q20,-50 42,-20 Q45,20 15,38 Q-20,25 -25,-45 Z" fill="#65a30d"/>
+    <line x1="-70" y1="0" x2="70" y2="0" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,3"/>
+    <circle cx="8" cy="-26" r="4.5" fill="#dc2626"/><text x="16" y="-22" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">K</text>
+    <circle cx="-12" cy="24" r="4.5" fill="#dc2626"/><text x="-4" y="32" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">L</text>
+  </g>
+  <text x="58" y="84" text-anchor="end" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Ekvator</text>
+  <!-- Sun on right + rays leftward -->
+  <circle cx="408" cy="112" r="72" fill="#fde047" stroke="#f59e0b" stroke-width="4"/>
+  <line x1="326" y1="44" x2="232" y2="44" stroke="#f59e0b" stroke-width="2.5"/><polygon points="234,40 224,44 234,48" fill="#f59e0b"/><line x1="326" y1="66" x2="232" y2="66" stroke="#f59e0b" stroke-width="2.5"/><polygon points="234,62 224,66 234,70" fill="#f59e0b"/><line x1="326" y1="88" x2="232" y2="88" stroke="#f59e0b" stroke-width="2.5"/><polygon points="234,84 224,88 234,92" fill="#f59e0b"/><line x1="326" y1="110" x2="232" y2="110" stroke="#f59e0b" stroke-width="2.5"/><polygon points="234,106 224,110 234,114" fill="#f59e0b"/><line x1="326" y1="132" x2="232" y2="132" stroke="#f59e0b" stroke-width="2.5"/><polygon points="234,128 224,132 234,136" fill="#f59e0b"/><line x1="326" y1="154" x2="232" y2="154" stroke="#f59e0b" stroke-width="2.5"/><polygon points="234,150 224,154 234,158" fill="#f59e0b"/><line x1="326" y1="176" x2="232" y2="176" stroke="#f59e0b" stroke-width="2.5"/><polygon points="234,172 224,176 234,180" fill="#f59e0b"/>
+  <text x="290" y="214" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Güneş ışınları</text>
+</svg>

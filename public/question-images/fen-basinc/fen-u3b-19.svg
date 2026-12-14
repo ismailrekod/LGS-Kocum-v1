@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190">
+  <rect width="460" height="190" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <rect x="30" y="96" width="400" height="72" rx="6" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+    <text x="64" y="150" font-size="13" font-weight="700" fill="#78350f">Kum</text>
+    <!-- Group I: 2 flat + 2 vertical = 4 bricks -->
+    <text x="150" y="24" text-anchor="middle" font-size="14" font-weight="800" fill="#1e293b">I.</text>
+    <rect x="108" y="102" width="42" height="22" fill="#fb923c" stroke="#9a3412" stroke-width="1.4"/>
+    <rect x="150" y="102" width="42" height="22" fill="#fb923c" stroke="#9a3412" stroke-width="1.4"/>
+    <rect x="139" y="68" width="22" height="34" fill="#fdba74" stroke="#9a3412" stroke-width="1.4"/>
+    <rect x="139" y="34" width="22" height="34" fill="#fdba74" stroke="#9a3412" stroke-width="1.4"/>
+    <!-- Group II: 2 flat + 2 flat = 4 bricks -->
+    <text x="316" y="24" text-anchor="middle" font-size="14" font-weight="800" fill="#1e293b">II.</text>
+    <rect x="274" y="96" width="42" height="22" fill="#fb923c" stroke="#9a3412" stroke-width="1.4"/>
+    <rect x="316" y="96" width="42" height="22" fill="#fb923c" stroke="#9a3412" stroke-width="1.4"/>
+    <rect x="274" y="74" width="42" height="22" fill="#fdba74" stroke="#9a3412" stroke-width="1.4"/>
+    <rect x="316" y="74" width="42" height="22" fill="#fdba74" stroke="#9a3412" stroke-width="1.4"/>
+  </g>
+</svg>

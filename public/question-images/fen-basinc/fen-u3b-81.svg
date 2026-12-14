@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 195" width="420" height="195">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="420" height="195" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- Ear silhouette -->
+  <path d="M 275 40 C 315 35 328 95 298 135 C 282 155 256 146 258 124 C 259 110 272 108 272 90" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+  <!-- Piercing gun -->
+  <path d="M 105 62 L 222 62 L 222 86 L 148 86 L 136 145 L 112 145 L 122 86 L 105 86 Z" fill="#475569" stroke="#1e293b" stroke-width="2"/>
+  <!-- Sharp metal pin -->
+  <polygon points="222,70 256,74 222,78" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="210" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Kulak memesi delme tabancası</text>
+  <text x="255" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">Sivri metal uç</text>
+  <line x1="248" y1="34" x2="245" y2="68" stroke="#dc2626" stroke-width="1.5"/>
+
+</svg>

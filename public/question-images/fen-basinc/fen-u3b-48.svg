@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="560" height="320" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- K, L, M, N at top -->
+  <g stroke="#334155" stroke-width="1.8">
+    <!-- K (wide cylinder) -->
+    <rect x="35" y="35" width="90" height="70" fill="#bae6fd"/>
+    <!-- L (cylinder) -->
+    <rect x="155" y="35" width="75" height="70" fill="#bae6fd"/>
+    <!-- M (conical wide bottom) -->
+    <polygon points="275,35 315,35 340,105 250,105" fill="#bae6fd"/>
+    <!-- N (narrow cylinder) -->
+    <rect x="370" y="35" width="55" height="70" fill="#bae6fd"/>
+  </g>
+  <text x="80" y="125" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">K</text>
+  <text x="192" y="125" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">L</text>
+  <text x="295" y="125" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">M</text>
+  <text x="397" y="125" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+  <!-- h arrows on top -->
+  <line x1="440" y1="35" x2="440" y2="105" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="435" y1="35" x2="445" y2="35" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="435" y1="105" x2="445" y2="105" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="452" y="75" font-size="14" font-weight="700" fill="#dc2626">h</text>
+  <!-- Pour arrows -->
+  <path d="M 80 135 L 125 180" stroke="#0284c7" stroke-width="2.2" fill="none" stroke-dasharray="4,2"/>
+  <path d="M 192 135 L 155 180" stroke="#0284c7" stroke-width="2.2" fill="none" stroke-dasharray="4,2"/>
+  <path d="M 295 135 L 340 180" stroke="#0284c7" stroke-width="2.2" fill="none" stroke-dasharray="4,2"/>
+  <path d="M 397 135 L 370 180" stroke="#0284c7" stroke-width="2.2" fill="none" stroke-dasharray="4,2"/>
+  <!-- Vessel E (wide, level 4h) -->
+  <rect x="75" y="180" width="130" height="105" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <rect x="76" y="215" width="128" height="69" fill="#7dd3fc"/>
+  <line x1="215" y1="215" x2="215" y2="285" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="210" y1="215" x2="220" y2="215" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="210" y1="285" x2="220" y2="285" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="225" y="255" font-size="14" font-weight="700" fill="#dc2626">4h</text>
+  <text x="140" y="305" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">E kabı</text>
+  <!-- Vessel F (narrow, level 6h) -->
+  <rect x="320" y="160" width="75" height="125" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <rect x="321" y="180" width="73" height="104" fill="#7dd3fc"/>
+  <line x1="408" y1="180" x2="408" y2="285" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="403" y1="180" x2="413" y2="180" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="403" y1="285" x2="413" y2="285" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="418" y="238" font-size="14" font-weight="700" fill="#dc2626">6h</text>
+  <text x="357" y="305" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">F kabı</text>
+
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 185" width="500" height="185">
+  <rect width="500" height="185" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- Left jar -->
+    <g transform="translate(46, 20)">
+      <rect x="70" y="54" width="68" height="92" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/>
+      <rect x="78" y="44" width="52" height="10" rx="2" fill="#94a3b8"/>
+      <!-- 1. pipet (sucked) -->
+      <path d="M18,26 L94,26 L94,96" fill="none" stroke="#ef4444" stroke-width="4" stroke-dasharray="6,4"/>
+      <text x="38" y="16" font-size="11" font-weight="700">1. pipet (hava çekilir)</text>
+      <!-- 2. pipet (towards bugs) -->
+      <path d="M116,136 L116,26 L184,26" fill="none" stroke="#ef4444" stroke-width="4" stroke-dasharray="6,4"/>
+      <text x="150" y="16" font-size="11" font-weight="700">2. pipet</text>
+      <circle cx="196" cy="28" r="14" fill="#84cc16" opacity="0.5"/>
+      <circle cx="192" cy="26" r="3" fill="#451a03"/><circle cx="200" cy="31" r="3" fill="#451a03"/>
+      <text x="196" y="54" text-anchor="middle" font-size="11" font-weight="700">Böcekler</text>
+    </g>
+    <text x="272" y="96" font-size="18" font-weight="800" fill="#475569">→</text>
+    <!-- Right jar with bugs inside -->
+    <g transform="translate(306, 20)">
+      <rect x="44" y="54" width="68" height="92" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/>
+      <rect x="52" y="44" width="52" height="10" rx="2" fill="#94a3b8"/>
+      <path d="M10,26 L68,26 L68,96" fill="none" stroke="#ef4444" stroke-width="4" stroke-dasharray="6,4"/>
+      <path d="M90,136 L90,26 L140,26" fill="none" stroke="#ef4444" stroke-width="4" stroke-dasharray="6,4"/>
+      <circle cx="66" cy="134" r="4" fill="#451a03"/>
+      <circle cx="84" cy="134" r="4" fill="#451a03"/>
+      <text x="78" y="160" text-anchor="middle" font-size="11" font-weight="700">Böcekler kavanozun içinde</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 230" width="580" height="230">
+  <rect width="580" height="230" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- Setup 1: 1 vs 1 -->
+    <g transform="translate(14, 14)">
+      <text x="26" y="14" text-anchor="middle" font-size="11.5" font-weight="700">10 N</text>
+      <line x1="26" y1="18" x2="26" y2="34" stroke="#dc2626" stroke-width="2"/><polygon points="26,38 22,31 30,31" fill="#dc2626"/>
+      <rect x="18" y="42" width="16" height="44" fill="#bae6fd" stroke="#475569" stroke-width="1.4"/>
+      <rect x="114" y="42" width="16" height="44" fill="#bae6fd" stroke="#475569" stroke-width="1.4"/>
+      <rect x="94" y="34" width="56" height="6" fill="#475569"/>
+      <rect x="110" y="12" width="24" height="22" rx="2" fill="#e879f9" stroke="#86198f" stroke-width="1.4"/>
+      <text x="122" y="27" text-anchor="middle" font-size="11" font-weight="800" fill="#0f172a">G₁</text>
+      <path d="M26,86 C26,174 122,174 122,86" fill="none" stroke="#f59e0b" stroke-width="4"/>
+      <circle cx="74" cy="152" r="4" fill="#0f172a"/>
+      <text x="74" y="168" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">K</text>
+      <text x="74" y="196" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">1. Düzenek</text>
+    </g>
+    <!-- Setup 2: 1 vs 2 -->
+    <g transform="translate(198, 14)">
+      <text x="26" y="14" text-anchor="middle" font-size="11.5" font-weight="700">10 N</text>
+      <line x1="26" y1="18" x2="26" y2="34" stroke="#dc2626" stroke-width="2"/><polygon points="26,38 22,31 30,31" fill="#dc2626"/>
+      <rect x="18" y="42" width="16" height="44" fill="#bae6fd" stroke="#475569" stroke-width="1.4"/>
+      <rect x="98" y="42" width="14" height="44" fill="#bae6fd" stroke="#475569" stroke-width="1.4"/>
+      <rect x="130" y="42" width="14" height="44" fill="#bae6fd" stroke="#475569" stroke-width="1.4"/>
+      <rect x="90" y="34" width="62" height="6" fill="#475569"/>
+      <rect x="109" y="12" width="24" height="22" rx="2" fill="#94a3b8" stroke="#334155" stroke-width="1.4"/>
+      <text x="121" y="27" text-anchor="middle" font-size="11" font-weight="800" fill="#0f172a">G₂</text>
+      <path d="M26,86 C26,174 121,174 121,116" fill="none" stroke="#f59e0b" stroke-width="4"/>
+      <path d="M121,116 L105,86 M121,116 L137,86" fill="none" stroke="#f59e0b" stroke-width="3.5"/>
+      <circle cx="74" cy="152" r="4" fill="#0f172a"/>
+      <text x="74" y="168" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">L</text>
+      <text x="80" y="196" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">2. Düzenek</text>
+    </g>
+    <!-- Setup 3: 1 vs 4 -->
+    <g transform="translate(382, 14)">
+      <text x="22" y="14" text-anchor="middle" font-size="11.5" font-weight="700">10 N</text>
+      <line x1="22" y1="18" x2="22" y2="34" stroke="#dc2626" stroke-width="2"/><polygon points="22,38 18,31 26,31" fill="#dc2626"/>
+      <rect x="14" y="42" width="16" height="44" fill="#bae6fd" stroke="#475569" stroke-width="1.4"/>
+      <rect x="74" y="42" width="12" height="44" fill="#bae6fd" stroke="#475569" stroke-width="1.3"/>
+      <rect x="98" y="42" width="12" height="44" fill="#bae6fd" stroke="#475569" stroke-width="1.3"/>
+      <rect x="122" y="42" width="12" height="44" fill="#bae6fd" stroke="#475569" stroke-width="1.3"/>
+      <rect x="146" y="42" width="12" height="44" fill="#bae6fd" stroke="#475569" stroke-width="1.3"/>
+      <rect x="68" y="34" width="96" height="6" fill="#475569"/>
+      <rect x="104" y="12" width="24" height="22" rx="2" fill="#fde047" stroke="#ca8a04" stroke-width="1.4"/>
+      <text x="116" y="27" text-anchor="middle" font-size="11" font-weight="800" fill="#0f172a">G₃</text>
+      <path d="M22,86 C22,174 116,174 116,136" fill="none" stroke="#f59e0b" stroke-width="4"/>
+      <path d="M116,136 L92,110 M116,136 L140,110 M92,110 L80,86 M92,110 L104,86 M140,110 L128,86 M140,110 L152,86" fill="none" stroke="#f59e0b" stroke-width="3"/>
+      <circle cx="72" cy="152" r="4" fill="#0f172a"/>
+      <text x="72" y="168" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">M</text>
+      <text x="86" y="196" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">3. Düzenek</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 210" width="500" height="210">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrRed" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="500" height="210" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <rect x="135" y="75" width="230" height="120" fill="#cbd5e1" stroke="#64748b"/>
+  <!-- Stairs on left -->
+  <polyline points="35,195 55,195 55,175 75,175 75,155 95,155 95,135 115,135 115,115 135,115 135,75" fill="none" stroke="#0f172a" stroke-width="3"/>
+  <!-- Bricks left & right -->
+  <rect x="32" y="176" width="18" height="10" fill="#b45309"/><rect x="52" y="176" width="18" height="10" fill="#b45309"/>
+  <rect x="42" y="165" width="18" height="10" fill="#b45309"/>
+  <rect x="430" y="176" width="18" height="10" fill="#b45309"/><rect x="450" y="176" width="18" height="10" fill="#b45309"/>
+  <rect x="440" y="165" width="18" height="10" fill="#b45309"/>
+  <!-- Pulley on right -->
+  <circle cx="425" cy="70" r="14" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+  <line x1="365" y1="75" x2="418" y2="58" stroke="#1e293b" stroke-width="2"/>
+  <line x1="439" y1="70" x2="439" y2="155" stroke="#1e293b" stroke-width="2"/>
+  <!-- Labels A & B -->
+  <circle cx="152" cy="40" r="8" fill="#0f172a"/><line x1="152" y1="48" x2="152" y2="75" stroke="#0f172a" stroke-width="3"/>
+  <text x="172" y="45" font-size="14" font-weight="700">A</text>
+  <circle cx="348" cy="40" r="8" fill="#0f172a"/><line x1="348" y1="48" x2="348" y2="75" stroke="#0f172a" stroke-width="3"/>
+  <text x="328" y="45" font-size="14" font-weight="700">B</text>
+
+</svg>

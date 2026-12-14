@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 160" width="540" height="160">
+  <rect width="540" height="160" rx="14" fill="#ffffff"/>
+  <rect x="40" y="20" width="330" height="32" rx="3" fill="#deb887" stroke="#92400e" stroke-width="1.6"/>
+  <line x1="45" y1="30" x2="365" y2="30" stroke="#b45309" stroke-width="1" opacity="0.6"/>
+  <line x1="45" y1="42" x2="365" y2="42" stroke="#b45309" stroke-width="1" opacity="0.6"/>
+  <text x="205" y="72" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1e293b">1. Tahta</text>
+
+  <rect x="40" y="90" width="440" height="32" rx="3" fill="#deb887" stroke="#92400e" stroke-width="1.6"/>
+  <line x1="45" y1="100" x2="475" y2="100" stroke="#b45309" stroke-width="1" opacity="0.6"/>
+  <line x1="45" y1="112" x2="475" y2="112" stroke="#b45309" stroke-width="1" opacity="0.6"/>
+  <text x="260" y="142" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#1e293b">2. Tahta</text>
+</svg>

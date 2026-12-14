@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="480" height="220">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrRed" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="480" height="220" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- 1. Düzenek (short opener) -->
+  <rect x="20" y="16" width="210" height="186" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="125" y="36" text-anchor="middle" font-size="12" font-weight="700">1. Düzenek</text>
+  <rect x="92" y="110" width="66" height="75" rx="6" fill="#15803d"/>
+  <rect x="98" y="96" width="54" height="16" rx="4" fill="#eab308" stroke="#713f12"/>
+  <path d="M110 96 Q125 60 155 68 L175 50 L185 60 L150 96 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- 2. Düzenek (long opener) -->
+  <rect x="250" y="16" width="210" height="186" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="355" y="36" text-anchor="middle" font-size="12" font-weight="700">2. Düzenek</text>
+  <rect x="305" y="110" width="66" height="75" rx="6" fill="#15803d"/>
+  <rect x="311" y="96" width="54" height="16" rx="4" fill="#eab308" stroke="#713f12"/>
+  <polyline points="315,96 365,92 435,108" fill="none" stroke="#dc2626" stroke-width="12" stroke-linecap="round"/>
+  <polyline points="315,96 355,92" fill="none" stroke="#94a3b8" stroke-width="5"/>
+
+</svg>

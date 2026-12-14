@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 300" width="580" height="300">
+  <rect width="580" height="300" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- Sekil 1 + graph -->
+    <g transform="translate(20, 12)">
+      <rect x="20" y="20" width="52" height="66" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/>
+      <rect x="22" y="54" width="48" height="30" fill="#7dd3fc"/>
+      <text x="46" y="104" text-anchor="middle" font-size="12" font-weight="700">Şekil-1</text>
+      <line x1="112" y1="20" x2="112" y2="86" stroke="#475569" stroke-width="1.6"/>
+      <line x1="112" y1="86" x2="188" y2="86" stroke="#475569" stroke-width="1.6"/>
+      <line x1="112" y1="86" x2="176" y2="24" stroke="#dc2626" stroke-width="2.2"/>
+      <text x="112" y="14" text-anchor="middle" font-size="10.5" font-weight="700">Basınç</text>
+      <text x="192" y="90" font-size="10.5" font-weight="700">Zaman</text>
+    </g>
+    <!-- Sekil 2 (conical wide bottom) -->
+    <g transform="translate(274, 12)">
+      <polygon points="36,20 68,20 92,86 12,86" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/>
+      <polygon points="24,54 80,54 90,84 14,84" fill="#7dd3fc"/>
+      <text x="52" y="104" text-anchor="middle" font-size="12" font-weight="700">Şekil-2 (2. grup)</text>
+    </g>
+    <!-- Sekil 3 (conical narrow bottom) -->
+    <g transform="translate(426, 12)">
+      <polygon points="12,20 92,20 68,86 36,86" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/>
+      <polygon points="24,54 80,54 66,84 38,84" fill="#7dd3fc"/>
+      <text x="52" y="104" text-anchor="middle" font-size="12" font-weight="700">Şekil-3 (3. grup)</text>
+    </g>
+    <!-- Option curve pairs -->
+    <g transform="translate(40, 124)">
+      <text x="0" y="14" font-size="12.5" font-weight="800" fill="#1e293b">A)</text>
+      <line x1="22" y1="18" x2="22" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <line x1="22" y1="74" x2="82" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <path d="M22,74 Q48,70 72,22" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+      <text x="52" y="88" text-anchor="middle" font-size="10" font-weight="700">2. grup</text>
+      <line x1="108" y1="18" x2="108" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <line x1="108" y1="74" x2="168" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <path d="M108,74 Q134,70 158,22" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+      <text x="138" y="88" text-anchor="middle" font-size="10" font-weight="700">3. grup</text>
+    </g>
+    <g transform="translate(310, 124)">
+      <text x="0" y="14" font-size="12.5" font-weight="800" fill="#1e293b">B)</text>
+      <line x1="22" y1="18" x2="22" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <line x1="22" y1="74" x2="82" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <path d="M22,74 Q30,28 72,22" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+      <text x="52" y="88" text-anchor="middle" font-size="10" font-weight="700">2. grup</text>
+      <line x1="108" y1="18" x2="108" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <line x1="108" y1="74" x2="168" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <path d="M108,74 Q134,70 158,22" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+      <text x="138" y="88" text-anchor="middle" font-size="10" font-weight="700">3. grup</text>
+    </g>
+    <g transform="translate(40, 212)">
+      <text x="0" y="14" font-size="12.5" font-weight="800" fill="#1e293b">C)</text>
+      <line x1="22" y1="18" x2="22" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <line x1="22" y1="74" x2="82" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <path d="M22,74 Q30,28 72,22" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+      <text x="52" y="88" text-anchor="middle" font-size="10" font-weight="700">2. grup</text>
+      <line x1="108" y1="18" x2="108" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <line x1="108" y1="74" x2="168" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <path d="M108,74 Q116,28 158,22" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+      <text x="138" y="88" text-anchor="middle" font-size="10" font-weight="700">3. grup</text>
+    </g>
+    <g transform="translate(310, 212)">
+      <text x="0" y="14" font-size="12.5" font-weight="800" fill="#1e293b">D)</text>
+      <line x1="22" y1="18" x2="22" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <line x1="22" y1="74" x2="82" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <path d="M22,74 Q48,70 72,22" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+      <text x="52" y="88" text-anchor="middle" font-size="10" font-weight="700">2. grup</text>
+      <line x1="108" y1="18" x2="108" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <line x1="108" y1="74" x2="168" y2="74" stroke="#475569" stroke-width="1.4"/>
+      <path d="M108,74 Q116,28 158,22" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+      <text x="138" y="88" text-anchor="middle" font-size="10" font-weight="700">3. grup</text>
+    </g>
+  </g>
+</svg>

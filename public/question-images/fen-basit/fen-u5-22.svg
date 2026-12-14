@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" width="480" height="230">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrRed" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="480" height="230" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <rect x="20" y="16" width="210" height="94" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="32" y="36" font-size="13" font-weight="700">A)</text>
+  <line x1="80" y1="48" x2="175" y2="72" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+  <line x1="80" y1="72" x2="175" y2="48" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="115" cy="60" r="5" fill="#0f172a"/>
+  <text x="125" y="96" text-anchor="middle" font-size="13" font-weight="700">Pense</text>
+
+  <rect x="250" y="16" width="210" height="94" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="262" y="36" font-size="13" font-weight="700">B)</text>
+  <line x1="295" y1="62" x2="415" y2="62" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="355,64 345,80 365,80" fill="#475569"/>
+  <text x="355" y="98" text-anchor="middle" font-size="13" font-weight="700">Tahterevalli</text>
+
+  <rect x="20" y="122" width="210" height="94" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="32" y="142" font-size="13" font-weight="700">C)</text>
+  <polygon points="95,146 155,146 142,174 105,174" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+  <line x1="80" y1="154" x2="162" y2="182" stroke="#334155" stroke-width="3"/>
+  <circle cx="162" cy="182" r="10" fill="#475569"/>
+  <text x="125" y="206" text-anchor="middle" font-size="13" font-weight="700">El arabası</text>
+
+  <rect x="250" y="122" width="210" height="94" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="262" y="142" font-size="13" font-weight="700">D)</text>
+  <rect x="315" y="176" width="80" height="14" fill="#cbd5e1" stroke="#64748b"/>
+  <line x1="340" y1="176" x2="365" y2="132" stroke="#92400e" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="330,176 348,176 338,166" fill="#475569"/>
+  <text x="355" y="206" text-anchor="middle" font-size="13" font-weight="700">Keser</text>
+
+</svg>

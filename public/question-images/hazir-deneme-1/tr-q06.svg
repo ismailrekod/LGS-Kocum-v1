@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360">
+  <rect width="760" height="360" rx="14" fill="#ffffff"/>
+  <g transform="translate(16,14)">
+    <rect x="0" y="2" width="84" height="56" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <path d="M16,44 L18,28 L34,26 L44,34 L68,38 C72,40 72,47 66,47 L16,47 Z" fill="#1e3a8a" stroke="#172554" stroke-width="1.6"/><rect x="15" y="47" width="54" height="4" rx="1.5" fill="#172554"/>
+    <path d="M92,30 L118,30 M112,24 L120,30 L112,36" fill="none" stroke="#dc2626" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="130" y="2" width="598" height="56" rx="6" fill="#ffffff" stroke="#ef4444" stroke-width="1.6"/>
+    <text x="144" y="24" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Lacivert (Resmiyet) Ayakkabı:</text>
+    <text x="144" y="44" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#334155">Rutin işler, resmî prosedür ve kural neyse onu uygulamayı temsil eder.</text>
+  </g>
+  <g transform="translate(16,82)">
+    <rect x="0" y="2" width="84" height="56" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <path d="M16,44 L18,28 L34,26 L44,34 L68,38 C72,40 72,47 66,47 L16,47 Z" fill="#78350f" stroke="#451a03" stroke-width="1.6"/><rect x="15" y="47" width="54" height="4" rx="1.5" fill="#451a03"/>
+    <path d="M92,30 L118,30 M112,24 L120,30 L112,36" fill="none" stroke="#dc2626" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="130" y="2" width="598" height="56" rx="6" fill="#ffffff" stroke="#ef4444" stroke-width="1.6"/>
+    <text x="144" y="24" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Kahverengi (Toprak) Yürüyüş Ayakkabısı:</text>
+    <text x="144" y="44" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#334155">İnisiyatiften, esneklikten faydalanmayı temsil eder.</text>
+  </g>
+  <g transform="translate(16,150)">
+    <rect x="0" y="2" width="84" height="56" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <path d="M22,10 L42,10 L42,36 L66,42 C70,44 70,50 64,50 L20,50 Z" fill="#ea580c" stroke="#9a3412" stroke-width="1.8"/><rect x="19" y="50" width="48" height="4" rx="1.5" fill="#9a3412"/>
+    <path d="M92,30 L118,30 M112,24 L120,30 L112,36" fill="none" stroke="#dc2626" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="130" y="2" width="598" height="56" rx="6" fill="#ffffff" stroke="#ef4444" stroke-width="1.6"/>
+    <text x="144" y="24" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Turuncu (Alev–Acil Önlem/Tehlike) İtfaiyeci Çizmesi:</text>
+    <text x="144" y="44" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#334155">Tehlike, acil müdahale, güvenliği sağlamayı temsil eder.</text>
+  </g>
+  <g transform="translate(16,218)">
+    <rect x="0" y="2" width="84" height="56" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <ellipse cx="44" cy="40" rx="26" ry="11" fill="#f472b6" stroke="#db2777" stroke-width="1.6"/><path d="M24,36 C32,22 52,22 60,36" fill="#fbcfe8" stroke="#db2777" stroke-width="1.5"/>
+    <path d="M92,30 L118,30 M112,24 L120,30 L112,36" fill="none" stroke="#dc2626" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="130" y="2" width="598" height="56" rx="6" fill="#ffffff" stroke="#ef4444" stroke-width="1.6"/>
+    <text x="144" y="24" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Pembe (Rahat) Ev Terliği:</text>
+    <text x="144" y="44" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#334155">Anaçlık, samimiyet, insanları koruma, hassas davranmayı temsil eder.</text>
+  </g>
+  <g transform="translate(16,286)">
+    <rect x="0" y="2" width="84" height="56" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <path d="M22,10 L42,10 L42,36 L66,42 C70,44 70,50 64,50 L20,50 Z" fill="#7e22ce" stroke="#581c87" stroke-width="1.8"/><rect x="19" y="50" width="48" height="4" rx="1.5" fill="#581c87"/>
+    <path d="M92,30 L118,30 M112,24 L120,30 L112,36" fill="none" stroke="#dc2626" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="130" y="2" width="598" height="56" rx="6" fill="#ffffff" stroke="#ef4444" stroke-width="1.6"/>
+    <text x="144" y="24" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Mor (Güç/Yetki) Binici Çizmeleri:</text>
+    <text x="144" y="44" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" fill="#334155">Resmiyet, yetki ve otoriteyi temsil eder.</text>
+  </g>
+</svg>

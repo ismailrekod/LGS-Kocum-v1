@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" width="540" height="270">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="540" height="270" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <defs>
+    <marker id="arrN" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <rect x="170" y="16" width="200" height="34" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="270" y="38" text-anchor="middle" font-size="13" font-weight="700" fill="#0c4a6e">Atmosferdeki Azot (%78)</text>
+
+  <rect x="30" y="102" width="135" height="44" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+  <text x="97" y="121" text-anchor="middle" font-size="11.5" font-weight="700" fill="#78350f">Yıldırım / Şimşek</text>
+  <text x="97" y="137" text-anchor="middle" font-size="10.5" fill="#78350f">ve Azot Bağlama</text>
+
+  <rect x="200" y="102" width="140" height="44" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+  <text x="270" y="121" text-anchor="middle" font-size="12" font-weight="700" fill="#14532d">Bitkiler ve</text>
+  <text x="270" y="137" text-anchor="middle" font-size="12" font-weight="700" fill="#14532d">Tüketiciler</text>
+
+  <rect x="375" y="102" width="135" height="44" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.6"/>
+  <text x="442" y="121" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4c1d95">Denitrifikasyon</text>
+  <text x="442" y="137" text-anchor="middle" font-size="10.5" fill="#4c1d95">Bakterileri</text>
+
+  <rect x="85" y="200" width="160" height="46" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+  <text x="165" y="220" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9a3412">Azot Bağlayan</text>
+  <text x="165" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9a3412">Toprak Bakterileri</text>
+
+  <rect x="295" y="200" width="160" height="46" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="375" y="220" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7f1d1d">Ayrıştırıcılar ve</text>
+  <text x="375" y="236" text-anchor="middle" font-size="11" fill="#7f1d1d">Nitrifikasyon Bakterileri</text>
+
+  <!-- Flow arrows -->
+  <line x1="170" y1="36" x2="105" y2="96" stroke="#1e293b" stroke-width="2" marker-end="url(#arrN)"/>
+  <line x1="100" y1="146" x2="140" y2="194" stroke="#1e293b" stroke-width="2" marker-end="url(#arrN)"/>
+  <line x1="205" y1="200" x2="250" y2="152" stroke="#1e293b" stroke-width="2" marker-end="url(#arrN)"/>
+  <line x1="295" y1="146" x2="345" y2="194" stroke="#1e293b" stroke-width="2" marker-end="url(#arrN)"/>
+  <line x1="395" y1="200" x2="435" y2="152" stroke="#1e293b" stroke-width="2" marker-end="url(#arrN)"/>
+  <line x1="435" y1="102" x2="375" y2="48" stroke="#1e293b" stroke-width="2" marker-end="url(#arrN)"/>
+
+</svg>

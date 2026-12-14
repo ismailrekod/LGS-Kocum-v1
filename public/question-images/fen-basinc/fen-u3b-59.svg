@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" width="520" height="320">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="520" height="320" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- Graph -->
+  <line x1="165" y1="145" x2="165" y2="25" stroke="#334155" stroke-width="2"/>
+  <line x1="165" y1="145" x2="365" y2="145" stroke="#334155" stroke-width="2"/>
+  <text x="172" y="34" font-size="12" font-weight="700" fill="#0f172a">Sıvı Basıncı</text>
+  <text x="372" y="149" font-size="12" font-weight="700" fill="#0f172a">Zaman</text>
+  <path d="M 166 42 Q 190 120 330 136" fill="none" stroke="#0284c7" stroke-width="2.5"/>
+
+  <!-- A: widest top stepped down -->
+  <text x="35" y="195" font-size="14" font-weight="700" fill="#0f172a">A)</text>
+  <polygon points="62,185 152,185 152,208 134,208 134,230 116,230 116,250 98,250 98,230 80,230 80,208 62,208" fill="#bae6fd" stroke="#dc2626" stroke-width="1.5"/>
+  <!-- B: trapezoid wider at top -->
+  <text x="275" y="195" font-size="14" font-weight="700" fill="#0f172a">B)</text>
+  <polygon points="305,185 385,185 365,250 325,250" fill="#bae6fd" stroke="#dc2626" stroke-width="1.5"/>
+  <!-- C: trapezoid narrow at top, wide at bottom -->
+  <text x="35" y="280" font-size="14" font-weight="700" fill="#0f172a">C)</text>
+  <polygon points="88,258 126,258 148,308 66,308" fill="#bae6fd" stroke="#dc2626" stroke-width="1.5"/>
+  <!-- D: stepped narrow top, wide bottom -->
+  <text x="275" y="280" font-size="14" font-weight="700" fill="#0f172a">D)</text>
+  <polygon points="335,258 355,258 355,274 375,274 375,290 395,290 395,308 295,308 295,290 315,290 315,274 335,274" fill="#bae6fd" stroke="#dc2626" stroke-width="1.5"/>
+
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="480" height="320" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- U-tube top -->
+  <rect x="160" y="120" width="35" height="62" fill="#d8b4fe"/>
+  <rect x="285" y="55" width="35" height="127" fill="#bae6fd"/>
+  <path d="M 160 182 L 160 212 L 320 212 L 320 182 L 285 182 L 285 185 L 195 185 L 195 182 Z" fill="#f0abfc"/>
+  <!-- Outer U-tube -->
+  <polyline points="160,28 160,212 320,212 320,28" fill="none" stroke="#334155" stroke-width="2"/>
+  <polyline points="195,28 195,185 285,185 285,28" fill="none" stroke="#334155" stroke-width="2"/>
+  <!-- Horizontal gridlines every 25px from 182 up: 157, 132, 107, 82, 57 -->
+  <line x1="145" y1="182" x2="335" y2="182" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="145" y1="157" x2="335" y2="157" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="145" y1="132" x2="335" y2="132" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="145" y1="107" x2="335" y2="107" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="145" y1="82" x2="335" y2="82" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="145" y1="57" x2="335" y2="57" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="128" y="150" text-anchor="end" font-size="13" font-weight="700" fill="#7e22ce">Y (3h)</text>
+  <text x="342" y="122" font-size="13" font-weight="700" fill="#0369a1">X (5h)</text>
+  <!-- Points K, L, M -->
+  <circle cx="177" cy="182" r="3.5" fill="#dc2626"/>
+  <text x="177" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">K</text>
+  <circle cx="177" cy="157" r="3" fill="#dc2626"/>
+  <text x="177" y="150" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">L</text>
+  <circle cx="302" cy="157" r="3" fill="#dc2626"/>
+  <text x="302" y="150" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">M</text>
+
+  <!-- Torricelli X -->
+  <polygon points="55,255 185,255 162,298 78,298" fill="#bae6fd" stroke="#334155" stroke-width="1.5"/>
+  <rect x="110" y="218" width="20" height="68" rx="9" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <rect x="111" y="232" width="18" height="54" fill="#bae6fd"/>
+  <text x="142" y="248" font-size="12" font-weight="700" fill="#dc2626">hₓ</text>
+  <text x="92" y="290" font-size="13" font-weight="700" fill="#0f172a">X</text>
+
+  <!-- Torricelli Y -->
+  <polygon points="295,255 425,255 402,298 318,298" fill="#d8b4fe" stroke="#334155" stroke-width="1.5"/>
+  <rect x="350" y="218" width="20" height="68" rx="9" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <rect x="351" y="244" width="18" height="42" fill="#d8b4fe"/>
+  <text x="382" y="252" font-size="12" font-weight="700" fill="#dc2626">hᵧ</text>
+  <text x="332" y="290" font-size="13" font-weight="700" fill="#0f172a">Y</text>
+
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 310" width="540" height="310">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="540" height="310" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- Initial 2x2 -->
+  <text x="270" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Başlangıç Cismi</text>
+  <line x1="220" y1="84" x2="320" y2="84" stroke="#64748b" stroke-width="2"/>
+  <rect x="246" y="60" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="270" y="60" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="246" y="36" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="270" y="36" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/>
+
+  <!-- Merve -->
+  <text x="70" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Merve</text>
+  <line x1="25" y1="205" x2="125" y2="205" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="34" y="181" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="58" y="181" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="82" y="181" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="34" y="157" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="58" y="157" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/>
+  <text x="72" y="224" text-anchor="middle" font-size="11" fill="#475569">Yanına 1 kutu ekledi</text>
+
+  <!-- Enes -->
+  <text x="200" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Enes</text>
+  <line x1="160" y1="205" x2="245" y2="205" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="176" y="181" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="200" y="181" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="176" y="157" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/>
+  <text x="202" y="224" text-anchor="middle" font-size="11" fill="#475569">Üstten 1 kutu aldı</text>
+
+  <!-- Kerem -->
+  <text x="335" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Kerem</text>
+  <line x1="295" y1="205" x2="380" y2="205" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="311" y="181" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="335" y="181" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="311" y="157" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="335" y="157" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="311" y="133" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/>
+  <text x="335" y="224" text-anchor="middle" font-size="11" fill="#475569">Üstüne 1 kutu ekledi</text>
+
+  <!-- Sinan -->
+  <text x="465" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Sinan</text>
+  <line x1="425" y1="205" x2="505" y2="205" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="441" y="181" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="441" y="157" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/><rect x="465" y="157" width="24" height="24" fill="#d97706" fill-opacity="0.75" stroke="#78350f" stroke-width="1.8"/>
+  <text x="465" y="224" text-anchor="middle" font-size="11" fill="#475569">Alttan 1 kutu aldı</text>
+
+</svg>

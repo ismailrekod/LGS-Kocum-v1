@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 210" width="560" height="210">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="560" height="210" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <defs>
+    <pattern id="hatch46" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#dc2626" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <!-- Ground lines -->
+  <line x1="20" y1="158" x2="540" y2="158" stroke="#64748b" stroke-width="2"/>
+  <!-- Block I -->
+  <rect x="45" y="38" width="130" height="120" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <rect x="78" y="38" width="97" height="120" fill="url(#hatch46)" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="78" y1="38" x2="78" y2="158" stroke="#334155" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="110" y="182" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">I</text>
+  <!-- Block II -->
+  <rect x="215" y="38" width="130" height="120" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <polygon points="215,38 345,38 345,158" fill="url(#hatch46)" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="215" y1="38" x2="345" y2="158" stroke="#334155" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="280" y="182" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">II</text>
+  <!-- Block III -->
+  <rect x="385" y="38" width="130" height="120" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <rect x="385" y="38" width="130" height="60" fill="url(#hatch46)" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="385" y1="98" x2="515" y2="98" stroke="#334155" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="450" y="182" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">III</text>
+
+</svg>

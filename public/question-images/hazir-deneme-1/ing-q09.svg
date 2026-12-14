@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270">
+  <rect width="640" height="270" rx="14" fill="#ffffff"/>
+  <rect x="16" y="14" width="608" height="242" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="16" y="14" width="608" height="36" rx="8" fill="#334155"/>
+  <rect x="576" y="22" width="26" height="18" rx="3" fill="#e2e8f0"/>
+  <polyline points="576,22 589,33 602,22" fill="none" stroke="#334155" stroke-width="1.8"/>
+  <rect x="30" y="62" width="580" height="154" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="48" y="88" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Dear Rachel,</text>
+  <text x="48" y="114" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1e293b">I’m organizing a birthday party for my brother on Wednesday. It is going to start</text>
+  <text x="48" y="134" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1e293b">at 3 p.m. Larry and Pamela are also coming on that day. How about joining us? If</text>
+  <text x="48" y="154" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1e293b">you want, you can come with your sister, Emma.</text>
+  <text x="48" y="180" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1e293b">I hope you can come.</text>
+  <text x="48" y="204" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Love, Sally</text>
+  <rect x="520" y="224" width="90" height="24" rx="4" fill="#cbd5e1"/>
+  <text x="565" y="240" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">Reply</text>
+</svg>

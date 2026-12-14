@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520">
+  <rect width="760" height="520" rx="14" fill="#ffffff"/>
+  <rect x="14" y="14" width="732" height="492" rx="10" fill="#e6eeee" stroke="#cbd5e1"/>
+  <!-- subtle fairy chimneys at bottom -->
+  <path d="M14,430 L80,375 L130,395 L210,340 L270,388 L350,360 L420,400 L520,335 L600,378 L670,350 L746,405 L746,506 L14,506 Z" fill="#d3c5ba" opacity="0.55"/>
+  <!-- balloons -->
+  <g fill="#ea580c" opacity="0.85">
+    <ellipse cx="90" cy="365" rx="12" ry="15"/><rect x="86" y="382" width="8" height="6"/>
+    <ellipse cx="205" cy="342" rx="11" ry="14"/><rect x="201" y="358" width="8" height="6"/>
+    <ellipse cx="445" cy="390" rx="14" ry="18"/><rect x="440" y="410" width="10" height="7"/>
+    <ellipse cx="620" cy="362" rx="11" ry="14"/><rect x="616" y="378" width="8" height="6"/>
+  </g>
+  <!-- Title -->
+  <text x="34" y="50" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="800" fill="#0f172a">Kapadokya turist sayısında rekora koşuyor</text>
+  <text x="34" y="76" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Doğal, tarihî ve kültürel zenginlikleriyle UNESCO Dünya</text>
+  <text x="34" y="94" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Kültür Mirası Listesi’ndeki bölge, dünyanın çeşitli yerlerinden</text>
+  <text x="34" y="112" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">ziyaretçilerin ilgisini çekmeye devam ediyor.</text>
+
+  <!-- Right badge +13% -->
+  <circle cx="625" cy="70" r="34" fill="#f29b7c"/>
+  <circle cx="625" cy="70" r="22" fill="#ea580c"/>
+  <circle cx="625" cy="61" r="6" fill="#ffffff"/>
+  <path d="M615,82 L615,70 L635,70 L635,82" fill="#ffffff"/>
+  <text x="625" y="122" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1e293b">Ziyaretçi sayısı, geçen</text>
+  <text x="625" y="137" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#1e293b">yılın aynı dönemine göre</text>
+  <text x="625" y="158" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800" fill="#ea580c">%13 ARTTI</text>
+
+  <!-- Section header -->
+  <circle cx="52" cy="144" r="18" fill="#ea580c"/>
+  <text x="52" y="149" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">i</text>
+  <text x="80" y="150" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#ea580c">KAPADOKYA BÖLGESİNİ ZİYARET EDEN KİŞİ SAYISI</text>
+
+  <!-- Yearly bars -->
+  <line x1="72" y1="168" x2="72" y2="296" stroke="#ea580c" stroke-width="1.5"/>
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1e293b">
+    <circle cx="72" cy="182" r="3.5" fill="#ea580c"/><text x="88" y="187">2016 Ocak-Nisan</text><text x="260" y="187" font-weight="700">331 BİN 819</text><rect x="372" y="179" width="320" height="7" rx="3.5" fill="#f3d5c8"/><rect x="372" y="179" width="132" height="7" rx="3.5" fill="#ea580c"/>
+    <circle cx="72" cy="208" r="3.5" fill="#ea580c"/><text x="88" y="213">2017 Ocak-Nisan</text><text x="260" y="213" font-weight="700">365 BİN 275</text><rect x="372" y="205" width="320" height="7" rx="3.5" fill="#f3d5c8"/><rect x="372" y="205" width="146" height="7" rx="3.5" fill="#ea580c"/>
+    <circle cx="72" cy="234" r="3.5" fill="#ea580c"/><text x="88" y="239">2018 Ocak-Nisan</text><text x="260" y="239" font-weight="700">705 BİN 149</text><rect x="372" y="231" width="320" height="7" rx="3.5" fill="#f3d5c8"/><rect x="372" y="231" width="282" height="7" rx="3.5" fill="#ea580c"/>
+    <circle cx="72" cy="260" r="6" fill="none" stroke="#ea580c" stroke-width="2"/><circle cx="72" cy="260" r="3" fill="#ea580c"/><text x="88" y="265">2019 Ocak-Nisan</text><text x="260" y="265" font-weight="700">800 BİN 732</text><rect x="372" y="257" width="320" height="7" rx="3.5" fill="#ea580c"/>
+  </g>
+  <polyline points="72,296 580,296" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+  <!-- Months -->
+  <g text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+    <text x="160" y="284" font-size="13" fill="#1e293b">Ocak</text><circle cx="160" cy="306" r="18" fill="none" stroke="#ea580c" stroke-dasharray="3,2"/><circle cx="160" cy="306" r="12" fill="#ea580c"/><text x="160" y="340" font-size="13.5" font-weight="700" fill="#1e293b">123 BİN 244</text>
+    <text x="290" y="284" font-size="13" fill="#1e293b">Şubat</text><circle cx="290" cy="306" r="18" fill="none" stroke="#ea580c" stroke-dasharray="3,2"/><circle cx="290" cy="306" r="13" fill="#ea580c"/><text x="290" y="340" font-size="13.5" font-weight="700" fill="#1e293b">128 BİN 955</text>
+    <text x="425" y="284" font-size="13" fill="#1e293b">Mart</text><circle cx="425" cy="306" r="19" fill="none" stroke="#ea580c" stroke-dasharray="3,2"/><circle cx="425" cy="306" r="15" fill="#ea580c"/><text x="425" y="340" font-size="13.5" font-weight="700" fill="#1e293b">188 BİN 487</text>
+    <text x="580" y="284" font-size="13" fill="#1e293b">Nisan</text><circle cx="580" cy="306" r="20" fill="#ea580c"/><text x="580" y="340" font-size="13.5" font-weight="700" fill="#1e293b">360 BİN 46</text>
+  </g>
+
+  <!-- Bottom panel -->
+  <rect x="34" y="395" width="692" height="98" rx="8" fill="#ffffff" opacity="0.9"/>
+  <text x="54" y="420" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ea580c">OCAK-NİSAN DÖNEMİNDE BÖLGEDE EN ÇOK ZİYARET EDİLEN MEKÂNLAR</text>
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#1e293b">
+    <text x="54" y="443">Göreme Açık Hava Müzesi</text><text x="290" y="443" font-weight="700">362 BİN 897</text><rect x="405" y="435" width="290" height="7" rx="3.5" fill="#ea580c"/>
+    <text x="54" y="463">Kaymaklı Yer Altı Şehri</text><text x="290" y="463" font-weight="700">165 BİN 60</text><rect x="405" y="455" width="290" height="7" rx="3.5" fill="#f3d5c8"/><rect x="405" y="455" width="132" height="7" rx="3.5" fill="#ea580c"/>
+    <text x="54" y="483">Derinkuyu Yer Altı Şehri</text><text x="290" y="483" font-weight="700">118 BİN 932</text><rect x="405" y="475" width="290" height="7" rx="3.5" fill="#f3d5c8"/><rect x="405" y="475" width="95" height="7" rx="3.5" fill="#ea580c"/>
+  </g>
+</svg>

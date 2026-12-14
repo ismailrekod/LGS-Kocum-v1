@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 245" width="540" height="245">
+  <rect width="540" height="245" rx="14" fill="#ffffff"/>
+  <text x="270" y="26" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Tablo: Dairelerin Renklerine Göre Yarıçap Uzunlukları</text>
+  <rect x="30" y="38" width="480" height="192" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="200" y1="38" x2="200" y2="230" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="30" y1="74" x2="510" y2="74" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="30" y1="126" x2="510" y2="126" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="30" y1="178" x2="510" y2="178" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="115" y="61" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Renk</text>
+  <text x="355" y="61" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Yarıçap Uzunluğu (birim)</text>
+  <circle cx="115" cy="100" r="19" fill="#67e8f9"/>
+  <text x="355" y="106" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#0f172a">3,4 · 10<tspan dy="-6" font-size="11">−7</tspan></text>
+  <circle cx="115" cy="152" r="19" fill="#fb923c"/>
+  <text x="355" y="158" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#0f172a">0,028 · 10<tspan dy="-6" font-size="11">−3</tspan></text>
+  <circle cx="115" cy="204" r="19" fill="#ec4899"/>
+  <text x="355" y="210" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#0f172a">0,0016 · 10<tspan dy="-6" font-size="11">−4</tspan></text>
+</svg>

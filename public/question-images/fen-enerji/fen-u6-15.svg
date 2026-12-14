@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210" width="480" height="210">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="480" height="210" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <defs>
+    <marker id="arrBlk" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrGrnRef" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#16a34a"/>
+    </marker>
+  </defs>
+  <!-- White light beam -->
+  <line x1="28" y1="68" x2="112" y2="95" stroke="#1e293b" stroke-width="3" marker-end="url(#arrBlk)"/>
+  <text x="26" y="54" font-size="12" font-weight="700" fill="#334155">Beyaz Işık</text>
+  <!-- Prism -->
+  <polygon points="150,35 100,130 200,130" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+  <!-- Spectrum rays onto green leaf -->
+  <polygon points="168,70 292,115 292,126 171,78" fill="#ef4444"/>
+  <polygon points="171,78 292,126 292,135 174,86" fill="#f97316"/>
+  <polygon points="174,86 292,135 292,144 177,94" fill="#eab308"/>
+  <polygon points="177,94 292,144 292,154 180,102" fill="#22c55e"/>
+  <polygon points="180,102 292,154 292,163 183,110" fill="#3b82f6"/>
+  <polygon points="183,110 292,163 292,172 186,118" fill="#7c3aed"/>
+
+  <!-- Green leaf -->
+  <path d="M278 148 Q330 78 395 100 Q382 172 308 184 Q282 170 278 148Z" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+  <path d="M282 150 Q332 135 385 108" fill="none" stroke="#14532d" stroke-width="1.8"/>
+
+  <!-- Reflected green arrow -->
+  <line x1="335" y1="130" x2="435" y2="52" stroke="#16a34a" stroke-width="4" marker-end="url(#arrGrnRef)"/>
+  <text x="415" y="42" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">Yansıyan Yeşil Işık</text>
+
+</svg>

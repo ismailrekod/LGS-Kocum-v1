@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" width="520" height="140">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrRed" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="520" height="140" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- I -->
+  <rect x="20" y="18" width="145" height="90" rx="6" fill="#e2e8f0" stroke="#94a3b8"/>
+  <rect x="35" y="46" width="28" height="24" fill="#a855f7" stroke="#581c87"/>
+  <line x1="63" y1="58" x2="108" y2="58" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="84" y="48" text-anchor="middle" font-size="11" font-weight="700">40 N</text>
+  <line x1="35" y1="84" x2="130" y2="84" stroke="#64748b" stroke-dasharray="3,2"/>
+  <text x="82" y="100" text-anchor="middle" font-size="10.5">3 metre (yatay)</text>
+  <text x="92" y="126" text-anchor="middle" font-size="12" font-weight="700">I</text>
+
+  <!-- II -->
+  <rect x="188" y="18" width="145" height="90" rx="6" fill="#e2e8f0" stroke="#94a3b8"/>
+  <rect x="203" y="46" width="28" height="24" fill="#a855f7" stroke="#581c87"/>
+  <line x1="231" y1="58" x2="276" y2="58" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="252" y="48" text-anchor="middle" font-size="11" font-weight="700">60 N</text>
+  <line x1="203" y1="84" x2="298" y2="84" stroke="#64748b" stroke-dasharray="3,2"/>
+  <text x="250" y="100" text-anchor="middle" font-size="10.5">3 metre (yatay)</text>
+  <text x="260" y="126" text-anchor="middle" font-size="12" font-weight="700">II</text>
+
+  <!-- III -->
+  <rect x="356" y="18" width="145" height="90" rx="6" fill="#e2e8f0" stroke="#94a3b8"/>
+  <rect x="371" y="46" width="28" height="24" fill="#a855f7" stroke="#581c87"/>
+  <line x1="399" y1="58" x2="444" y2="58" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="420" y="48" text-anchor="middle" font-size="11" font-weight="700">40 N</text>
+  <line x1="371" y1="84" x2="478" y2="84" stroke="#64748b" stroke-dasharray="3,2"/>
+  <text x="424" y="100" text-anchor="middle" font-size="10.5">4 metre (yatay)</text>
+  <text x="428" y="126" text-anchor="middle" font-size="12" font-weight="700">III</text>
+
+</svg>

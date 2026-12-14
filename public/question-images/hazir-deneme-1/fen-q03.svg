@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" rx="14" fill="#ffffff"/>
+  <!-- Anatolia / Türkiye -->
+  <path d="M180,30 L248,26 L252,46 L185,50 Z" fill="#16a34a" stroke="#ffffff"/>
+  <!-- Middle East -->
+  <path d="M210,56 L266,60 L278,108 L234,114 Z" fill="#fb923c" stroke="#ffffff"/>
+  <!-- Africa silhouette -->
+  <path d="M98,64 L196,60 L226,118 L266,120 L254,160 L218,195 L188,244 L162,240 L152,188 L138,142 L92,130 L84,96 Z" fill="#facc15" stroke="#ffffff" stroke-width="1.5"/>
+  <!-- Colored country regions -->
+  <polygon points="216,118 258,120 244,144 214,140" fill="#eab308"/>
+  <polygon points="218,142 246,144 240,168 214,164" fill="#16a34a"/>
+  <polygon points="212,188 232,190 218,224 204,218" fill="#06b6d4"/>
+  <!-- Latitudes -->
+  <line x1="20" y1="90" x2="310" y2="90" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <line x1="20" y1="152" x2="310" y2="152" stroke="#0284c7" stroke-width="2" stroke-dasharray="5,3"/>
+  <line x1="20" y1="212" x2="310" y2="212" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#0284c7">
+    <text x="16" y="84">Yengeç</text><text x="16" y="106">dönencesi</text>
+    <text x="16" y="146">Ekvator</text>
+    <text x="16" y="206">Oğlak</text><text x="16" y="226">dönencesi</text>
+  </g>
+  <!-- Arrows & Country names -->
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#9333ea">
+    <line x1="234" y1="38" x2="300" y2="26" stroke="#1e293b" stroke-width="1.8"/><text x="306" y="30">Türkiye</text>
+    <line x1="238" y1="132" x2="300" y2="118" stroke="#1e293b" stroke-width="1.8"/><text x="306" y="122">Etiyopya</text>
+    <line x1="232" y1="158" x2="300" y2="174" stroke="#1e293b" stroke-width="1.8"/><text x="306" y="178">Kenya</text>
+    <line x1="218" y1="210" x2="292" y2="240" stroke="#1e293b" stroke-width="1.8"/><text x="298" y="244">Mozambik</text>
+  </g>
+</svg>

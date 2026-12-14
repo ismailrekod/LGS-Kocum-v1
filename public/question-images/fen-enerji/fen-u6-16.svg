@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="480" height="220">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="480" height="220" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Plant 1: 20 C -->
+  <polygon points="105,148 165,148 154,185 116,185" fill="#c2410c" stroke="#7c2d12" stroke-width="1.5"/>
+  <line x1="135" y1="148" x2="135" y2="34" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="114" cy="118" rx="18" ry="7" transform="rotate(-20 114 118)" fill="#16a34a"/>
+  <ellipse cx="156" cy="118" rx="18" ry="7" transform="rotate(20 156 118)" fill="#16a34a"/>
+  <ellipse cx="114" cy="92" rx="18" ry="7" transform="rotate(-20 114 92)" fill="#16a34a"/>
+  <ellipse cx="156" cy="92" rx="18" ry="7" transform="rotate(20 156 92)" fill="#16a34a"/>
+  <ellipse cx="116" cy="66" rx="16" ry="6.5" transform="rotate(-22 116 66)" fill="#22c55e"/>
+  <ellipse cx="154" cy="66" rx="16" ry="6.5" transform="rotate(22 154 66)" fill="#22c55e"/>
+  <ellipse cx="135" cy="36" rx="7" ry="14" fill="#22c55e"/>
+  <text x="135" y="208" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">20 °C</text>
+
+  <!-- Plant 2: 30 C -->
+  <polygon points="315,148 375,148 364,185 326,185" fill="#c2410c" stroke="#7c2d12" stroke-width="1.5"/>
+  <line x1="345" y1="148" x2="345" y2="34" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="324" cy="118" rx="18" ry="7" transform="rotate(-20 324 118)" fill="#16a34a"/>
+  <ellipse cx="366" cy="118" rx="18" ry="7" transform="rotate(20 366 118)" fill="#16a34a"/>
+  <ellipse cx="324" cy="92" rx="18" ry="7" transform="rotate(-20 324 92)" fill="#16a34a"/>
+  <ellipse cx="366" cy="92" rx="18" ry="7" transform="rotate(20 366 92)" fill="#16a34a"/>
+  <ellipse cx="326" cy="66" rx="16" ry="6.5" transform="rotate(-22 326 66)" fill="#22c55e"/>
+  <ellipse cx="364" cy="66" rx="16" ry="6.5" transform="rotate(22 364 66)" fill="#22c55e"/>
+  <ellipse cx="345" cy="36" rx="7" ry="14" fill="#22c55e"/>
+  <text x="345" y="208" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">30 °C</text>
+
+</svg>

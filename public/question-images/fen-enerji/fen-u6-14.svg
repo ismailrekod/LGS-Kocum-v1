@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 310" width="500" height="310">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="500" height="310" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <defs>
+    <marker id="arrYel" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#eab308"/>
+    </marker>
+    <marker id="arrGrn" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrRed2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrSky" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <!-- Sun -->
+  <circle cx="62" cy="54" r="30" fill="#fde047" stroke="#eab308" stroke-width="2"/>
+  <g stroke="#facc15" stroke-width="2.5">
+    <line x1="62" y1="14" x2="62" y2="20"/><line x1="62" y1="88" x2="62" y2="94"/>
+    <line x1="22" y1="54" x2="28" y2="54"/><line x1="96" y1="54" x2="102" y2="54"/>
+    <line x1="34" y1="26" x2="39" y2="31"/><line x1="85" y1="77" x2="90" y2="82"/>
+  </g>
+  <!-- Soil & Roots -->
+  <rect x="115" y="230" width="270" height="62" rx="10" fill="#d6b38c" stroke="#92400e" stroke-width="1.5"/>
+  <path d="M250 230 Q242 252 222 268 M250 230 Q258 255 280 272 M250 238 Q248 265 245 282" fill="none" stroke="#78350f" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Plant stem & leaves -->
+  <line x1="250" y1="230" x2="250" y2="88" stroke="#15803d" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="212" cy="175" rx="34" ry="14" transform="rotate(-18 212 175)" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+  <ellipse cx="288" cy="155" rx="34" ry="14" transform="rotate(18 288 155)" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+  <ellipse cx="215" cy="120" rx="30" ry="13" transform="rotate(-15 215 120)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
+  <ellipse cx="282" cy="105" rx="28" ry="12" transform="rotate(15 282 105)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
+  <circle cx="222" cy="138" r="8" fill="#ef4444"/><circle cx="290" cy="126" r="8" fill="#ef4444"/>
+
+  <!-- X: Sun rays to plant -->
+  <line x1="104" y1="62" x2="188" y2="96" stroke="#eab308" stroke-width="3" marker-end="url(#arrYel)"/>
+  <line x1="94" y1="80" x2="175" y2="112" stroke="#eab308" stroke-width="3" marker-end="url(#arrYel)"/>
+  <text x="152" y="64" font-size="16" font-weight="700" fill="#a16207">X</text>
+
+  <!-- Y: Output from leaf (leftward green arrow) -->
+  <path d="M192 145 L128 138" stroke="#16a34a" stroke-width="3" marker-end="url(#arrGrn)"/>
+  <text x="112" y="143" font-size="16" font-weight="700" fill="#15803d">Y</text>
+
+  <!-- Z: Input to leaf (rightward red arrow) -->
+  <path d="M128 192 L192 184" stroke="#dc2626" stroke-width="3" marker-end="url(#arrRed2)"/>
+  <text x="112" y="196" font-size="16" font-weight="700" fill="#b91c1c">Z</text>
+
+  <!-- T: Water from roots -->
+  <path d="M195 278 L235 245" stroke="#0284c7" stroke-width="3" marker-end="url(#arrSky)"/>
+  <path d="M305 278 L265 245" stroke="#0284c7" stroke-width="3" marker-end="url(#arrSky)"/>
+  <text x="176" y="284" font-size="16" font-weight="700" fill="#0369a1">T</text>
+
+</svg>

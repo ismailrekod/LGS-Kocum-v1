@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 310" width="540" height="310">
+  <defs>
+    <style>text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="0" y="0" width="540" height="310" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <defs>
+    <marker id="arrBlue" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <!-- Top row: Tilki, Baykuş, Gelincik -->
+  <rect x="40" y="24" width="110" height="44" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="95" y="51" text-anchor="middle" font-size="14" font-weight="700" fill="#9a3412">Tilki</text>
+
+  <rect x="215" y="24" width="110" height="44" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="270" y="51" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Baykuş</text>
+
+  <rect x="390" y="24" width="110" height="44" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="445" y="51" text-anchor="middle" font-size="14" font-weight="700" fill="#78350f">Gelincik</text>
+
+  <!-- Middle row: Böcek, Fare, Tavşan -->
+  <rect x="40" y="148" width="110" height="42" rx="10" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="95" y="174" text-anchor="middle" font-size="14" font-weight="700" fill="#312e81">Böcek</text>
+
+  <rect x="215" y="148" width="110" height="42" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="270" y="174" text-anchor="middle" font-size="14" font-weight="700" fill="#7f1d1d">Fare</text>
+
+  <rect x="390" y="148" width="110" height="42" rx="10" fill="#f3e8ff" stroke="#9333ea" stroke-width="2"/>
+  <text x="445" y="174" text-anchor="middle" font-size="14" font-weight="700" fill="#581c87">Tavşan</text>
+
+  <!-- Bottom: Otlar -->
+  <rect x="130" y="250" width="280" height="42" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="270" y="276" text-anchor="middle" font-size="14" font-weight="700" fill="#14532d">Otlar (Yeşil Bitkiler)</text>
+
+  <!-- Arrows from Otlar -->
+  <line x1="175" y1="250" x2="105" y2="195" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arrBlue)"/>
+  <line x1="270" y1="250" x2="270" y2="195" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arrBlue)"/>
+  <line x1="365" y1="250" x2="435" y2="195" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arrBlue)"/>
+
+  <!-- Arrows from Böcek -->
+  <line x1="95" y1="148" x2="95" y2="73" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arrBlue)"/>
+  <line x1="125" y1="148" x2="242" y2="73" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arrBlue)"/>
+
+  <!-- Arrows from Fare -->
+  <line x1="240" y1="148" x2="122" y2="73" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arrBlue)"/>
+  <line x1="300" y1="148" x2="418" y2="73" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arrBlue)"/>
+
+  <!-- Arrows from Tavşan -->
+  <line x1="395" y1="152" x2="152" y2="62" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arrBlue)"/>
+  <line x1="415" y1="148" x2="298" y2="73" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arrBlue)"/>
+  <line x1="445" y1="148" x2="445" y2="73" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arrBlue)"/>
+
+</svg>

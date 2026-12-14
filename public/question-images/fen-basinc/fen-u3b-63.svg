@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 175" width="480" height="175">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="480" height="175" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <rect x="30" y="25" width="420" height="58" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Footprint notches -->
+  <rect x="85" y="25" width="45" height="14" fill="#cbd5e1" stroke="#475569"/>
+  <rect x="215" y="25" width="45" height="26" fill="#cbd5e1" stroke="#475569"/>
+  <rect x="345" y="25" width="45" height="21" fill="#cbd5e1" stroke="#475569"/>
+  <text x="107" y="104" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Osman: 2 cm</text>
+  <text x="237" y="104" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Hüseyin: 3,5 cm</text>
+  <text x="367" y="104" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Burhan: 3 cm</text>
+  <!-- Hedik sizes -->
+  <ellipse cx="140" cy="140" rx="22" ry="12" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+  <text x="172" y="145" font-size="12" font-weight="600" fill="#78350f">50 cm</text>
+  <ellipse cx="245" cy="140" rx="27" ry="14" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+  <text x="282" y="145" font-size="12" font-weight="600" fill="#78350f">55 cm</text>
+  <ellipse cx="360" cy="140" rx="32" ry="16" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+  <text x="402" y="145" font-size="12" font-weight="600" fill="#78350f">60 cm</text>
+
+</svg>

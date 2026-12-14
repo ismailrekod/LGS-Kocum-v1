@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 100" width="740" height="100">
+  <rect width="740" height="100" rx="12" fill="#ffffff"/>
+  <!-- 1: Triangle -->
+  <polygon points="48,22 24,72 72,72" fill="#4f81bd"/>
+  <!-- 2: Cylinder -->
+  <rect x="96" y="28" width="44" height="44" fill="#4f81bd"/>
+  <ellipse cx="118" cy="28" rx="22" ry="7" fill="#7da7d9" stroke="#3b6598"/>
+  <ellipse cx="118" cy="72" rx="22" ry="7" fill="#4f81bd"/>
+  <!-- 3: Diamond -->
+  <polygon points="188,18 214,47 188,76 162,47" fill="#4f81bd"/>
+  <!-- 4: Crescent -->
+  <path d="M276,22 A28,28 0 1,0 276,72 A21,22 0 1,1 276,22 Z" fill="#4f81bd"/>
+  <!-- 5: Triangle (same as 1) -->
+  <polygon points="324,22 300,72 348,72" fill="#4f81bd"/>
+  <!-- 6: Sun / Starburst -->
+  <g transform="translate(398,47)" fill="#4f81bd">
+    <circle r="15"/>
+    <polygon points="-4,-18 4,-18 0,-30" transform="rotate(0)"/><polygon points="-4,-18 4,-18 0,-30" transform="rotate(45)"/><polygon points="-4,-18 4,-18 0,-30" transform="rotate(90)"/><polygon points="-4,-18 4,-18 0,-30" transform="rotate(135)"/><polygon points="-4,-18 4,-18 0,-30" transform="rotate(180)"/><polygon points="-4,-18 4,-18 0,-30" transform="rotate(225)"/><polygon points="-4,-18 4,-18 0,-30" transform="rotate(270)"/><polygon points="-4,-18 4,-18 0,-30" transform="rotate(315)"/>
+  </g>
+  <!-- 7: Trapezoid -->
+  <polygon points="454,28 496,28 506,72 444,72" fill="#4f81bd"/>
+  <!-- 8: Nested Squares -->
+  <rect x="524" y="24" width="46" height="46" fill="#4f81bd"/>
+  <rect x="536" y="36" width="22" height="22" fill="#7da7d9" stroke="#3b6598"/>
+  <!-- 9: Ring / Oval -->
+  <ellipse cx="634" cy="47" rx="34" ry="24" fill="none" stroke="#4f81bd" stroke-width="10"/>
+</svg>

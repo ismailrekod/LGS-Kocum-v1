@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 235" width="440" height="235">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="440" height="235" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- Launcher stand -->
+  <line x1="125" y1="210" x2="155" y2="145" stroke="#475569" stroke-width="3"/>
+  <line x1="215" y1="210" x2="185" y2="145" stroke="#475569" stroke-width="3"/>
+  <!-- Bottle rocket -->
+  <path d="M 145 72 Q 170 28 195 72 L 195 152 L 182 170 L 158 170 L 145 152 Z" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <polygon points="154,52 170,22 186,52" fill="#f97316" stroke="#c2410c" stroke-width="1.5"/>
+  <rect x="147" y="95" width="46" height="58" fill="#7dd3fc"/>
+  <!-- Cork & air pipe -->
+  <rect x="162" y="168" width="16" height="12" fill="#9333ea"/>
+  <rect x="168" y="65" width="4" height="122" fill="#94a3b8"/>
+  <!-- Pump hose -->
+  <path d="M 170 187 Q 230 212 315 212" fill="none" stroke="#475569" stroke-width="4"/>
+  <!-- Pump -->
+  <rect x="305" y="205" width="45" height="8" rx="3" fill="#334155"/>
+  <rect x="320" y="95" width="14" height="110" fill="#cbd5e1" stroke="#334155" stroke-width="1.8"/>
+  <rect x="325" y="68" width="4" height="27" fill="#475569"/>
+  <rect x="308" y="62" width="38" height="7" rx="3" fill="#1e293b"/>
+  <!-- Labels -->
+  <text x="215" y="55" font-size="12" font-weight="600" fill="#0f172a">← Pet şişe</text>
+  <text x="215" y="82" font-size="12" font-weight="600" fill="#0f172a">← Hava borusu</text>
+  <text x="215" y="124" font-size="12" font-weight="600" fill="#0369a1">← Su</text>
+  <text x="215" y="176" font-size="12" font-weight="600" fill="#7e22ce">← Tıpa</text>
+  <text x="358" y="148" font-size="12" font-weight="600" fill="#0f172a">Bisiklet pompası</text>
+
+</svg>

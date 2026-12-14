@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220">
+  <rect width="460" height="220" fill="#ffffff" rx="12"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <!-- Left pair -->
+    <g transform="translate(120, 14)">
+      <!-- Top jar inverted -->
+      <rect x="0" y="14" width="66" height="78" rx="10" fill="#e0f2fe" fill-opacity="0.5" stroke="#64748b" stroke-width="2"/>
+      <!-- Damp cloth ring -->
+      <rect x="-4" y="90" width="74" height="10" rx="4" fill="#d6d3d1" stroke="#78716c" stroke-width="1.4"/>
+      <!-- Bottom jar -->
+      <rect x="0" y="100" width="66" height="82" rx="10" fill="#e0f2fe" fill-opacity="0.5" stroke="#64748b" stroke-width="2"/>
+      <!-- Lit candle -->
+      <rect x="27" y="156" width="12" height="22" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+      <ellipse cx="33" cy="147" rx="4" ry="8" fill="#f97316"/>
+      <ellipse cx="33" cy="149" rx="2" ry="4" fill="#fde047"/>
+      <text x="-14" y="42" text-anchor="end" font-size="12" font-weight="700" fill="#1e293b">1. Kavanoz</text>
+      <text x="80" y="98" font-size="12" font-weight="700" fill="#1e293b">Nemli Bez</text>
+      <text x="-14" y="152" text-anchor="end" font-size="12" font-weight="700" fill="#1e293b">2. Kavanoz</text>
+      <text x="80" y="168" font-size="12" font-weight="700" fill="#1e293b">Mum</text>
+    </g>
+    <!-- Right pair with pull arrows -->
+    <g transform="translate(310, 14)">
+      <line x1="-18" y1="88" x2="-18" y2="20" stroke="#ea580c" stroke-width="3"/>
+      <polygon points="-18,12 -24,22 -12,22" fill="#ea580c"/>
+      <line x1="-18" y1="104" x2="-18" y2="174" stroke="#ea580c" stroke-width="3"/>
+      <polygon points="-18,182 -24,172 -12,172" fill="#ea580c"/>
+      <rect x="0" y="14" width="66" height="78" rx="10" fill="#e0f2fe" fill-opacity="0.5" stroke="#64748b" stroke-width="2"/>
+      <rect x="-4" y="90" width="74" height="10" rx="4" fill="#d6d3d1" stroke="#78716c" stroke-width="1.4"/>
+      <rect x="0" y="100" width="66" height="82" rx="10" fill="#e0f2fe" fill-opacity="0.5" stroke="#64748b" stroke-width="2"/>
+      <rect x="27" y="156" width="12" height="22" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+      <text x="33" y="198" text-anchor="middle" font-size="11.5" font-weight="700" fill="#475569">Ayrılmıyor</text>
+    </g>
+  </g>
+</svg>

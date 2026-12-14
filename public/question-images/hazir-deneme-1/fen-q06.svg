@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260">
+  <rect width="420" height="260" rx="14" fill="#ffffff"/>
+  <!-- Sun on left -->
+  <circle cx="10" cy="130" r="88" fill="#fde047" stroke="#f59e0b" stroke-width="6"/>
+  <text x="48" y="242" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Güneş</text>
+  <!-- Earth -->
+  <circle cx="220" cy="130" r="74" fill="#0284c7" stroke="#0369a1" stroke-width="1.5"/>
+  <path d="M185,78 Q225,70 250,100 Q245,140 218,165 Q195,140 185,78 Z" fill="#65a30d"/>
+  <line x1="154" y1="100" x2="286" y2="100" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <line x1="146" y1="130" x2="294" y2="130" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,3"/>
+  <line x1="154" y1="160" x2="286" y2="160" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <!-- Parallel rays from left -->
+  <line x1="72" y1="68" x2="152" y2="68" stroke="#f59e0b" stroke-width="4"/><polygon points="150,62 162,68 150,74" fill="#f59e0b"/><line x1="72" y1="130" x2="152" y2="130" stroke="#f59e0b" stroke-width="4"/><polygon points="150,124 162,130 150,136" fill="#f59e0b"/><line x1="72" y1="192" x2="152" y2="192" stroke="#f59e0b" stroke-width="4"/><polygon points="150,186 162,192 150,198" fill="#f59e0b"/>
+  <!-- Labels -->
+  <text x="220" y="42" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Kuzey Kutup Noktası</text>
+  <text x="304" y="100" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#0f172a">Yengeç dönencesi</text>
+  <text x="304" y="134" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626">Ekvator</text>
+  <text x="304" y="164" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" fill="#0f172a">Oğlak dönencesi</text>
+  <text x="220" y="226" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Güney Kutup Noktası</text>
+</svg>

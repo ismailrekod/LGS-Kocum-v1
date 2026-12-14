@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220">
+  <rect width="760" height="220" rx="14" fill="#ffffff"/>
+  <g transform="translate(14,12)">
+    <rect width="176" height="196" rx="6" fill="#f8fafc" stroke="#16a34a" stroke-width="1.8"/>
+    <rect width="26" height="26" rx="4" fill="#16a34a"/>
+    <text x="13" y="18" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">1</text>
+    <!-- Balloon -->
+    <ellipse cx="88" cy="66" rx="48" ry="50" fill="#ef4444" stroke="#334155" stroke-width="1.4"/>
+    <ellipse cx="88" cy="66" rx="28" ry="50" fill="#fde047"/>
+    <ellipse cx="88" cy="66" rx="11" ry="50" fill="#ef4444"/>
+    <line x1="74" y1="114" x2="78" y2="132" stroke="#334155" stroke-width="1.6"/>
+    <line x1="102" y1="114" x2="98" y2="132" stroke="#334155" stroke-width="1.6"/>
+    <rect x="75" y="132" width="26" height="14" rx="2" fill="#78350f"/>
+    <line x1="0" y1="154" x2="176" y2="154" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="88" y="180" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">5·10<tspan dy="-5" font-size="9.5">2</tspan><tspan dy="5"> + 4·10</tspan><tspan dy="-5" font-size="9.5">0</tspan><tspan dy="5"> + 2·10</tspan><tspan dy="-5" font-size="9.5">−1</tspan></text>
+  </g>
+  <g transform="translate(200,12)">
+    <rect width="176" height="196" rx="6" fill="#f8fafc" stroke="#16a34a" stroke-width="1.8"/>
+    <rect width="26" height="26" rx="4" fill="#16a34a"/>
+    <text x="13" y="18" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">2</text>
+    <!-- Balloon -->
+    <ellipse cx="88" cy="66" rx="48" ry="50" fill="#fb923c" stroke="#334155" stroke-width="1.4"/>
+    <ellipse cx="88" cy="66" rx="28" ry="50" fill="#fde68a"/>
+    <ellipse cx="88" cy="66" rx="11" ry="50" fill="#fb923c"/>
+    <line x1="74" y1="114" x2="78" y2="132" stroke="#334155" stroke-width="1.6"/>
+    <line x1="102" y1="114" x2="98" y2="132" stroke="#334155" stroke-width="1.6"/>
+    <rect x="75" y="132" width="26" height="14" rx="2" fill="#78350f"/>
+    <line x1="0" y1="154" x2="176" y2="154" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="88" y="180" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">5·10<tspan dy="-5" font-size="9.5">2</tspan><tspan dy="5"> + 4·10</tspan><tspan dy="-5" font-size="9.5">1</tspan><tspan dy="5"> + 2·10</tspan><tspan dy="-5" font-size="9.5">−1</tspan></text>
+  </g>
+  <g transform="translate(386,12)">
+    <rect width="176" height="196" rx="6" fill="#f8fafc" stroke="#16a34a" stroke-width="1.8"/>
+    <rect width="26" height="26" rx="4" fill="#16a34a"/>
+    <text x="13" y="18" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">3</text>
+    <!-- Balloon -->
+    <ellipse cx="88" cy="66" rx="48" ry="50" fill="#4d7c0f" stroke="#334155" stroke-width="1.4"/>
+    <ellipse cx="88" cy="66" rx="28" ry="50" fill="#bef264"/>
+    <ellipse cx="88" cy="66" rx="11" ry="50" fill="#4d7c0f"/>
+    <line x1="74" y1="114" x2="78" y2="132" stroke="#334155" stroke-width="1.6"/>
+    <line x1="102" y1="114" x2="98" y2="132" stroke="#334155" stroke-width="1.6"/>
+    <rect x="75" y="132" width="26" height="14" rx="2" fill="#78350f"/>
+    <line x1="0" y1="154" x2="176" y2="154" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="88" y="180" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">5·10<tspan dy="-5" font-size="9.5">2</tspan><tspan dy="5"> + 4·10</tspan><tspan dy="-5" font-size="9.5">−1</tspan><tspan dy="5"> + 2·10</tspan><tspan dy="-5" font-size="9.5">−2</tspan></text>
+  </g>
+  <g transform="translate(572,12)">
+    <rect width="176" height="196" rx="6" fill="#f8fafc" stroke="#16a34a" stroke-width="1.8"/>
+    <rect width="26" height="26" rx="4" fill="#16a34a"/>
+    <text x="13" y="18" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">4</text>
+    <!-- Balloon -->
+    <ellipse cx="88" cy="66" rx="48" ry="50" fill="#dc2626" stroke="#334155" stroke-width="1.4"/>
+    <ellipse cx="88" cy="66" rx="28" ry="50" fill="#38bdf8"/>
+    <ellipse cx="88" cy="66" rx="11" ry="50" fill="#dc2626"/>
+    <line x1="74" y1="114" x2="78" y2="132" stroke="#334155" stroke-width="1.6"/>
+    <line x1="102" y1="114" x2="98" y2="132" stroke="#334155" stroke-width="1.6"/>
+    <rect x="75" y="132" width="26" height="14" rx="2" fill="#78350f"/>
+    <line x1="0" y1="154" x2="176" y2="154" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="88" y="180" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">5·10<tspan dy="-5" font-size="9.5">1</tspan><tspan dy="5"> + 4·10</tspan><tspan dy="-5" font-size="9.5">0</tspan><tspan dy="5"> + 2·10</tspan><tspan dy="-5" font-size="9.5">−1</tspan></text>
+  </g>
+</svg>
