@@ -82,4 +82,5 @@ export const STORAGE_KEYS = {
   topics: 'lgs_kocum_topics_v1',
   studentName: 'lgs_kocum_student_name_v1',
   studentClientId: 'lgs_kocum_client_id_v1',
+  seenQuestions: 'lgs_kocum_seen_questions_v1',
 } as const;

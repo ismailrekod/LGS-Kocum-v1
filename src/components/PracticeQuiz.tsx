@@ -26,6 +26,15 @@ import {
   readStoredStudentName,
   saveStoredStudentName,
 } from '../lib/firebase';
+import {
+  type LgsExamPackage,
+  type PoolStatus,
+  clearSeenQuestionIds,
+  computePoolStatus,
+  createDistinctLgsPackage,
+  markQuestionsAsSeen,
+  readSeenQuestionIds,
+} from '../lib/questionHistory';
 import type {
   ExamRecord,
   LgsQuestion,
@@ -72,12 +81,6 @@ interface SessionResult {
   subjects: Partial<Record<SubjectKey, SubjectBreakdown>>;
 }
 
-interface LgsExamPackage {
-  id: number;
-  sozelQuestions: LgsQuestion[];
-  sayisalQuestions: LgsQuestion[];
-}
-
 interface TopicQuizResult {
   title: string;
   questions: LgsQuestion[];
@@ -112,29 +115,6 @@ function shuffleArray<T>(arr: T[]): T[] {
     [copy[i], copy[j]] = [copy[j], copy[i]];
   }
   return copy;
-}
-
-function createLgsPackage(pool: LgsQuestion[]): LgsExamPackage {
-  const pickFor = (subject: SubjectName, count: number): LgsQuestion[] =>
-    shuffleArray(pool.filter((q) => q.sub === subject)).slice(0, count);
-
-  const sozelQuestions = [
-    ...pickFor('Türkçe', 20),
-    ...pickFor('İnkılap Tarihi', 10),
-    ...pickFor('Din Kültürü', 10),
-    ...pickFor('İngilizce', 10),
-  ];
-
-  const sayisalQuestions = [
-    ...pickFor('Matematik', 20),
-    ...pickFor('Fen Bilimleri', 20),
-  ];
-
-  return {
-    id: Date.now(),
-    sozelQuestions,
-    sayisalQuestions,
-  };
 }
 
 function getTodayKey(): string {
@@ -227,14 +207,23 @@ export function PracticeQuiz({
   onNotify,
 }: PracticeQuizProps) {
   const [phase, setPhase] = useState<QuizPhase>('lobby');
-  const [examPkg, setExamPkg] = useState<LgsExamPackage>(() =>
-    createLgsPackage(LGS_QUESTIONS)
+  // One-time non-PII student nickname state
+  const [studentName, setStudentName] = useState<string>(() => readStoredStudentName());
+  const [seenIds, setSeenIds] = useState<string[]>(() =>
+    readSeenQuestionIds(readStoredStudentName())
   );
+  const initialBundle = useMemo(
+    () => createDistinctLgsPackage(LGS_QUESTIONS, readSeenQuestionIds(readStoredStudentName())),
+    []
+  );
+  const [examPkg, setExamPkg] = useState<LgsExamPackage>(() => initialBundle.pkg);
+  const [poolStatus, setPoolStatus] = useState<PoolStatus>(() => initialBundle.poolStatus);
   const [sozelResult, setSozelResult] = useState<SessionResult | null>(null);
   const [sayisalResult, setSayisalResult] = useState<SessionResult | null>(null);
   const [lastCompletedSession, setLastCompletedSession] =
     useState<SessionType | null>(null);
   const [confirmRegenOpen, setConfirmRegenOpen] = useState(false);
+  const [confirmHistoryResetOpen, setConfirmHistoryResetOpen] = useState(false);
 
   // Active 2-session exam state
   const [activeSession, setActiveSession] = useState<SessionType>('sozel');
@@ -251,8 +240,6 @@ export function PracticeQuiz({
   const savedPkgIdRef = useRef<number | null>(null);
   const loggedSessionsRef = useRef<Set<string>>(new Set());
 
-  // One-time non-PII student nickname state
-  const [studentName, setStudentName] = useState<string>(() => readStoredStudentName());
   const [pendingSession, setPendingSession] = useState<SessionType | null>(null);
   const [nameModalOpen, setNameModalOpen] = useState(false);
   const [nameDraft, setNameDraft] = useState('');
@@ -275,16 +262,31 @@ export function PracticeQuiz({
   const activeTotalSecs =
     activeSession === 'sozel' ? SOZEL_DURATION_SECS : SAYISAL_DURATION_SECS;
 
-  const launchExamSession = useCallback((session: SessionType) => {
-    setActiveSession(session);
-    setActiveAnswers({});
-    setCurrentIdx(0);
-    setRemainingSecs(
-      session === 'sozel' ? SOZEL_DURATION_SECS : SAYISAL_DURATION_SECS
-    );
-    setConfirmFinishOpen(false);
-    setPhase('active-session');
-  }, []);
+  const launchExamSession = useCallback(
+    (session: SessionType, pkgOverride?: LgsExamPackage, nameOverride?: string) => {
+      const targetPkg = pkgOverride || examPkg;
+      const targetName = nameOverride || readStoredStudentName() || studentName;
+      const sessionQs =
+        session === 'sozel' ? targetPkg.sozelQuestions : targetPkg.sayisalQuestions;
+      const updatedSeen = markQuestionsAsSeen(
+        targetName,
+        sessionQs.map((q) => q.id)
+      );
+      setSeenIds(updatedSeen);
+      setPoolStatus((prev) =>
+        computePoolStatus(LGS_QUESTIONS, updatedSeen, prev.cycledSubjects)
+      );
+      setActiveSession(session);
+      setActiveAnswers({});
+      setCurrentIdx(0);
+      setRemainingSecs(
+        session === 'sozel' ? SOZEL_DURATION_SECS : SAYISAL_DURATION_SECS
+      );
+      setConfirmFinishOpen(false);
+      setPhase('active-session');
+    },
+    [examPkg, studentName]
+  );
 
   const startExamSession = useCallback(
     (session: SessionType) => {
@@ -315,12 +317,27 @@ export function PracticeQuiz({
     }
     const saved = saveStoredStudentName(cleaned);
     setStudentName(saved);
+    const userSeen = readSeenQuestionIds(saved);
+    setSeenIds(userSeen);
+
+    let activeBundlePkg = examPkg;
+    if (!sozelResult && !sayisalResult) {
+      const rebuilt = createDistinctLgsPackage(LGS_QUESTIONS, userSeen);
+      activeBundlePkg = rebuilt.pkg;
+      setExamPkg(rebuilt.pkg);
+      setPoolStatus(rebuilt.poolStatus);
+    } else {
+      setPoolStatus((prev) =>
+        computePoolStatus(LGS_QUESTIONS, userSeen, prev.cycledSubjects)
+      );
+    }
+
     setNameModalOpen(false);
     setNameError('');
     if (pendingSession) {
       const target = pendingSession;
       setPendingSession(null);
-      launchExamSession(target);
+      launchExamSession(target, activeBundlePkg, saved);
     } else {
       onNotify(`Kullanıcı adı "${saved}" olarak güncellendi.`);
     }
@@ -494,7 +511,15 @@ export function PracticeQuiz({
   }, [launchRequest, onNotify]);
 
   const handleResetPackage = () => {
-    setExamPkg(createLgsPackage(LGS_QUESTIONS));
+    const activeName = readStoredStudentName() || studentName;
+    const latestSeen = readSeenQuestionIds(activeName);
+    const excludeCurrent = new Set(
+      [...examPkg.sozelQuestions, ...examPkg.sayisalQuestions].map((q) => q.id)
+    );
+    const nextBundle = createDistinctLgsPackage(LGS_QUESTIONS, latestSeen, excludeCurrent);
+    setSeenIds(latestSeen);
+    setExamPkg(nextBundle.pkg);
+    setPoolStatus(nextBundle.poolStatus);
     setSozelResult(null);
     setSayisalResult(null);
     setLastCompletedSession(null);
@@ -502,7 +527,32 @@ export function PracticeQuiz({
     setConfirmRegenOpen(false);
     savedPkgIdRef.current = null;
     setPhase('lobby');
-    onNotify('90 soruluk yeni rastgele LGS paketi hazırlandı.');
+    if (nextBundle.poolStatus.cycledSubjects.length > 0) {
+      onNotify(
+        'Yeni sorular azaldığı için bazı derslerde en eski sorulardan takviye yapılarak farklı bir paket hazırlandı.'
+      );
+    } else {
+      onNotify('Daha önce çözmediğin sorulardan 90 soruluk yeni LGS paketi hazırlandı.');
+    }
+  };
+
+  const handleResetQuestionHistory = () => {
+    const activeName = readStoredStudentName() || studentName;
+    clearSeenQuestionIds(activeName);
+    const excludeCurrent = new Set(
+      [...examPkg.sozelQuestions, ...examPkg.sayisalQuestions].map((q) => q.id)
+    );
+    const nextBundle = createDistinctLgsPackage(LGS_QUESTIONS, [], excludeCurrent);
+    setSeenIds([]);
+    setExamPkg(nextBundle.pkg);
+    setPoolStatus(nextBundle.poolStatus);
+    setSozelResult(null);
+    setSayisalResult(null);
+    setLastCompletedSession(null);
+    setActiveAnswers({});
+    setConfirmHistoryResetOpen(false);
+    savedPkgIdRef.current = null;
+    onNotify('Çözülen soru geçmişi sıfırlandı ve tüm havuzdan yeni paket hazırlandı.');
   };
 
   const completeTopicQuiz = () => {
@@ -1717,29 +1767,47 @@ export function PracticeQuiz({
             LGS Tam Deneme Paketi
           </h2>
           <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">
-            {LGS_QUESTIONS.length} doğrulanmış soruluk havuzdan otomatik rastgele 90
+            {LGS_QUESTIONS.length} doğrulanmış soruluk havuzdan daha önce çözmediğin 90
             soru seçildi · Tek birleşik MEB LGS puanı hesaplanır.
           </p>
-          {studentName && (
-            <div className="mt-1.5 flex items-center gap-2 text-xs text-slate-600 dark:text-slate-300">
-              <User className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
-              <span>
-                Kullanıcı: <strong className="font-semibold">{studentName}</strong>
+          <div className="mt-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-slate-600 dark:text-slate-300">
+            <span className="font-mono-num">
+              Yeni soru havuzu:{' '}
+              <strong className="font-semibold text-slate-900 dark:text-slate-100">
+                {poolStatus.unseenTotal} / {poolStatus.totalQuestions}
+              </strong>{' '}
+              ({poolStatus.remainingFullExams} tam yeni deneme)
+            </span>
+            {studentName && (
+              <span className="inline-flex items-center gap-1.5">
+                <User className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
+                <span>
+                  Kullanıcı: <strong className="font-semibold">{studentName}</strong>
+                </span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPendingSession(null);
+                    setNameDraft(studentName);
+                    setNameError('');
+                    setNameModalOpen(true);
+                  }}
+                  className="text-indigo-600 dark:text-indigo-400 hover:underline font-semibold"
+                >
+                  Değiştir
+                </button>
               </span>
+            )}
+            {seenIds.length > 0 && (
               <button
                 type="button"
-                onClick={() => {
-                  setPendingSession(null);
-                  setNameDraft(studentName);
-                  setNameError('');
-                  setNameModalOpen(true);
-                }}
-                className="text-indigo-600 dark:text-indigo-400 hover:underline font-semibold"
+                onClick={() => setConfirmHistoryResetOpen(true)}
+                className="text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 underline"
               >
-                Değiştir
+                Soru Geçmişini Sıfırla
               </button>
-            </div>
-          )}
+            )}
+          </div>
         </div>
 
         <button
@@ -1757,6 +1825,31 @@ export function PracticeQuiz({
           Yeni Rastgele Paket Hazırla
         </button>
       </div>
+
+      {confirmHistoryResetOpen && (
+        <div className="rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/70 px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+          <span className="text-xs sm:text-sm font-medium text-slate-800 dark:text-slate-200">
+            Şimdiye kadar karşına çıkan {seenIds.length} soruluk geçmiş temizlenip tüm havuz
+            tekrar açılacak. Onaylıyor musun?
+          </span>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setConfirmHistoryResetOpen(false)}
+              className="h-8 px-3 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200"
+            >
+              Vazgeç
+            </button>
+            <button
+              type="button"
+              onClick={handleResetQuestionHistory}
+              className="h-8 px-3 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold"
+            >
+              Evet, Geçmişi Sıfırla
+            </button>
+          </div>
+        </div>
+      )}
 
       {confirmRegenOpen && (
         <div className="rounded-xl border border-amber-300 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/40 px-4 py-3 flex flex-wrap items-center justify-between gap-3">

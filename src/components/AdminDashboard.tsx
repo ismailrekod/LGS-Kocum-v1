@@ -13,7 +13,6 @@ import {
   Users,
 } from 'lucide-react';
 import {
-  ADMIN_EMAIL,
   deleteAdminAttempt,
   isVerifiedAdminUser,
   signInAdminWithGoogle,
@@ -396,10 +395,6 @@ export function AdminDashboard({ onNotify }: AdminDashboardProps) {
             <h1 className="text-lg font-bold text-slate-900 dark:text-slate-100">
               Yönetici Paneli Girişi
             </h1>
-            <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
-              Tüm öğrencilerin deneme istatistiklerini ve loglarını görüntülemek için
-              yetkili Google hesabınla giriş yap.
-            </p>
           </div>
         </div>
 
@@ -418,11 +413,6 @@ export function AdminDashboard({ onNotify }: AdminDashboardProps) {
           <LogIn className="w-4 h-4" />
           {signingIn ? 'Giriş Yapılıyor...' : 'Google ile Yönetici Girişi Yap'}
         </button>
-
-        <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-          Öğrenciler kendi cihazlarında yalnızca kendi denemelerini görür; bulut
-          kayıtlarına yalnızca yetkili yönetici hesabı ({ADMIN_EMAIL}) erişebilir.
-        </p>
       </div>
     );
   }
@@ -435,8 +425,7 @@ export function AdminDashboard({ onNotify }: AdminDashboardProps) {
         </h1>
         <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
           Şu an <strong className="font-semibold">{authState.user.email}</strong>{' '}
-          hesabı ile oturum açık. Bu panel yalnızca yönetici hesabı ({ADMIN_EMAIL})
-          için yetkilendirilmiştir.
+          hesabı ile oturum açık. Bu hesap yönetici paneli için yetkili değil.
         </p>
         <button
           type="button"
