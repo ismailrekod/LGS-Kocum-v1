@@ -1,0 +1,133 @@
+{
+  "entities": {
+    "ExamAttempt": {
+      "title": "ExamAttempt",
+      "description": "Immutable student mock-exam telemetry record written upon completing a Sözel, Sayısal, or combined Tam LGS exam.",
+      "type": "object",
+      "properties": {
+        "clientId": {
+          "type": "string",
+          "description": "Randomly generated anonymous browser identifier stored in localStorage.",
+          "minLength": 8,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_-]+$"
+        },
+        "studentName": {
+          "type": "string",
+          "description": "Student chosen nickname or display name without any personal data.",
+          "minLength": 2,
+          "maxLength": 40
+        },
+        "mode": {
+          "type": "string",
+          "description": "Completed exam session mode.",
+          "enum": ["sozel", "sayisal", "tam"]
+        },
+        "packageId": {
+          "type": "string",
+          "description": "Identifier linking Sözel, Sayısal, and Tam LGS runs from the same generated exam package.",
+          "minLength": 4,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_-]+$"
+        },
+        "correct": {
+          "type": "integer",
+          "description": "Total correct answers."
+        },
+        "wrong": {
+          "type": "integer",
+          "description": "Total wrong answers."
+        },
+        "blank": {
+          "type": "integer",
+          "description": "Total blank answers."
+        },
+        "totalQ": {
+          "type": "integer",
+          "description": "Total question count (50 for Sözel, 40 for Sayısal, 90 for Tam)."
+        },
+        "net": {
+          "type": "number",
+          "description": "Total net score."
+        },
+        "sozelNet": {
+          "type": "number",
+          "description": "Sözel section net score."
+        },
+        "sayisalNet": {
+          "type": "number",
+          "description": "Sayısal section net score."
+        },
+        "score": {
+          "type": "number",
+          "description": "Combined MEB LGS score (100-500 for Tam LGS, 0 for single-session logs)."
+        },
+        "durationSecs": {
+          "type": "integer",
+          "description": "Duration spent in seconds."
+        },
+        "subjects": {
+          "type": "object",
+          "description": "Per-subject breakdown map containing tr, ink, din, ing, mat, and fen stats."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the exam attempt was recorded."
+        }
+      },
+      "required": [
+        "clientId",
+        "studentName",
+        "mode",
+        "packageId",
+        "correct",
+        "wrong",
+        "blank",
+        "totalQ",
+        "net",
+        "sozelNet",
+        "sayisalNet",
+        "score",
+        "durationSecs",
+        "subjects",
+        "createdAt"
+      ]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized administrator registry document keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Verified administrator email address.",
+          "minLength": 5,
+          "maxLength": 120
+        },
+        "role": {
+          "type": "string",
+          "description": "Role label.",
+          "enum": ["admin"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the admin record was added."
+        }
+      },
+      "required": ["email", "role", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/exam_attempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/ExamAttempt" },
+      "description": "Write-once student mock exam logs; readable, listable, and deletable exclusively by verified admins."
+    },
+    "/admins/{uid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Optional explicit admin registry readable only by verified admins."
+    }
+  }
+}

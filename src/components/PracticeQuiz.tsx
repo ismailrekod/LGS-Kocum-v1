@@ -12,6 +12,7 @@ import {
   Play,
   RotateCcw,
   Shuffle,
+  User,
   X,
   XCircle,
   ZoomIn,
@@ -19,6 +20,12 @@ import {
 import { SUBJECTS, SUB_TO_ID, TOPICS_DATA } from '../data/curriculum';
 import { MEB_PROFILES, calculateMebScore } from '../data/mebScoring';
 import { LGS_QUESTIONS } from '../data/questions';
+import {
+  getOrCreateClientId,
+  logExamAttemptToCloud,
+  readStoredStudentName,
+  saveStoredStudentName,
+} from '../lib/firebase';
 import type {
   ExamRecord,
   LgsQuestion,
@@ -242,6 +249,14 @@ export function PracticeQuiz({
     null
   );
   const savedPkgIdRef = useRef<number | null>(null);
+  const loggedSessionsRef = useRef<Set<string>>(new Set());
+
+  // One-time non-PII student nickname state
+  const [studentName, setStudentName] = useState<string>(() => readStoredStudentName());
+  const [pendingSession, setPendingSession] = useState<SessionType | null>(null);
+  const [nameModalOpen, setNameModalOpen] = useState(false);
+  const [nameDraft, setNameDraft] = useState('');
+  const [nameError, setNameError] = useState('');
 
   // Topic-only practice mode (launched from Konular tab)
   const [topicTitle, setTopicTitle] = useState('');
@@ -260,19 +275,56 @@ export function PracticeQuiz({
   const activeTotalSecs =
     activeSession === 'sozel' ? SOZEL_DURATION_SECS : SAYISAL_DURATION_SECS;
 
+  const launchExamSession = useCallback((session: SessionType) => {
+    setActiveSession(session);
+    setActiveAnswers({});
+    setCurrentIdx(0);
+    setRemainingSecs(
+      session === 'sozel' ? SOZEL_DURATION_SECS : SAYISAL_DURATION_SECS
+    );
+    setConfirmFinishOpen(false);
+    setPhase('active-session');
+  }, []);
+
   const startExamSession = useCallback(
     (session: SessionType) => {
-      setActiveSession(session);
-      setActiveAnswers({});
-      setCurrentIdx(0);
-      setRemainingSecs(
-        session === 'sozel' ? SOZEL_DURATION_SECS : SAYISAL_DURATION_SECS
-      );
-      setConfirmFinishOpen(false);
-      setPhase('active-session');
+      const existing = readStoredStudentName() || studentName;
+      if (existing && existing.trim().length >= 2) {
+        if (!studentName) setStudentName(existing);
+        launchExamSession(session);
+        return;
+      }
+      setPendingSession(session);
+      setNameDraft('');
+      setNameError('');
+      setNameModalOpen(true);
     },
-    []
+    [launchExamSession, studentName]
   );
+
+  const handleSaveNicknameAndContinue = (e: React.FormEvent) => {
+    e.preventDefault();
+    const cleaned = nameDraft.replace(/\s+/g, ' ').trim();
+    if (cleaned.length < 2) {
+      setNameError('En az 2 karakterlik bir kullanıcı adı yazmalısın.');
+      return;
+    }
+    if (cleaned.length > 40) {
+      setNameError('Kullanıcı adı en fazla 40 karakter olabilir.');
+      return;
+    }
+    const saved = saveStoredStudentName(cleaned);
+    setStudentName(saved);
+    setNameModalOpen(false);
+    setNameError('');
+    if (pendingSession) {
+      const target = pendingSession;
+      setPendingSession(null);
+      launchExamSession(target);
+    } else {
+      onNotify(`Kullanıcı adı "${saved}" olarak güncellendi.`);
+    }
+  };
 
   const finishActiveSession = useCallback(
     (timedOut = false) => {
@@ -310,6 +362,41 @@ export function PracticeQuiz({
         );
       }
 
+      const activeNick = (readStoredStudentName() || studentName || 'Misafir').slice(0, 40);
+      const clientToken = getOrCreateClientId();
+      const packageId = `pkg_${examPkg.id}`;
+      const sessionKey = `${examPkg.id}_${activeSession}`;
+
+      if (!loggedSessionsRef.current.has(sessionKey)) {
+        loggedSessionsRef.current.add(sessionKey);
+        const sessionSubjects: Record<SubjectKey, SubjectBreakdown> = {
+          tr: graded.subjects.tr || { d: 0, y: 0, net: 0 },
+          ink: graded.subjects.ink || { d: 0, y: 0, net: 0 },
+          din: graded.subjects.din || { d: 0, y: 0, net: 0 },
+          ing: graded.subjects.ing || { d: 0, y: 0, net: 0 },
+          mat: graded.subjects.mat || { d: 0, y: 0, net: 0 },
+          fen: graded.subjects.fen || { d: 0, y: 0, net: 0 },
+        };
+        void logExamAttemptToCloud({
+          clientId: clientToken,
+          studentName: activeNick,
+          mode: activeSession,
+          packageId,
+          correct: graded.correct,
+          wrong: graded.wrong,
+          blank: graded.blank,
+          totalQ: questions.length,
+          net: graded.net,
+          sozelNet: activeSession === 'sozel' ? graded.net : 0,
+          sayisalNet: activeSession === 'sayisal' ? graded.net : 0,
+          score: 0,
+          durationSecs: usedSecs,
+          subjects: sessionSubjects,
+        }).catch(() => {
+          // Offline / network errors should never interrupt the student's exam
+        });
+      }
+
       if (nextSozel && nextSayisal) {
         if (savedPkgIdRef.current !== examPkg.id) {
           savedPkgIdRef.current = examPkg.id;
@@ -332,6 +419,24 @@ export function PracticeQuiz({
             sourceType: 'Deneme Yap',
             subjects: subjectBreakdowns,
           });
+          void logExamAttemptToCloud({
+            clientId: clientToken,
+            studentName: activeNick,
+            mode: 'tam',
+            packageId,
+            correct: nextSozel.correct + nextSayisal.correct,
+            wrong: nextSozel.wrong + nextSayisal.wrong,
+            blank: nextSozel.blank + nextSayisal.blank,
+            totalQ: 90,
+            net: meb.totalNet,
+            sozelNet: meb.sozelNet,
+            sayisalNet: meb.sayisalNet,
+            score: meb.score,
+            durationSecs: nextSozel.durationUsedSecs + nextSayisal.durationUsedSecs,
+            subjects: subjectBreakdowns,
+          }).catch(() => {
+            // Keep local save working even if offline
+          });
           onNotify('Tam LGS sonucu Kayıtlı Denemeler tablosuna otomatik eklendi.');
         }
         setReviewFilter('all');
@@ -348,6 +453,7 @@ export function PracticeQuiz({
       remainingSecs,
       sayisalResult,
       sozelResult,
+      studentName,
     ]
   );
 
@@ -1614,6 +1720,26 @@ export function PracticeQuiz({
             {LGS_QUESTIONS.length} doğrulanmış soruluk havuzdan otomatik rastgele 90
             soru seçildi · Tek birleşik MEB LGS puanı hesaplanır.
           </p>
+          {studentName && (
+            <div className="mt-1.5 flex items-center gap-2 text-xs text-slate-600 dark:text-slate-300">
+              <User className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
+              <span>
+                Kullanıcı: <strong className="font-semibold">{studentName}</strong>
+              </span>
+              <button
+                type="button"
+                onClick={() => {
+                  setPendingSession(null);
+                  setNameDraft(studentName);
+                  setNameError('');
+                  setNameModalOpen(true);
+                }}
+                className="text-indigo-600 dark:text-indigo-400 hover:underline font-semibold"
+              >
+                Değiştir
+              </button>
+            </div>
+          )}
         </div>
 
         <button
@@ -1786,6 +1912,100 @@ export function PracticeQuiz({
         beklemede kalır; iki bölüm de tamamlandığında hem bölüm özetleri ayrı
         görünür hem de tek resmî MEB LGS puanı hesaplanır.
       </div>
+
+      {nameModalOpen && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="student-nick-title"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/70 p-4"
+        >
+          <form
+            onSubmit={handleSaveNicknameAndContinue}
+            className="w-full max-w-md rounded-2xl bg-white dark:bg-[#131C2E] border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-2xl space-y-4"
+          >
+            <div className="flex items-start justify-between gap-3">
+              <div>
+                <h3
+                  id="student-nick-title"
+                  className="text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100"
+                >
+                  {pendingSession ? 'Denemeye Başlamadan Önce' : 'Kullanıcı Adını Düzenle'}
+                </h3>
+                <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">
+                  Kişisel bilgi, e-posta veya şifre gerekmez. Sadece 1 kereye mahsus
+                  bu cihazda kullanılacak bir kullanıcı adı ya da rumuz girmen yeterli.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  setNameModalOpen(false);
+                  setPendingSession(null);
+                  setNameError('');
+                }}
+                aria-label="Kapat"
+                className="h-8 w-8 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-500 hover:text-slate-900 dark:hover:text-slate-100 inline-flex items-center justify-center shrink-0"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            <div className="space-y-1.5">
+              <label
+                htmlFor="student-nickname-input"
+                className="block text-xs font-semibold text-slate-700 dark:text-slate-300"
+              >
+                Kullanıcı Adı / Rumuz
+              </label>
+              <input
+                id="student-nickname-input"
+                type="text"
+                autoFocus
+                minLength={2}
+                maxLength={40}
+                value={nameDraft}
+                onChange={(e) => {
+                  setNameDraft(e.target.value);
+                  if (nameError) setNameError('');
+                }}
+                placeholder="Örn: Zeynep8A veya Kartal07"
+                className="w-full h-11 px-3.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/70 text-sm text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+              />
+              {nameError && (
+                <p className="text-xs font-medium text-rose-600 dark:text-rose-400">
+                  {nameError}
+                </p>
+              )}
+            </div>
+
+            <div className="flex items-center justify-end gap-2 pt-1">
+              <button
+                type="button"
+                onClick={() => {
+                  setNameModalOpen(false);
+                  setPendingSession(null);
+                  setNameError('');
+                }}
+                className="h-10 px-4 rounded-xl border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800"
+              >
+                Vazgeç
+              </button>
+              <button
+                type="submit"
+                className="h-10 px-5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5"
+              >
+                <Play className="w-4 h-4" />
+                {pendingSession
+                  ? pendingSession === 'sozel'
+                    ? 'Kaydet ve Sözel Başlat'
+                    : 'Kaydet ve Sayısal Başlat'
+                  : 'Kaydet'}
+              </button>
+            </div>
+          </form>
+        </div>
+      )}
     </div>
   );
 }

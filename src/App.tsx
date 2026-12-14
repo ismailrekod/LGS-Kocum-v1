@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Moon, Sun } from 'lucide-react';
+import { Moon, Shield, Sun } from 'lucide-react';
+import { AdminDashboard } from './components/AdminDashboard';
 import { CountdownStrip } from './components/CountdownStrip';
 import { OfflineBanner, PWAInstallButton } from './components/PWAInstallButton';
 import { PracticeQuiz, type QuizLaunchRequest } from './components/PracticeQuiz';
@@ -189,11 +190,26 @@ export default function App() {
             <PWAInstallButton />
             <button
               type="button"
+              onClick={() =>
+                setActiveTab((prev) => (prev === 'yonetim' ? 'puan' : 'yonetim'))
+              }
+              aria-pressed={activeTab === 'yonetim'}
+              className={`h-9 px-3 rounded-lg border text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0 ${
+                activeTab === 'yonetim'
+                  ? 'border-indigo-600 bg-indigo-600 text-white dark:border-indigo-500 dark:bg-indigo-500'
+                  : 'border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200'
+              }`}
+            >
+              <Shield className="w-4 h-4" />
+              <span className="hidden sm:inline">Yönetim</span>
+            </button>
+            <button
+              type="button"
               onClick={() => setIsDark((d) => !d)}
               className="h-9 px-3.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 inline-flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0"
             >
               {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
-              <span>{isDark ? 'Aydınlık' : 'Karanlık'}</span>
+              <span className="hidden sm:inline">{isDark ? 'Aydınlık' : 'Karanlık'}</span>
             </button>
           </div>
         </div>
@@ -223,7 +239,7 @@ export default function App() {
       </header>
 
       <main className="max-w-6xl mx-auto px-4 sm:px-6 py-5 sm:py-6 space-y-6">
-        <CountdownStrip />
+        {activeTab !== 'yonetim' && <CountdownStrip />}
 
         <section className={activeTab === 'puan' ? 'block' : 'hidden'}>
           <ScoreCalculator
@@ -264,6 +280,12 @@ export default function App() {
             onStartTopicQuiz={handleStartTopicQuiz}
           />
         </section>
+
+        {activeTab === 'yonetim' && (
+          <section>
+            <AdminDashboard onNotify={notify} />
+          </section>
+        )}
       </main>
 
       {toastMsg && (

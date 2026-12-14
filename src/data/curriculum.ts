@@ -80,4 +80,6 @@ export const STORAGE_KEYS = {
   timerStats: 'lgs_timer_stats',
   exams: 'lgs_kocum_exams_v1',
   topics: 'lgs_kocum_topics_v1',
+  studentName: 'lgs_kocum_student_name_v1',
+  studentClientId: 'lgs_kocum_client_id_v1',
 } as const;

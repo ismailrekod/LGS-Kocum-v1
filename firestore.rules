@@ -1,0 +1,161 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global safety net: default deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedBootstrappedAdmin() {
+      return isSignedIn()
+        && request.auth.token.email == 'irekod@gmail.com'
+        && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isVerifiedBootstrappedAdmin()
+        || (
+          isSignedIn()
+          && request.auth.token.email_verified == true
+          && exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+        );
+    }
+
+    function isValidSubjectBucket(bucket, maxQ) {
+      return bucket is map
+        && bucket.keys().hasAll(['d', 'y', 'net'])
+        && bucket.keys().hasOnly(['d', 'y', 'net'])
+        && bucket.d is int && bucket.d >= 0 && bucket.d <= maxQ
+        && bucket.y is int && bucket.y >= 0 && bucket.y <= maxQ
+        && bucket.d + bucket.y <= maxQ
+        && bucket.net is number && bucket.net >= -maxQ && bucket.net <= maxQ;
+    }
+
+    function isValidSubjectsMap(subjects) {
+      return subjects is map
+        && subjects.keys().hasAll(['tr', 'ink', 'din', 'ing', 'mat', 'fen'])
+        && subjects.keys().hasOnly(['tr', 'ink', 'din', 'ing', 'mat', 'fen'])
+        && isValidSubjectBucket(subjects.tr, 20)
+        && isValidSubjectBucket(subjects.ink, 10)
+        && isValidSubjectBucket(subjects.din, 10)
+        && isValidSubjectBucket(subjects.ing, 10)
+        && isValidSubjectBucket(subjects.mat, 20)
+        && isValidSubjectBucket(subjects.fen, 20);
+    }
+
+    function isValidExamAttempt(data) {
+      return data.keys().hasAll([
+          'clientId',
+          'studentName',
+          'mode',
+          'packageId',
+          'correct',
+          'wrong',
+          'blank',
+          'totalQ',
+          'net',
+          'sozelNet',
+          'sayisalNet',
+          'score',
+          'durationSecs',
+          'subjects',
+          'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'clientId',
+          'studentName',
+          'mode',
+          'packageId',
+          'correct',
+          'wrong',
+          'blank',
+          'totalQ',
+          'net',
+          'sozelNet',
+          'sayisalNet',
+          'score',
+          'durationSecs',
+          'subjects',
+          'createdAt'
+        ])
+        && data.clientId is string
+        && data.clientId.size() >= 8
+        && data.clientId.size() <= 64
+        && data.clientId.matches('^[a-zA-Z0-9_\\-]+$')
+        && data.studentName is string
+        && data.studentName.size() >= 2
+        && data.studentName.size() <= 40
+        && data.mode is string
+        && data.mode in ['sozel', 'sayisal', 'tam']
+        && data.packageId is string
+        && data.packageId.size() >= 4
+        && data.packageId.size() <= 64
+        && data.packageId.matches('^[a-zA-Z0-9_\\-]+$')
+        && data.totalQ is int
+        && (
+          (data.mode == 'sozel' && data.totalQ == 50)
+          || (data.mode == 'sayisal' && data.totalQ == 40)
+          || (data.mode == 'tam' && data.totalQ == 90)
+        )
+        && data.correct is int && data.correct >= 0 && data.correct <= data.totalQ
+        && data.wrong is int && data.wrong >= 0 && data.wrong <= data.totalQ
+        && data.blank is int && data.blank >= 0 && data.blank <= data.totalQ
+        && data.correct + data.wrong + data.blank == data.totalQ
+        && data.net is number && data.net >= -30 && data.net <= 90
+        && data.sozelNet is number && data.sozelNet >= -17 && data.sozelNet <= 50
+        && data.sayisalNet is number && data.sayisalNet >= -14 && data.sayisalNet <= 40
+        && data.score is number
+        && (
+          (data.mode == 'tam' && data.score >= 100 && data.score <= 500)
+          || (data.mode != 'tam' && data.score == 0)
+        )
+        && data.durationSecs is int && data.durationSecs >= 1 && data.durationSecs <= 10800
+        && isValidSubjectsMap(data.subjects)
+        && data.createdAt == request.time;
+    }
+
+    function isValidAdminUser(data) {
+      return data.keys().hasAll(['email', 'role', 'createdAt'])
+        && data.keys().hasOnly(['email', 'role', 'createdAt'])
+        && data.email is string && data.email.size() >= 5 && data.email.size() <= 120
+        && data.role is string && data.role == 'admin'
+        && data.createdAt == request.time;
+    }
+
+    match /exam_attempts/{attemptId} {
+      // Students submit write-once mock exam logs with nickname-only;
+      // students cannot read, list, update, or delete any cloud records.
+      allow create: if isValidId(attemptId) && isValidExamAttempt(incoming());
+      allow get: if isAdmin() && isValidId(attemptId);
+      allow list: if isAdmin();
+      allow update: if false;
+      allow delete: if isAdmin() && isValidId(attemptId);
+    }
+
+    match /admins/{uid} {
+      allow get: if isAdmin() && isValidId(uid);
+      allow list: if isAdmin();
+      allow create: if isVerifiedBootstrappedAdmin() && isValidId(uid) && isValidAdminUser(incoming());
+      allow update: if false;
+      allow delete: if isVerifiedBootstrappedAdmin() && isValidId(uid);
+    }
+
+    match /test/{docId} {
+      allow get: if isAdmin() && isValidId(docId);
+      allow list, write: if false;
+    }
+  }
+}

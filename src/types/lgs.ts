@@ -1,4 +1,4 @@
-export type TabId = 'puan' | 'sayac' | 'deneme-yap' | 'deneme' | 'konular';
+export type TabId = 'puan' | 'sayac' | 'deneme-yap' | 'deneme' | 'konular' | 'yonetim';
 
 export type SubjectKey = 'tr' | 'ink' | 'din' | 'ing' | 'mat' | 'fen';
 
@@ -11,6 +11,30 @@ export type SubjectName =
   | 'Fen Bilimleri';
 
 export type SessionType = 'sozel' | 'sayisal';
+
+export type ExamAttemptMode = 'sozel' | 'sayisal' | 'tam';
+
+export interface ExamAttemptInput {
+  clientId: string;
+  studentName: string;
+  mode: ExamAttemptMode;
+  packageId: string;
+  correct: number;
+  wrong: number;
+  blank: number;
+  totalQ: number;
+  net: number;
+  sozelNet: number;
+  sayisalNet: number;
+  score: number;
+  durationSecs: number;
+  subjects: Record<SubjectKey, SubjectBreakdown>;
+}
+
+export interface ExamAttemptRecord extends ExamAttemptInput {
+  id: string;
+  createdAtMs: number;
+}
 
 export interface SubjectConfig {
   id: SubjectKey;
