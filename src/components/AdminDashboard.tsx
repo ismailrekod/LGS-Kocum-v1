@@ -464,7 +464,7 @@ export function AdminDashboard({ onNotify }: AdminDashboardProps) {
             Deneme Katılımı, İstatistikler ve Loglar
           </h1>
           <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">
-            Deneme Yap ekranından tamamlanan Sözel, Sayısal ve Tam LGS oturumlarının
+            Deneme Sınavı Oluştur ekranından tamamlanan Sözel, Sayısal ve Tam LGS oturumlarının
             genel özeti.
           </p>
         </div>

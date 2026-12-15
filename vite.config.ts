@@ -9,14 +9,58 @@ export default defineConfig(() => {
   const isGhPages = process.env.GITHUB_PAGES === 'true';
   const repoName = process.env.GITHUB_REPOSITORY?.split('/')[1] || 'LGS-Kocum-v1';
   const basePath = isGhPages ? `/${repoName}/` : '/';
+  const buildVersion = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 7)}`;
 
   return {
     base: basePath,
+    define: {
+      __APP_BUILD_ID__: JSON.stringify(buildVersion),
+    },
     plugins: [
       react(),
       tailwindcss(),
+      {
+        name: 'app-version-manifest',
+        configureServer(server) {
+          server.middlewares.use((req, res, next) => {
+            const reqPath = (req.url || '').split('?')[0];
+            if (reqPath === '/version.json' || reqPath === `${basePath}version.json`) {
+              res.statusCode = 200;
+              res.setHeader('Content-Type', 'application/json; charset=utf-8');
+              res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate');
+              res.end(JSON.stringify({ version: buildVersion }));
+              return;
+            }
+            next();
+          });
+        },
+        configurePreviewServer(server) {
+          server.middlewares.use((req, res, next) => {
+            const reqPath = (req.url || '').split('?')[0];
+            if (reqPath === '/version.json' || reqPath === `${basePath}version.json`) {
+              res.statusCode = 200;
+              res.setHeader('Content-Type', 'application/json; charset=utf-8');
+              res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate');
+              res.end(JSON.stringify({ version: buildVersion }));
+              return;
+            }
+            next();
+          });
+        },
+        generateBundle() {
+          this.emitFile({
+            type: 'asset',
+            fileName: 'version.json',
+            source: JSON.stringify({
+              version: buildVersion,
+              builtAt: new Date().toISOString(),
+            }),
+          });
+        },
+      },
       VitePWA({
         registerType: 'autoUpdate',
+        injectRegister: false,
         includeAssets: [
           'apple-touch-icon.png',
           'icon.svg',
@@ -58,9 +102,17 @@ export default defineConfig(() => {
           ],
         },
         workbox: {
+          cleanupOutdatedCaches: true,
+          clientsClaim: true,
+          skipWaiting: true,
           maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2}'],
+          navigateFallbackDenylist: [/version\.json$/],
           runtimeCaching: [
+            {
+              urlPattern: /\/version\.json(\?.*)?$/i,
+              handler: 'NetworkOnly',
+            },
             {
               urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
               handler: 'CacheFirst',

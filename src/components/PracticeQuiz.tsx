@@ -1443,7 +1443,7 @@ export function PracticeQuiz({
             onClick={onGoToExams}
             className="h-11 px-5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm font-semibold text-slate-800 dark:text-slate-100"
           >
-            Kayıtlı Denemelere Git
+            Başarı Grafiğine Git
           </button>
         </div>
       </div>
@@ -1747,7 +1747,7 @@ export function PracticeQuiz({
             onClick={onGoToExams}
             className="h-11 px-5 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-semibold text-slate-800 dark:text-slate-100"
           >
-            Kayıtlı Denemelere Git
+            Başarı Grafiğine Git
           </button>
         </div>
       </div>

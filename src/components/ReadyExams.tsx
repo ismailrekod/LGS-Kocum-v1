@@ -1541,7 +1541,7 @@ export function ReadyExams({
             onClick={onGoToExams}
             className="h-11 px-5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm font-semibold text-slate-800 dark:text-slate-100"
           >
-            Denemelere Git
+            Başarı Grafiğine Git
           </button>
         </div>
       </div>
@@ -1737,7 +1737,7 @@ export function ReadyExams({
         <div className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
           Sınava Başla düğmesine bastığında üstteki sabit zaman göstergesi geri sayıma
           başlar. İhtiyaç halinde sayacın yanındaki Duraklat düğmesiyle süreyi
-          durdurabilirsin; sınav bittiğinde sonucun Denemeler sekmesine aktarılır.
+          durdurabilirsin; sınav bittiğinde sonucun Başarı Grafiği sekmesine aktarılır.
         </div>
 
         {nameModalOpen && (
@@ -1848,8 +1848,8 @@ export function ReadyExams({
             Hazır Deneme Çöz
           </h2>
           <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">
-            Konu testlerinden ve Deneme Yap havuzundan tamamen bağımsız tam sınav
-            kitapçıkları · Çözdüğün denemeler Denemeler sekmesine işlenir.
+            Konu testlerinden ve Deneme Sınavı Oluştur havuzundan tamamen bağımsız tam sınav
+            kitapçıkları · Çözdüğün denemeler Başarı Grafiği sekmesine işlenir.
           </p>
         </div>
 
@@ -1918,14 +1918,14 @@ export function ReadyExams({
               onClick={onGoToRandomExam}
               className="h-10 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold whitespace-nowrap"
             >
-              Rastgele Deneme Yap
+              Deneme Sınavı Oluştur
             </button>
             <button
               type="button"
               onClick={onGoToExams}
               className="h-10 px-4 rounded-xl border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 whitespace-nowrap"
             >
-              Kayıtlı Denemeler
+              Başarı Grafiği
             </button>
           </div>
         </div>

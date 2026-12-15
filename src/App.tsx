@@ -10,15 +10,16 @@ import { ScoreCalculator } from './components/ScoreCalculator';
 import { StudyTimer } from './components/StudyTimer';
 import { TopicTracker } from './components/TopicTracker';
 import { STORAGE_KEYS } from './data/curriculum';
+import { setAutoUpdateDeferred, setAutoUpdateNotifier } from './lib/autoUpdate';
 import type { ExamRecord, TabId, TopicProgress } from './types/lgs';
 
 const NAV_ITEMS: Array<{ id: TabId; label: string }> = [
-  { id: 'puan', label: 'Puan' },
+  { id: 'puan', label: 'Puan Hesapla' },
   { id: 'sayac', label: 'Sayaç' },
-  { id: 'deneme-yap', label: 'Deneme Yap' },
-  { id: 'deneme', label: 'Denemeler' },
+  { id: 'deneme-yap', label: 'Deneme Sınavı Oluştur' },
+  { id: 'deneme', label: 'Başarı Grafiği' },
   { id: 'hazir-deneme', label: 'Hazır Deneme Çöz' },
-  { id: 'konular', label: 'Konular' },
+  { id: 'konular', label: 'Ders ve Konular' },
 ];
 
 function readInitialDarkMode(): boolean {
@@ -103,6 +104,17 @@ export default function App() {
     }, 2600);
   }, []);
 
+  useEffect(() => {
+    setAutoUpdateNotifier(notify);
+    return () => {
+      setAutoUpdateNotifier(null);
+    };
+  }, [notify]);
+
+  useEffect(() => {
+    setAutoUpdateDeferred(readyExamFocused);
+  }, [readyExamFocused]);
+
   const handleSaveExam = useCallback((record: ExamRecord) => {
     setExams((prev) => [...prev, record]);
   }, []);
@@ -157,7 +169,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-[#F8FAFC] dark:bg-[#0B1120] text-slate-900 dark:text-slate-100">
       <header className="border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-[#0F172A]/95 backdrop-blur-xs">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4 sm:gap-8">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3 lg:gap-5">
           <button
             type="button"
             onClick={() => setActiveTab('puan')}
@@ -168,7 +180,7 @@ export default function App() {
 
           <nav
             aria-label="Ana menü"
-            className="hidden md:flex items-center gap-4 lg:gap-6 overflow-x-auto"
+            className="hidden md:flex items-center gap-3.5 xl:gap-5 overflow-x-auto"
           >
             {NAV_ITEMS.map((item) => {
               const active = activeTab === item.id;
@@ -177,7 +189,7 @@ export default function App() {
                   key={item.id}
                   type="button"
                   onClick={() => setActiveTab(item.id)}
-                  className={`py-1.5 text-sm font-semibold border-b-2 transition-colors whitespace-nowrap shrink-0 ${
+                  className={`py-1.5 text-[13px] xl:text-sm font-semibold border-b-2 transition-colors whitespace-nowrap shrink-0 ${
                     active
                       ? 'border-indigo-600 text-indigo-700 dark:border-indigo-400 dark:text-indigo-300'
                       : 'border-transparent text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100'

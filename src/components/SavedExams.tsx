@@ -146,7 +146,7 @@ export function SavedExams({
 
         {sortedExams.length === 0 ? (
           <div className="h-[190px] flex items-center justify-center text-center text-sm text-slate-500 dark:text-slate-400 px-4">
-            Grafik oluşturmak için Deneme Yap, Hazır Deneme Çöz veya Puan Hesap modülünden ilk denemeni kaydet.
+            Grafik oluşturmak için Deneme Sınavı Oluştur, Hazır Deneme Çöz veya Puan Hesapla sekmesinden ilk denemeni kaydet.
           </div>
         ) : (
           <div className="w-full overflow-x-auto">
@@ -261,7 +261,7 @@ export function SavedExams({
               className="h-9 px-3.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold inline-flex items-center gap-1.5 whitespace-nowrap"
             >
               <FileText className="w-3.5 h-3.5" />
-              Deneme Yap
+              Deneme Sınavı Oluştur
             </button>
             <button
               type="button"
@@ -277,8 +277,8 @@ export function SavedExams({
         {sortedExams.length === 0 ? (
           <div className="rounded-xl border border-dashed border-slate-300 dark:border-slate-700 p-8 text-center space-y-2">
             <p className="text-sm text-slate-600 dark:text-slate-400 max-w-lg mx-auto">
-              Henüz kayıtlı deneme bulunmuyor. Hazır Deneme Çöz, Deneme Yap veya
-              Puan modülünden sonuç eklediğinde tüm netlerin burada listelenir.
+              Henüz kayıtlı deneme bulunmuyor. Hazır Deneme Çöz, Deneme Sınavı Oluştur veya
+              Puan Hesapla sekmesinden sonuç eklediğinde tüm netlerin burada listelenir.
             </p>
           </div>
         ) : (
