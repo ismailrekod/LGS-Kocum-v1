@@ -17,11 +17,12 @@ export function PWAInstallButton() {
         onClick={() => {
           void install();
         }}
-        className="h-9 px-3 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0"
+        title="Uygulamayı Yükle"
+        aria-label="Uygulamayı Yükle"
+        className="h-8 w-8 sm:h-9 sm:w-auto sm:px-2.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold inline-flex items-center justify-center gap-1.5 transition-colors whitespace-nowrap shrink-0"
       >
         <Download className="w-4 h-4" />
-        <span className="hidden sm:inline">Uygulamayı Yükle</span>
-        <span className="sm:hidden">Yükle</span>
+        <span className="hidden xl:inline">Yükle</span>
       </button>
     );
   }
@@ -32,10 +33,12 @@ export function PWAInstallButton() {
         <button
           type="button"
           onClick={() => setShowIOSGuide(true)}
-          className="h-9 px-3 rounded-lg border border-indigo-200 dark:border-indigo-800 bg-indigo-50 dark:bg-indigo-950/50 hover:bg-indigo-100 dark:hover:bg-indigo-900/50 text-xs font-semibold text-indigo-700 dark:text-indigo-300 inline-flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0"
+          title="Ana Ekrana Ekle"
+          aria-label="Ana Ekrana Ekle"
+          className="h-8 w-8 sm:h-9 sm:w-auto sm:px-2.5 rounded-lg border border-indigo-200 dark:border-indigo-800 bg-indigo-50 dark:bg-indigo-950/50 hover:bg-indigo-100 dark:hover:bg-indigo-900/50 text-xs font-semibold text-indigo-700 dark:text-indigo-300 inline-flex items-center justify-center gap-1.5 transition-colors whitespace-nowrap shrink-0"
         >
-          <Smartphone className="w-3.5 h-3.5" />
-          <span>Ana Ekrana Ekle</span>
+          <Smartphone className="w-4 h-4" />
+          <span className="hidden xl:inline">Ana Ekrana Ekle</span>
         </button>
 
         {showIOSGuide && (

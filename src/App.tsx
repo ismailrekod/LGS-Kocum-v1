@@ -1,5 +1,17 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Moon, Shield, Sun } from 'lucide-react';
+import {
+  BookOpen,
+  Calculator,
+  Check,
+  ChevronDown,
+  ClipboardCheck,
+  FilePlus2,
+  Moon,
+  Shield,
+  Sun,
+  Timer,
+  TrendingUp,
+} from 'lucide-react';
 import { AdminDashboard } from './components/AdminDashboard';
 import { CountdownStrip } from './components/CountdownStrip';
 import { OfflineBanner, PWAInstallButton } from './components/PWAInstallButton';
@@ -13,13 +25,17 @@ import { STORAGE_KEYS } from './data/curriculum';
 import { setAutoUpdateDeferred, setAutoUpdateNotifier } from './lib/autoUpdate';
 import type { ExamRecord, TabId, TopicProgress } from './types/lgs';
 
-const NAV_ITEMS: Array<{ id: TabId; label: string }> = [
-  { id: 'puan', label: 'Puan Hesapla' },
-  { id: 'sayac', label: 'Sayaç' },
-  { id: 'deneme-yap', label: 'Deneme Sınavı Oluştur' },
-  { id: 'deneme', label: 'Başarı Grafiği' },
-  { id: 'hazir-deneme', label: 'Hazır Deneme Çöz' },
-  { id: 'konular', label: 'Ders ve Konular' },
+const NAV_ITEMS: Array<{
+  id: TabId;
+  label: string;
+  icon: typeof Calculator;
+}> = [
+  { id: 'puan', label: 'Puan Hesapla', icon: Calculator },
+  { id: 'sayac', label: 'Sayaç', icon: Timer },
+  { id: 'deneme-yap', label: 'Deneme Sınavı Oluştur', icon: FilePlus2 },
+  { id: 'deneme', label: 'Başarı Grafiği', icon: TrendingUp },
+  { id: 'hazir-deneme', label: 'Hazır Deneme Çöz', icon: ClipboardCheck },
+  { id: 'konular', label: 'Ders ve Konular', icon: BookOpen },
 ];
 
 function readInitialDarkMode(): boolean {
@@ -59,9 +75,36 @@ export default function App() {
   );
   const [quizLaunch, setQuizLaunch] = useState<QuizLaunchRequest | null>(null);
   const [readyExamFocused, setReadyExamFocused] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
 
   const toastTimerRef = useRef<number | null>(null);
+  const menuContainerRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const handlePointerDown = (event: MouseEvent | TouchEvent) => {
+      if (
+        menuContainerRef.current &&
+        !menuContainerRef.current.contains(event.target as Node)
+      ) {
+        setMenuOpen(false);
+      }
+    };
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setMenuOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handlePointerDown);
+    document.addEventListener('touchstart', handlePointerDown);
+    document.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', handlePointerDown);
+      document.removeEventListener('touchstart', handlePointerDown);
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [menuOpen]);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -166,21 +209,91 @@ export default function App() {
     setActiveTab('deneme-yap');
   }, []);
 
+  const activeNavItem = NAV_ITEMS.find((item) => item.id === activeTab);
+  const ActiveNavIcon = activeNavItem?.icon ?? Shield;
+  const activeNavLabel =
+    activeTab === 'yonetim' ? 'Yönetim' : (activeNavItem?.label ?? 'Menü');
+
   return (
     <div className="min-h-screen bg-[#F8FAFC] dark:bg-[#0B1120] text-slate-900 dark:text-slate-100">
-      <header className="border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-[#0F172A]/95 backdrop-blur-xs">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3 lg:gap-5">
+      <header className="sticky top-0 z-40 border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-[#0F172A]/95 backdrop-blur-xs">
+        <div className="max-w-6xl mx-auto px-3 sm:px-6 h-14 flex items-center justify-between gap-2 sm:gap-4">
           <button
             type="button"
-            onClick={() => setActiveTab('puan')}
-            className="text-lg font-extrabold tracking-tight text-indigo-700 dark:text-indigo-400 whitespace-nowrap shrink-0 font-display"
+            onClick={() => {
+              setActiveTab('puan');
+              setMenuOpen(false);
+            }}
+            className="text-base sm:text-lg font-extrabold tracking-tight text-indigo-700 dark:text-indigo-400 whitespace-nowrap shrink-0 font-display"
           >
             LGS Koçum
           </button>
 
-          <nav
+          <div ref={menuContainerRef} className="relative lg:hidden min-w-0">
+            <button
+              type="button"
+              onClick={() => setMenuOpen((open) => !open)}
+              aria-expanded={menuOpen}
+              aria-haspopup="menu"
+              className="h-9 px-2.5 sm:px-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 inline-flex items-center gap-1.5 max-w-[190px] sm:max-w-[260px] transition-colors"
+            >
+              <ActiveNavIcon className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400 shrink-0" />
+              <span className="truncate">{activeNavLabel}</span>
+              <ChevronDown
+                className={`w-3.5 h-3.5 text-slate-500 shrink-0 transition-transform ${
+                  menuOpen ? 'rotate-180' : ''
+                }`}
+              />
+            </button>
+
+            {menuOpen && (
+              <div
+                role="menu"
+                aria-label="Sayfa seçimi"
+                className="absolute left-1/2 -translate-x-1/2 sm:left-0 sm:translate-x-0 top-full mt-2 w-[min(92vw,320px)] rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#131C2E] shadow-xl p-1.5 space-y-0.5 z-50"
+              >
+                {NAV_ITEMS.map((item) => {
+                  const Icon = item.icon;
+                  const active = activeTab === item.id;
+                  return (
+                    <button
+                      key={item.id}
+                      type="button"
+                      role="menuitem"
+                      onClick={() => {
+                        setActiveTab(item.id);
+                        setMenuOpen(false);
+                      }}
+                      className={`w-full px-3 py-2.5 rounded-lg text-left text-xs sm:text-sm font-semibold flex items-center justify-between gap-2 transition-colors ${
+                        active
+                          ? 'bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300'
+                          : 'text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800/80'
+                      }`}
+                    >
+                      <span className="inline-flex items-center gap-2.5 min-w-0">
+                        <Icon
+                          className={`w-4 h-4 shrink-0 ${
+                            active
+                              ? 'text-indigo-600 dark:text-indigo-400'
+                              : 'text-slate-400 dark:text-slate-500'
+                          }`}
+                        />
+                        <span className="truncate">{item.label}</span>
+                      </span>
+                      {active && (
+                        <Check className="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0" />
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+
+          <div
+            role="tablist"
             aria-label="Ana menü"
-            className="hidden md:flex items-center gap-3.5 xl:gap-5 overflow-x-auto"
+            className="hidden lg:flex items-center gap-1 xl:gap-1.5"
           >
             {NAV_ITEMS.map((item) => {
               const active = activeTab === item.id;
@@ -188,69 +301,51 @@ export default function App() {
                 <button
                   key={item.id}
                   type="button"
+                  role="tab"
+                  aria-selected={active}
                   onClick={() => setActiveTab(item.id)}
-                  className={`py-1.5 text-[13px] xl:text-sm font-semibold border-b-2 transition-colors whitespace-nowrap shrink-0 ${
+                  className={`px-2.5 py-1.5 rounded-lg text-xs xl:text-[13px] font-semibold transition-colors whitespace-nowrap shrink-0 ${
                     active
-                      ? 'border-indigo-600 text-indigo-700 dark:border-indigo-400 dark:text-indigo-300'
-                      : 'border-transparent text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100'
+                      ? 'bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300'
+                      : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100/80 dark:hover:bg-slate-800/60 hover:text-slate-900 dark:hover:text-slate-100'
                   }`}
                 >
                   {item.label}
                 </button>
               );
             })}
-          </nav>
+          </div>
 
-          <div className="flex items-center gap-2 shrink-0">
+          <div className="flex items-center gap-1.5 shrink-0">
             <PWAInstallButton />
             <button
               type="button"
-              onClick={() =>
-                setActiveTab((prev) => (prev === 'yonetim' ? 'puan' : 'yonetim'))
-              }
+              onClick={() => {
+                setActiveTab((prev) => (prev === 'yonetim' ? 'puan' : 'yonetim'));
+                setMenuOpen(false);
+              }}
               aria-pressed={activeTab === 'yonetim'}
-              className={`h-9 px-3 rounded-lg border text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0 ${
+              aria-label="Yönetim Paneli"
+              title="Yönetim Paneli"
+              className={`h-8 w-8 sm:h-9 sm:w-9 rounded-lg border inline-flex items-center justify-center transition-colors shrink-0 ${
                 activeTab === 'yonetim'
                   ? 'border-indigo-600 bg-indigo-600 text-white dark:border-indigo-500 dark:bg-indigo-500'
                   : 'border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200'
               }`}
             >
               <Shield className="w-4 h-4" />
-              <span className="hidden sm:inline">Yönetim</span>
             </button>
             <button
               type="button"
               onClick={() => setIsDark((d) => !d)}
-              className="h-9 px-3.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 inline-flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0"
+              aria-label={isDark ? 'Aydınlık tema' : 'Karanlık tema'}
+              title={isDark ? 'Aydınlık tema' : 'Karanlık tema'}
+              className="h-8 w-8 sm:h-9 sm:w-9 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 inline-flex items-center justify-center transition-colors shrink-0"
             >
               {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
-              <span className="hidden sm:inline">{isDark ? 'Aydınlık' : 'Karanlık'}</span>
             </button>
           </div>
         </div>
-
-        <nav
-          aria-label="Mobil menü"
-          className="md:hidden border-t border-slate-100 dark:border-slate-800/80 px-4 py-2 flex items-center gap-4 overflow-x-auto"
-        >
-          {NAV_ITEMS.map((item) => {
-            const active = activeTab === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => setActiveTab(item.id)}
-                className={`py-1 text-sm font-semibold border-b-2 transition-colors whitespace-nowrap shrink-0 ${
-                  active
-                    ? 'border-indigo-600 text-indigo-700 dark:border-indigo-400 dark:text-indigo-300'
-                    : 'border-transparent text-slate-600 dark:text-slate-400'
-                }`}
-              >
-                {item.label}
-              </button>
-            );
-          })}
-        </nav>
       </header>
 
       <main className="max-w-6xl mx-auto px-4 sm:px-6 py-5 sm:py-6 space-y-6">
